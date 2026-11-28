@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1795882072.9837358,
+  "observed_unix": 1795885767.1296632,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -107,7 +107,7 @@
       "repository": "memomml/xauusd-scalping-ea",
       "url": "https://github.com/memomml/xauusd-scalping-ea",
       "updated_at": "2026-11-28T15:04:26Z",
-      "stars": 1,
+      "stars": 2,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -133,7 +133,7 @@
     {
       "repository": "primeturfsa/Institutional-Scalper",
       "url": "https://github.com/primeturfsa/Institutional-Scalper",
-      "updated_at": "2026-11-28T14:45:01Z",
+      "updated_at": "2026-11-28T16:51:04Z",
       "stars": 0,
       "license": null,
       "performance": null,
@@ -141,34 +141,14 @@
       "files": [
         {
           "path": "mt5/EquityGuard.mq5",
-          "sha256": "f35a2d13a69de9938236b92793bb3918758ab532f686bd169fd092b189369892",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "d23be601036a76ec6f49c30a88a7d9713aca93168e9a612063bc13c0fb620905"
         },
         {
           "path": "mt5/InstitutionalScalper.mq5",
-          "sha256": "7460802adfee81ed2516ba76bc0c8807fa30da90da2533a6fd5a254c4fe1adf9",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "7460802adfee81ed2516ba76bc0c8807fa30da90da2533a6fd5a254c4fe1adf9"
         }
       ],
-      "commit": "2787044c61f9e33a4f89099dcbda082ecbd7b159",
+      "commit": "014149a759b91da998f61936ee9afd2bc930e8b5",
       "tree_truncated": false
     },
     {
@@ -215,8 +195,8 @@
     {
       "repository": "voq30113-bit/midas-smc-scalper",
       "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-      "updated_at": "2026-11-28T15:47:47Z",
-      "stars": 0,
+      "updated_at": "2026-11-28T17:08:21Z",
+      "stars": 1,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -238,7 +218,7 @@
           "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e"
         }
       ],
-      "commit": "7bf2720b56d366e85c9b5ff113221afa713aabfd",
+      "commit": "4cf8d25dce1fbcb5fd6c9d8868e745fe79392b96",
       "tree_truncated": false
     },
     {
@@ -344,60 +324,78 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 4,
+    "visited": 6,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/7bf2720b56d366e85c9b5ff113221afa713aabfd/tools/MIDAS_ExportBars.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/4cf8d25dce1fbcb5fd6c9d8868e745fe79392b96/tools/MIDAS_ExportBars.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_ExportBars.mq5",
         "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
         "bytes": 1566,
         "result": "SOURCE_SAVED",
-        "received_unix": 1795882076.4084039
+        "received_unix": 1795885771.843707
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/7bf2720b56d366e85c9b5ff113221afa713aabfd/tools/MIDAS_DukaImport.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/4cf8d25dce1fbcb5fd6c9d8868e745fe79392b96/tools/MIDAS_DukaImport.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_DukaImport.mq5",
         "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
         "bytes": 2815,
         "result": "SOURCE_SAVED",
-        "received_unix": 1795882076.2519038
+        "received_unix": 1795885771.4625266
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/7bf2720b56d366e85c9b5ff113221afa713aabfd/MIDAS_SMC_v4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/4cf8d25dce1fbcb5fd6c9d8868e745fe79392b96/MIDAS_SMC_v4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_SMC_v4.mq5",
         "sha256": "997b4221c7573f7fc4697f1c9d497469adca8a02771063011864ec23b1ec6a99",
         "bytes": 140275,
         "result": "SOURCE_SAVED",
-        "received_unix": 1795882073.3629868
+        "received_unix": 1795885768.1412168
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/7bf2720b56d366e85c9b5ff113221afa713aabfd/MIDAS_Gold_SMC_v3.4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/4cf8d25dce1fbcb5fd6c9d8868e745fe79392b96/MIDAS_Gold_SMC_v3.4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_Gold_SMC_v3.4.mq5",
         "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
         "bytes": 110727,
         "result": "SOURCE_SAVED",
-        "received_unix": 1795882073.1732051
+        "received_unix": 1795885767.8068454
+      },
+      {
+        "url": "https://raw.githubusercontent.com/primeturfsa/Institutional-Scalper/014149a759b91da998f61936ee9afd2bc930e8b5/mt5/InstitutionalScalper.mq5",
+        "repository": "primeturfsa/Institutional-Scalper",
+        "path": "mt5/InstitutionalScalper.mq5",
+        "sha256": "7460802adfee81ed2516ba76bc0c8807fa30da90da2533a6fd5a254c4fe1adf9",
+        "bytes": 28111,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1795885767.626213
+      },
+      {
+        "url": "https://raw.githubusercontent.com/primeturfsa/Institutional-Scalper/014149a759b91da998f61936ee9afd2bc930e8b5/mt5/EquityGuard.mq5",
+        "repository": "primeturfsa/Institutional-Scalper",
+        "path": "mt5/EquityGuard.mq5",
+        "sha256": "d23be601036a76ec6f49c30a88a7d9713aca93168e9a612063bc13c0fb620905",
+        "bytes": 10562,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1795885767.2879155
       }
     ],
     "external_code_executed": false,
     "current_repository": "voq30113-bit/midas-smc-scalper",
-    "observed_unix": 1795882076.4146273,
-    "frontier_total_seen": 752
+    "observed_unix": 1795885771.8466775,
+    "frontier_total_seen": 758
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-67ae99d4b904",
+    "mission_run_id": "mission-357a5dd32af9",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-8c4c805da515",
+    "fleet_run_id": "fleet-f10373b6b241",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -409,8 +407,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 5,
-    "open_findings": 1015,
+    "new_findings": 10,
+    "open_findings": 1025,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
