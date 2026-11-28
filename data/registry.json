@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 713,
+    "stars": 714,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,12 +95,12 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "voq30113-bit/midas-smc-scalper": {
     "repository": "voq30113-bit/midas-smc-scalper",
     "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-    "updated_at": "2026-11-28T17:08:21Z",
+    "updated_at": "2026-11-28T22:50:44Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -135,14 +135,14 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "4cf8d25dce1fbcb5fd6c9d8868e745fe79392b96",
+    "commit": "c0a895c795382853191399aba0c605194916d678",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "primeturfsa/Institutional-Scalper": {
     "repository": "primeturfsa/Institutional-Scalper",
     "url": "https://github.com/primeturfsa/Institutional-Scalper",
-    "updated_at": "2026-11-28T16:51:04Z",
+    "updated_at": "2026-11-28T20:02:32Z",
     "stars": 0,
     "license": null,
     "performance": null,
@@ -177,14 +177,14 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "014149a759b91da998f61936ee9afd2bc930e8b5",
+    "commit": "0a326f104c020a774a10873099e63d0d5572e42f",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "memomml/xauusd-scalping-ea": {
     "repository": "memomml/xauusd-scalping-ea",
     "url": "https://github.com/memomml/xauusd-scalping-ea",
-    "updated_at": "2026-11-28T15:04:26Z",
+    "updated_at": "2026-11-28T18:26:31Z",
     "stars": 2,
     "license": null,
     "performance": null,
@@ -205,15 +205,15 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "620480d960b194cfc1f8a31f2955ed336777362d",
+    "commit": "1fdff46e657b5e9c42e5ba92cffabcd308156f3d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
     "url": "https://github.com/EA31337/EA31337",
     "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1381,
+    "stars": 1383,
     "license": "GPL-3.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -235,12 +235,12 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
     "url": "https://github.com/sibvic/mq5-templates",
-    "updated_at": "2026-11-28T02:04:33Z",
+    "updated_at": "2026-11-28T17:33:10Z",
     "stars": 244,
     "license": "MIT",
     "performance": null,
@@ -275,9 +275,9 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "c1f44f9beb8f9160f967434764f8cc568a81b056",
+    "commit": "92fab634588a34e62e3f2a0eef6806df9c2b1711",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795885767.1296632
+    "last_reviewed_unix": 1795906276.432568
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
