@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 714,
+    "stars": 715,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795924131.8932073
+    "last_reviewed_unix": 1795959169.8367987
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795924131.8932073
+    "last_reviewed_unix": 1795959169.8367987
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,12 +95,12 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795924131.8932073
+    "last_reviewed_unix": 1795959169.8367987
   },
   "voq30113-bit/midas-smc-scalper": {
     "repository": "voq30113-bit/midas-smc-scalper",
     "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-    "updated_at": "2026-11-29T03:32:44Z",
+    "updated_at": "2026-11-29T13:16:57Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -135,9 +135,149 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "79441ecb55a61eb66c2e9d0bac763f274190e1b9",
+    "commit": "6db7e0595b6fd92ea97fa125a82f51402e3576a4",
     "tree_truncated": false,
-    "last_reviewed_unix": 1795924131.8932073
+    "last_reviewed_unix": 1795959169.8367987
+  },
+  "EA31337/EA31337": {
+    "repository": "EA31337/EA31337",
+    "url": "https://github.com/EA31337/EA31337",
+    "updated_at": "2026-04-07T14:41:25Z",
+    "stars": 1383,
+    "license": "GPL-3.0",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "src/EA31337.mq5",
+        "sha256": "21f7d34b1171396c416f3987b3cdf2f1c9921924c499dae59627a3fafb50786c",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1795959169.8367987
+  },
+  "sibvic/mq5-templates": {
+    "repository": "sibvic/mq5-templates",
+    "url": "https://github.com/sibvic/mq5-templates",
+    "updated_at": "2026-11-28T17:33:10Z",
+    "stars": 244,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "templates/EA_Base.mq5",
+        "sha256": "cbdb4a15683a0ffbf553403a649a1babd39aba6997cd6876fc5a375eaa9a816b",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": true,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": true,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "templates/arrows_indicator.mq5",
+        "sha256": "12d90c350d99d2a60519e480fabb0a0f2ed7710ac5d76649a01fd2508429c249",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "92fab634588a34e62e3f2a0eef6806df9c2b1711",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1795959169.8367987
+  },
+  "iantaurus2000-lab/XAUUSD-Scalping-V4": {
+    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+    "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
+    "updated_at": "2026-11-29T13:25:39Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "mt5/Experts/uji-test-mt5.mq5",
+        "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "MT5_EA_Test/uji-test-mt5.mq5",
+        "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "cb885d18b8b8cd9e16ad9d88a5de4d587177025f",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1795959169.8367987
+  },
+  "maasagodfrey27-code/GoldScalper-MT5": {
+    "repository": "maasagodfrey27-code/GoldScalper-MT5",
+    "url": "https://github.com/maasagodfrey27-code/GoldScalper-MT5",
+    "updated_at": "2026-11-29T12:31:35Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "GoldScalper.mq5",
+        "sha256": "568e67bca0b792a22e82da8b51abbc61183e895e47c18bca205ea72fb0312081",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "2e6db996dc4c78d57854226913a05a801d91b76f",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1795959169.8367987
   },
   "primeturfsa/Institutional-Scalper": {
     "repository": "primeturfsa/Institutional-Scalper",
@@ -209,76 +349,6 @@
     "tree_truncated": false,
     "last_reviewed_unix": 1795924131.8932073
   },
-  "EA31337/EA31337": {
-    "repository": "EA31337/EA31337",
-    "url": "https://github.com/EA31337/EA31337",
-    "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1383,
-    "license": "GPL-3.0",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "src/EA31337.mq5",
-        "sha256": "21f7d34b1171396c416f3987b3cdf2f1c9921924c499dae59627a3fafb50786c",
-        "checks": {
-          "mentions_stop_loss": false,
-          "mentions_take_profit": false,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1795924131.8932073
-  },
-  "sibvic/mq5-templates": {
-    "repository": "sibvic/mq5-templates",
-    "url": "https://github.com/sibvic/mq5-templates",
-    "updated_at": "2026-11-28T17:33:10Z",
-    "stars": 244,
-    "license": "MIT",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "templates/EA_Base.mq5",
-        "sha256": "cbdb4a15683a0ffbf553403a649a1babd39aba6997cd6876fc5a375eaa9a816b",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": true,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "templates/arrows_indicator.mq5",
-        "sha256": "12d90c350d99d2a60519e480fabb0a0f2ed7710ac5d76649a01fd2508429c249",
-        "checks": {
-          "mentions_stop_loss": false,
-          "mentions_take_profit": false,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "92fab634588a34e62e3f2a0eef6806df9c2b1711",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1795924131.8932073
-  },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
     "url": "https://github.com/kibetval/forex-scalper-bot",
@@ -306,48 +376,6 @@
     "commit": "ab363f288835a2f6189c7e12d7452218557f80c8",
     "tree_truncated": false,
     "last_reviewed_unix": 1795872345.2926373
-  },
-  "iantaurus2000-lab/XAUUSD-Scalping-V4": {
-    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "updated_at": "2026-11-27T14:37:26Z",
-    "stars": 0,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "mt5/Experts/uji-test-mt5.mq5",
-        "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "MT5_EA_Test/uji-test-mt5.mq5",
-        "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "4480563cd2816abc4531a5c54a4c9b735d8c77ca",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1795864170.2556539
   },
   "alkiz/xauusd-scalping-cent": {
     "repository": "alkiz/xauusd-scalping-cent",
@@ -586,34 +614,6 @@
     "commit": "672a3295022d60e129c5bfeb7246d5e92ca30171",
     "tree_truncated": false,
     "last_reviewed_unix": 1794433904.0105412
-  },
-  "maasagodfrey27-code/GoldScalper-MT5": {
-    "repository": "maasagodfrey27-code/GoldScalper-MT5",
-    "url": "https://github.com/maasagodfrey27-code/GoldScalper-MT5",
-    "updated_at": "2026-11-09T14:10:12Z",
-    "stars": 0,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "GoldScalper.mq5",
-        "sha256": "64779e6edd7e17910ee74e15f528709837861438a90fe3aa4d29e388a838f1c0",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "2929e8a427c2e638b6a4064139ee883b946bd14c",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1794388559.5762029
   },
   "tzainab06-a11y/gold-ai-trading-bot": {
     "repository": "tzainab06-a11y/gold-ai-trading-bot",

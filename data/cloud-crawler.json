@@ -1,59 +1,101 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 5,
-  "failed": 0,
+  "visited": 7,
+  "failed": 3,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/79441ecb55a61eb66c2e9d0bac763f274190e1b9/tools/MIDAS_ExportBars.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/6db7e0595b6fd92ea97fa125a82f51402e3576a4/tools/MIDAS_ExportBars.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "tools/MIDAS_ExportBars.mq5",
       "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
       "bytes": 1566,
       "result": "SOURCE_SAVED",
-      "received_unix": 1795924135.3636818
+      "received_unix": 1795959171.9324472
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/79441ecb55a61eb66c2e9d0bac763f274190e1b9/tools/MIDAS_DukaImport.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/6db7e0595b6fd92ea97fa125a82f51402e3576a4/tools/MIDAS_DukaImport.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "tools/MIDAS_DukaImport.mq5",
       "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
       "bytes": 2815,
       "result": "SOURCE_SAVED",
-      "received_unix": 1795924135.241608
+      "received_unix": 1795959171.8505285
     },
     {
-      "url": "https://raw.githubusercontent.com/sibvic/mq5-templates/92fab634588a34e62e3f2a0eef6806df9c2b1711/snippets/Actions/CloseAllAction.mqh",
-      "repository": "sibvic/mq5-templates",
-      "path": "snippets/Actions/CloseAllAction.mqh",
-      "sha256": "dfa022e433929ccba27c46e2939769ac942709546984c7162ebda68c3ff3066d",
-      "bytes": 629,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1795924135.1087754
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/cb885d18b8b8cd9e16ad9d88a5de4d587177025f/mt5/Experts/RayyanD1Standalone_127_BACKUP.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/RayyanD1Standalone_127_BACKUP.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1795959171.7837849
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/79441ecb55a61eb66c2e9d0bac763f274190e1b9/MIDAS_SMC_v4.mq5",
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/cb885d18b8b8cd9e16ad9d88a5de4d587177025f/mt5/Experts/RayyanD1Standalone.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/RayyanD1Standalone.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1795959171.704957
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/cb885d18b8b8cd9e16ad9d88a5de4d587177025f/mt5/Experts/Rayyan4GatewayEA.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/Rayyan4GatewayEA.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1795959171.6254976
+    },
+    {
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/6db7e0595b6fd92ea97fa125a82f51402e3576a4/MIDAS_SMC_v4.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "MIDAS_SMC_v4.mq5",
       "sha256": "997b4221c7573f7fc4697f1c9d497469adca8a02771063011864ec23b1ec6a99",
       "bytes": 140275,
       "result": "SOURCE_SAVED",
-      "received_unix": 1795924132.28671
+      "received_unix": 1795959170.2622037
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/79441ecb55a61eb66c2e9d0bac763f274190e1b9/MIDAS_Gold_SMC_v3.4.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/6db7e0595b6fd92ea97fa125a82f51402e3576a4/MIDAS_Gold_SMC_v3.4.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "MIDAS_Gold_SMC_v3.4.mq5",
       "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
       "bytes": 110727,
       "result": "SOURCE_SAVED",
-      "received_unix": 1795924132.140022
+      "received_unix": 1795959170.1878862
+    },
+    {
+      "url": "https://raw.githubusercontent.com/maasagodfrey27-code/GoldScalper-MT5/2e6db996dc4c78d57854226913a05a801d91b76f/GoldScalper.mq5",
+      "repository": "maasagodfrey27-code/GoldScalper-MT5",
+      "path": "GoldScalper.mq5",
+      "sha256": "568e67bca0b792a22e82da8b51abbc61183e895e47c18bca205ea72fb0312081",
+      "bytes": 3113,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1795959170.1020644
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/cb885d18b8b8cd9e16ad9d88a5de4d587177025f/MT5_EA_Test/uji-test-mt5.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "MT5_EA_Test/uji-test-mt5.mq5",
+      "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
+      "bytes": 28160,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1795959170.019428
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/cb885d18b8b8cd9e16ad9d88a5de4d587177025f/mt5/Experts/uji-test-mt5.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/uji-test-mt5.mq5",
+      "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
+      "bytes": 28929,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1795959169.9399898
     }
   ],
   "external_code_executed": false,
   "current_repository": "voq30113-bit/midas-smc-scalper",
-  "observed_unix": 1795924135.3662174,
+  "observed_unix": 1795959171.9371097,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -1787,6 +1829,31 @@
     ],
     [
       "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "cb885d18b8b8cd9e16ad9d88a5de4d587177025f",
+      "MT5_EA_Test/uji-test-mt5.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "cb885d18b8b8cd9e16ad9d88a5de4d587177025f",
+      "mt5/Experts/Rayyan4GatewayEA.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "cb885d18b8b8cd9e16ad9d88a5de4d587177025f",
+      "mt5/Experts/RayyanD1Standalone.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "cb885d18b8b8cd9e16ad9d88a5de4d587177025f",
+      "mt5/Experts/RayyanD1Standalone_127_BACKUP.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "cb885d18b8b8cd9e16ad9d88a5de4d587177025f",
+      "mt5/Experts/uji-test-mt5.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
       "ccd6310f060d9aec4229d6f60870766a9ba1b991",
       "MT5_EA_Test/uji-test-mt5.mq5"
     ],
@@ -2268,6 +2335,11 @@
     [
       "maasagodfrey27-code/GoldScalper-MT5",
       "2929e8a427c2e638b6a4064139ee883b946bd14c",
+      "GoldScalper.mq5"
+    ],
+    [
+      "maasagodfrey27-code/GoldScalper-MT5",
+      "2e6db996dc4c78d57854226913a05a801d91b76f",
       "GoldScalper.mq5"
     ],
     [
@@ -3289,6 +3361,26 @@
       "voq30113-bit/midas-smc-scalper",
       "6c4edc0f9b4053751739942216645d236cd9e08c",
       "MIDAS_SMC_v4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "6db7e0595b6fd92ea97fa125a82f51402e3576a4",
+      "MIDAS_Gold_SMC_v3.4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "6db7e0595b6fd92ea97fa125a82f51402e3576a4",
+      "MIDAS_SMC_v4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "6db7e0595b6fd92ea97fa125a82f51402e3576a4",
+      "tools/MIDAS_DukaImport.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "6db7e0595b6fd92ea97fa125a82f51402e3576a4",
+      "tools/MIDAS_ExportBars.mq5"
     ],
     [
       "voq30113-bit/midas-smc-scalper",
