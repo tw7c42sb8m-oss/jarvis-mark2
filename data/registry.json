@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 718,
+    "stars": 720,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796108519.577728
+    "last_reviewed_unix": 1796186482.241785
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796108519.577728
+    "last_reviewed_unix": 1796186482.241785
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,12 +95,12 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796108519.577728
+    "last_reviewed_unix": 1796186482.241785
   },
   "voq30113-bit/midas-smc-scalper": {
     "repository": "voq30113-bit/midas-smc-scalper",
     "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-    "updated_at": "2026-12-01T06:54:58Z",
+    "updated_at": "2026-12-02T04:25:57Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -122,7 +122,7 @@
       },
       {
         "path": "MIDAS_SMC_v4.mq5",
-        "sha256": "997b4221c7573f7fc4697f1c9d497469adca8a02771063011864ec23b1ec6a99",
+        "sha256": "41d333802c4bc844647c1da04daa505f16378e9702749a70731b25ac0256bf48",
         "checks": {
           "mentions_stop_loss": true,
           "mentions_take_profit": true,
@@ -135,9 +135,9 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "71ab9e83a87b66d9b7a0a6a4592a251cb818188d",
+    "commit": "a94a49aca2de0451427d22b4b6142137d132e31c",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796108519.577728
+    "last_reviewed_unix": 1796186482.241785
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -165,12 +165,12 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796108519.577728
+    "last_reviewed_unix": 1796186482.241785
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
     "url": "https://github.com/sibvic/mq5-templates",
-    "updated_at": "2026-12-01T00:58:48Z",
+    "updated_at": "2026-12-01T11:03:54Z",
     "stars": 244,
     "license": "MIT",
     "performance": null,
@@ -207,7 +207,77 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796108519.577728
+    "last_reviewed_unix": 1796186482.241785
+  },
+  "alkiz/xauusd-scalping-cent": {
+    "repository": "alkiz/xauusd-scalping-cent",
+    "url": "https://github.com/alkiz/xauusd-scalping-cent",
+    "updated_at": "2026-12-02T03:10:25Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ea-adapted/XAU_Cent_Scalper_M5.mq5",
+        "sha256": "fa48ae0fa93e333cd260026f591934f82299121fd8d850753925357711ba0797",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": true,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "1e6c55c4396fef972e851a925d64083b4b0595d3",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796186482.241785
+  },
+  "Mfalmeh/Aurex": {
+    "repository": "Mfalmeh/Aurex",
+    "url": "https://github.com/Mfalmeh/Aurex",
+    "updated_at": "2026-12-02T03:34:26Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "Aurex_HFT_v1.1.0_Beta.mq5",
+        "sha256": "3dc2f9576f4dc26008e139fd03ac4667042f268b6fa87d29c2d3bf3c4f9ba2a7",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "Aurex_HFT_v1.2.0_Beta.mq5",
+        "sha256": "2d2a93678846ab37959b6bed11ded68239955e60694451ba2584abed6404b498",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "d17eddc56222670c4ad692eebdafc6b4019225af",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796186482.241785
   },
   "iantaurus2000-lab/XAUUSD-Scalping-V4": {
     "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
@@ -376,34 +446,6 @@
     "commit": "1fdff46e657b5e9c42e5ba92cffabcd308156f3d",
     "tree_truncated": false,
     "last_reviewed_unix": 1795924131.8932073
-  },
-  "alkiz/xauusd-scalping-cent": {
-    "repository": "alkiz/xauusd-scalping-cent",
-    "url": "https://github.com/alkiz/xauusd-scalping-cent",
-    "updated_at": "2026-11-26T16:31:39Z",
-    "stars": 0,
-    "license": "MIT",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ea-adapted/XAU_Cent_Scalper_M5.mq5",
-        "sha256": "29314abfe167db4cddc0ce80c0849243ca44415d920b4e10437fe5da3a433967",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "ddfd34b2af472dee8c3ae8cab7261168ddc16357",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1795765744.1068103
   },
   "mt-abdulla-it/xm-ai-scalping-bot": {
     "repository": "mt-abdulla-it/xm-ai-scalping-bot",
