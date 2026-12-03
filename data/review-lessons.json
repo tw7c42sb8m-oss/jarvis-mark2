@@ -1,6 +1,5 @@
 {
   "processed_runs": [
-    "fleet-329dfec10738",
     "fleet-59ddd974e3ce",
     "fleet-cad05e089920",
     "fleet-aec6229c5c27",
@@ -99,7 +98,8 @@
     "fleet-cfef9a0a6bf3",
     "fleet-214e3874f81e",
     "fleet-9ac6e48a6b09",
-    "fleet-574f500b0d16"
+    "fleet-574f500b0d16",
+    "fleet-8971e47b45af"
   ],
   "findings": {
     "854d3d4d3c5e8692f172": {
@@ -108,11 +108,11 @@
       "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
       "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 580,
+      "reviews_seen": 581,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "f8407eee6cc17af0af56": {
       "id": "f8407eee6cc17af0af56",
@@ -120,11 +120,11 @@
       "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
       "rule": "PROFITABILITY_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 580,
+      "reviews_seen": 581,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "0196f4a729df9ba7c7a7": {
       "id": "0196f4a729df9ba7c7a7",
@@ -132,11 +132,11 @@
       "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
       "rule": "SIGNAL_PARITY_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 580,
+      "reviews_seen": 581,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "9f121dc2bd1c5729ac3a": {
       "id": "9f121dc2bd1c5729ac3a",
@@ -180,11 +180,11 @@
       "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
       "rule": "REVIEW_MENTIONS_GRID_OR_MARTINGALE",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 574,
+      "reviews_seen": 575,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "0ffb51a550a23ecf212b": {
       "id": "0ffb51a550a23ecf212b",
@@ -192,11 +192,11 @@
       "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
       "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 575,
+      "reviews_seen": 576,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "8766d882a3f8a658a58e": {
       "id": "8766d882a3f8a658a58e",
@@ -204,11 +204,11 @@
       "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
       "rule": "PROFITABILITY_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 575,
+      "reviews_seen": 576,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "43970e3860d3c71e8799": {
       "id": "43970e3860d3c71e8799",
@@ -216,11 +216,11 @@
       "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
       "rule": "SIGNAL_PARITY_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 575,
+      "reviews_seen": 576,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "75f0e9a97625fd997b31": {
       "id": "75f0e9a97625fd997b31",
@@ -420,11 +420,11 @@
       "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
       "rule": "LICENSE_UNCONFIRMED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 562,
+      "reviews_seen": 563,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "4b30e628a3de66bf8431": {
       "id": "4b30e628a3de66bf8431",
@@ -432,11 +432,11 @@
       "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
       "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 562,
+      "reviews_seen": 563,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "63d452fa44e837977e01": {
       "id": "63d452fa44e837977e01",
@@ -444,11 +444,11 @@
       "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
       "rule": "PROFITABILITY_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 562,
+      "reviews_seen": 563,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "f5bdea2cf250c41d085b": {
       "id": "f5bdea2cf250c41d085b",
@@ -456,11 +456,11 @@
       "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
       "rule": "SIGNAL_PARITY_NOT_VERIFIED",
       "first_seen_unix": 1793290930.0840523,
-      "reviews_seen": 562,
+      "reviews_seen": 563,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "3f337342406033945356": {
       "id": "3f337342406033945356",
@@ -2172,11 +2172,11 @@
       "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
       "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
       "first_seen_unix": 1794301877.0318115,
-      "reviews_seen": 330,
+      "reviews_seen": 331,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "c7dc335eb85a10bcde2b": {
       "id": "c7dc335eb85a10bcde2b",
@@ -2184,11 +2184,11 @@
       "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
       "rule": "PROFITABILITY_NOT_VERIFIED",
       "first_seen_unix": 1794301877.0318115,
-      "reviews_seen": 330,
+      "reviews_seen": 331,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "dfbf592628510b156abc": {
       "id": "dfbf592628510b156abc",
@@ -2196,11 +2196,11 @@
       "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
       "rule": "SIGNAL_PARITY_NOT_VERIFIED",
       "first_seen_unix": 1794301877.0318115,
-      "reviews_seen": 330,
+      "reviews_seen": 331,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "4a06a92d47a89c6c8bcc": {
       "id": "4a06a92d47a89c6c8bcc",
@@ -13356,11 +13356,11 @@
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
       "rule": "REVIEW_MENTIONS_DLL_IMPORT",
       "first_seen_unix": 1796108526.641634,
-      "reviews_seen": 2,
+      "reviews_seen": 3,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "a2ac01aafe695c1178d9": {
       "id": "a2ac01aafe695c1178d9",
@@ -13368,11 +13368,11 @@
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
       "rule": "REVIEW_MENTIONS_GRID_OR_MARTINGALE",
       "first_seen_unix": 1796108526.641634,
-      "reviews_seen": 2,
+      "reviews_seen": 3,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "5bd9750967dcbb962b14": {
       "id": "5bd9750967dcbb962b14",
@@ -13380,11 +13380,11 @@
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
       "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
       "first_seen_unix": 1796108526.641634,
-      "reviews_seen": 2,
+      "reviews_seen": 3,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "87269814dd8ea2d55cab": {
       "id": "87269814dd8ea2d55cab",
@@ -13392,11 +13392,11 @@
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
       "rule": "PROFITABILITY_NOT_VERIFIED",
       "first_seen_unix": 1796108526.641634,
-      "reviews_seen": 2,
+      "reviews_seen": 3,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "88ad78ecc7e1ae74aba2": {
       "id": "88ad78ecc7e1ae74aba2",
@@ -13404,11 +13404,11 @@
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
       "rule": "SIGNAL_PARITY_NOT_VERIFIED",
       "first_seen_unix": 1796108526.641634,
-      "reviews_seen": 2,
+      "reviews_seen": 3,
       "state": "OPEN",
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
-      "last_seen_unix": 1796186487.877541,
-      "last_run_id": "fleet-574f500b0d16"
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     },
     "d8cd9d0b05514130a48f": {
       "id": "d8cd9d0b05514130a48f",
@@ -13625,11 +13625,179 @@
       "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
       "last_seen_unix": 1796186487.877541,
       "last_run_id": "fleet-574f500b0d16"
+    },
+    "7cd7b6c571f4e5771db9": {
+      "id": "7cd7b6c571f4e5771db9",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "commit": "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "rule": "REVIEW_MENTIONS_GRID_OR_MARTINGALE",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "7ac944d1a0b8b5219c69": {
+      "id": "7ac944d1a0b8b5219c69",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "commit": "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "b9dddac2f14982f27098": {
+      "id": "b9dddac2f14982f27098",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "commit": "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "rule": "PROFITABILITY_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "21b8925d683de43eaf0d": {
+      "id": "21b8925d683de43eaf0d",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "commit": "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "rule": "SIGNAL_PARITY_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "1c1113cef7e9f6c0b2b2": {
+      "id": "1c1113cef7e9f6c0b2b2",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "commit": "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "rule": "SOURCE_EVIDENCE_INCOMPLETE",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "535869fb4427dbde87ee": {
+      "id": "535869fb4427dbde87ee",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "commit": "e1b7282fc8448f04532aa3cac02003b596e8ce39",
+      "rule": "LICENSE_UNCONFIRMED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "3197d9be953145da9219": {
+      "id": "3197d9be953145da9219",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "commit": "e1b7282fc8448f04532aa3cac02003b596e8ce39",
+      "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "de06f17f769d8daf756e": {
+      "id": "de06f17f769d8daf756e",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "commit": "e1b7282fc8448f04532aa3cac02003b596e8ce39",
+      "rule": "PROFITABILITY_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "876be2c5269d30661acf": {
+      "id": "876be2c5269d30661acf",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "commit": "e1b7282fc8448f04532aa3cac02003b596e8ce39",
+      "rule": "SIGNAL_PARITY_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "15c8e9e9e7654f9d0d78": {
+      "id": "15c8e9e9e7654f9d0d78",
+      "repository": "voq30113-bit/midas-smc-scalper",
+      "commit": "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "rule": "LICENSE_UNCONFIRMED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "efb81db5dcd7cc9a1277": {
+      "id": "efb81db5dcd7cc9a1277",
+      "repository": "voq30113-bit/midas-smc-scalper",
+      "commit": "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "rule": "REVIEW_MENTIONS_GRID_OR_MARTINGALE",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "fe4c6dab2a20f19f6c97": {
+      "id": "fe4c6dab2a20f19f6c97",
+      "repository": "voq30113-bit/midas-smc-scalper",
+      "commit": "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "rule": "NATIVE_MT5_COMPILE_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "8acd8e4d127ea7255173": {
+      "id": "8acd8e4d127ea7255173",
+      "repository": "voq30113-bit/midas-smc-scalper",
+      "commit": "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "rule": "PROFITABILITY_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
+    },
+    "b4e9da09ad5db041a5a8": {
+      "id": "b4e9da09ad5db041a5a8",
+      "repository": "voq30113-bit/midas-smc-scalper",
+      "commit": "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "rule": "SIGNAL_PARITY_NOT_VERIFIED",
+      "first_seen_unix": 1796274937.1950564,
+      "reviews_seen": 1,
+      "state": "OPEN",
+      "evidence_kind": "STATIC_CHECK_NOT_PROFIT_TEST",
+      "last_seen_unix": 1796274937.1950564,
+      "last_run_id": "fleet-8971e47b45af"
     }
   },
-  "last_review_unix": 1796186487.877541,
-  "last_run_id": "fleet-574f500b0d16",
-  "new_findings_this_review": 13,
+  "last_review_unix": 1796274937.1950564,
+  "last_run_id": "fleet-8971e47b45af",
+  "new_findings_this_review": 14,
   "model_weights_trained": false,
   "automatic_code_changes": false,
   "automatic_trading_promotion": false,

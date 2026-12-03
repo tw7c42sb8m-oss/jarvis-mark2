@@ -3,120 +3,120 @@
   "visited": 12,
   "failed": 0,
   "current_url": null,
-  "queue_remaining": 5,
+  "queue_remaining": 11,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/sibvic/mq5-templates/57a74a356f1c7ff7d0e188501374a6c81060dfba/templates/indicator.mq5",
-      "repository": "sibvic/mq5-templates",
-      "path": "templates/indicator.mq5",
-      "sha256": "8a51ed7c0e13086035738a04f180ae5d5609a74314e30db4904537e25e592213",
-      "bytes": 1874,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2_3.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M5_v2_3.mq5",
+      "sha256": "1562acbd3c293cb8f0030c445670732a70d71f7df3d39c80595216d9f80e25d4",
+      "bytes": 25115,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186487.087587
+      "received_unix": 1796274936.3968441
     },
     {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_Engine_4.mqh",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_Engine_4.mqh",
-      "sha256": "7d7d624ea6aec4411f2389e0a587e35d9b68d34f007fb9139c5504c590c91e35",
-      "bytes": 17780,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2_2.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M5_v2_2.mq5",
+      "sha256": "928085a6463d09c5a7fa298c702316bc7db9ae2c49d3bb2c13903bb2f1e332a9",
+      "bytes": 24940,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186486.8732545
+      "received_unix": 1796274936.2404017
     },
     {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_Engine_3.mqh",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_Engine_3.mqh",
-      "sha256": "1ea425b46cfb1b5a732df5d1eb2d93292d5c732058b4c30ca747c9830af8129e",
-      "bytes": 16897,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2_1.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M5_v2_1.mq5",
+      "sha256": "7fe934da50076eb6477be089e7acd3bfecd9dd60d6eb132672cbdc303d389a69",
+      "bytes": 24953,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186486.687606
+      "received_unix": 1796274936.1042519
     },
     {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_Engine_2.mqh",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_Engine_2.mqh",
-      "sha256": "c748addae75dcefadeadac982abc54b9d413db00bd487d945b9bf95b25fa30ef",
-      "bytes": 15839,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
+      "sha256": "a62a9f25502398d9d1b6c9164672a119445fe217518e0059cb84f7bd4286071d",
+      "bytes": 24753,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186486.4954007
+      "received_unix": 1796274935.9566064
     },
     {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_Engine_1.mqh",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_Engine_1.mqh",
-      "sha256": "57743a03fdee261d4513867e687748ed6b955c7416635ccc3634ea913dbfc1c0",
-      "bytes": 16813,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
+      "sha256": "f3a969709974f1ed07cf370371d84b5c0297f168ae109188733cdcabc27d3b71",
+      "bytes": 26014,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186486.3548427
+      "received_unix": 1796274935.8265831
     },
     {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_Engine.mqh",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_Engine.mqh",
-      "sha256": "cd1e82c38deff97db9f7a9901746b47a6972f21f46ba07ea37c070c605138541",
-      "bytes": 179,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M30.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M30.mq5",
+      "sha256": "f3a969709974f1ed07cf370371d84b5c0297f168ae109188733cdcabc27d3b71",
+      "bytes": 26014,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186486.2227254
+      "received_unix": 1796274935.685435
     },
     {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_HFT_v1.3.0_Beta.mq5",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_HFT_v1.3.0_Beta.mq5",
-      "sha256": "abc1dd2ba748a81b4455902aebd37dde10f980c9d01e34c4047e24a84291636a",
-      "bytes": 3468,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1796186486.0952632
-    },
-    {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/a94a49aca2de0451427d22b4b6142137d132e31c/MIDAS_SMC_v4.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/74e67a8ec7024f55ae068c4683ab3fc33a9838a1/tools/MIDAS_DukaImport.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
-      "path": "MIDAS_SMC_v4.mq5",
-      "sha256": "41d333802c4bc844647c1da04daa505f16378e9702749a70731b25ac0256bf48",
-      "bytes": 144242,
+      "path": "tools/MIDAS_DukaImport.mq5",
+      "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
+      "bytes": 2815,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186483.0888674
+      "received_unix": 1796274932.3735156
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/a94a49aca2de0451427d22b4b6142137d132e31c/MIDAS_Gold_SMC_v3.4.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/74e67a8ec7024f55ae068c4683ab3fc33a9838a1/MIDAS_Gold_SMC_v3.4.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "MIDAS_Gold_SMC_v3.4.mq5",
       "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
       "bytes": 110727,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186482.8791952
+      "received_unix": 1796274932.2265935
     },
     {
-      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/1e6c55c4396fef972e851a925d64083b4b0595d3/ea-adapted/XAU_Cent_Scalper_M5.mq5",
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/e1b7282fc8448f04532aa3cac02003b596e8ce39/MT5_EA_Test/uji-test-mt5.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "MT5_EA_Test/uji-test-mt5.mq5",
+      "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
+      "bytes": 28160,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1796274932.003637
+    },
+    {
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/e1b7282fc8448f04532aa3cac02003b596e8ce39/mt5/Experts/uji-test-mt5.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/uji-test-mt5.mq5",
+      "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
+      "bytes": 28929,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1796274931.8296616
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M1.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M1.mq5",
+      "sha256": "a2da47c5a6788ce7a835738bab66fb19597321615e6cb0dfe44bb632fd2daeb7",
+      "bytes": 26080,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1796274931.678508
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Cent_Scalper_M5.mq5",
       "repository": "alkiz/xauusd-scalping-cent",
       "path": "ea-adapted/XAU_Cent_Scalper_M5.mq5",
       "sha256": "fa48ae0fa93e333cd260026f591934f82299121fd8d850753925357711ba0797",
       "bytes": 27857,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796186482.73271
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_HFT_v1.2.0_Beta.mq5",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_HFT_v1.2.0_Beta.mq5",
-      "sha256": "2d2a93678846ab37959b6bed11ded68239955e60694451ba2584abed6404b498",
-      "bytes": 3311,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1796186482.526352
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Mfalmeh/Aurex/d17eddc56222670c4ad692eebdafc6b4019225af/Aurex_HFT_v1.1.0_Beta.mq5",
-      "repository": "Mfalmeh/Aurex",
-      "path": "Aurex_HFT_v1.1.0_Beta.mq5",
-      "sha256": "3dc2f9576f4dc26008e139fd03ac4667042f268b6fa87d29c2d3bf3c4f9ba2a7",
-      "bytes": 3272,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1796186482.3843884
+      "received_unix": 1796274931.532519
     }
   ],
   "external_code_executed": false,
-  "current_repository": "sibvic/mq5-templates",
-  "observed_unix": 1796186487.0947423,
+  "current_repository": "alkiz/xauusd-scalping-cent",
+  "observed_unix": 1796274936.400014,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -742,6 +742,46 @@
       "alkiz/xauusd-scalping-cent",
       "1e6c55c4396fef972e851a925d64083b4b0595d3",
       "ea-adapted/XAU_Cent_Scalper_M5.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Cent_Scalper_M5.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Trend_Scalper_M1.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Trend_Scalper_M30.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Trend_Scalper_M30_v102.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Trend_Scalper_M5_v2.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Trend_Scalper_M5_v2_1.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Trend_Scalper_M5_v2_2.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "ea-adapted/XAU_Trend_Scalper_M5_v2_3.mq5"
     ],
     [
       "alkiz/xauusd-scalping-cent",
@@ -2111,6 +2151,16 @@
     [
       "iantaurus2000-lab/XAUUSD-Scalping-V4",
       "de430774e6296fbf3804fd82321d396a9afbba09",
+      "mt5/Experts/uji-test-mt5.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "e1b7282fc8448f04532aa3cac02003b596e8ce39",
+      "MT5_EA_Test/uji-test-mt5.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "e1b7282fc8448f04532aa3cac02003b596e8ce39",
       "mt5/Experts/uji-test-mt5.mq5"
     ],
     [
@@ -3682,6 +3732,16 @@
       "voq30113-bit/midas-smc-scalper",
       "72264658cd85cfd5b9a4dcac0c14725b97adeb13",
       "MIDAS_SMC_v4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "MIDAS_Gold_SMC_v3.4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "tools/MIDAS_DukaImport.mq5"
     ],
     [
       "voq30113-bit/midas-smc-scalper",
