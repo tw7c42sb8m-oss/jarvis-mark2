@@ -13,7 +13,7 @@
   },
   {
     "repository": "alkiz/xauusd-scalping-cent",
-    "source_files": 8,
+    "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
@@ -25,19 +25,19 @@
   },
   {
     "repository": "imange2010/killerscalper",
-    "source_files": 1,
+    "source_files": 2,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },
   {
     "repository": "sibvic/mq5-templates",
-    "source_files": 3,
+    "source_files": 4,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
     "repository": "voq30113-bit/midas-smc-scalper",
-    "source_files": 2,
+    "source_files": 3,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },
