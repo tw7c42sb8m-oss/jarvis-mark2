@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1796274931.347194,
+  "observed_unix": 1796364309.8447757,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -12,7 +12,7 @@
       "repository": "EA31337/EA31337",
       "url": "https://github.com/EA31337/EA31337",
       "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1390,
+      "stars": 1392,
       "license": "GPL-3.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -65,7 +65,7 @@
     {
       "repository": "alkiz/xauusd-scalping-cent",
       "url": "https://github.com/alkiz/xauusd-scalping-cent",
-      "updated_at": "2026-12-03T02:28:28Z",
+      "updated_at": "2026-12-04T01:52:37Z",
       "stars": 0,
       "license": "MIT",
       "performance": null,
@@ -77,15 +77,15 @@
         },
         {
           "path": "ea-adapted/XAU_Trend_Scalper_M1.mq5",
-          "sha256": "a2da47c5a6788ce7a835738bab66fb19597321615e6cb0dfe44bb632fd2daeb7"
+          "sha256": "6bd4f512542b91ad2dd5c3f461ff5d20e42de1a218be7c65132f5d143bfe03a5"
         },
         {
           "path": "ea-adapted/XAU_Trend_Scalper_M30.mq5",
-          "sha256": "f3a969709974f1ed07cf370371d84b5c0297f168ae109188733cdcabc27d3b71"
+          "sha256": "5b7f914e0a91e2b5a0fa993b78a355ef890674d9fd61df4da139bc148c05fff9"
         },
         {
           "path": "ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
-          "sha256": "f3a969709974f1ed07cf370371d84b5c0297f168ae109188733cdcabc27d3b71"
+          "sha256": "4217d0ce7f033a0430140cb81f6d78f3b59721793fd2a688ce30468ccfbdaac9"
         },
         {
           "path": "ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
@@ -104,7 +104,7 @@
           "sha256": "1562acbd3c293cb8f0030c445670732a70d71f7df3d39c80595216d9f80e25d4"
         }
       ],
-      "commit": "328f0726bb2257e530c6a3db9980cd61f723fe19",
+      "commit": "fd3bb34af770f61cab5ca73926e7caa5b320cfbc",
       "tree_truncated": false
     },
     {
@@ -149,31 +149,27 @@
       "tree_truncated": false
     },
     {
-      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-      "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
-      "updated_at": "2026-12-03T04:58:48Z",
+      "repository": "imange2010/killerscalper",
+      "url": "https://github.com/imange2010/killerscalper",
+      "updated_at": "2026-12-03T22:24:50Z",
       "stars": 0,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "mt5/Experts/uji-test-mt5.mq5",
-          "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce"
-        },
-        {
-          "path": "MT5_EA_Test/uji-test-mt5.mq5",
-          "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9"
+          "path": "KILLER_SCALPER_EA.mq5",
+          "sha256": "6fa5a22b95e92ecf8c3ead58248472c4ad7712101e2ae5ade0c5763402ef772b"
         }
       ],
-      "commit": "e1b7282fc8448f04532aa3cac02003b596e8ce39",
+      "commit": "630fc0e19d6510545821c134d6936183d89d9581",
       "tree_truncated": false
     },
     {
       "repository": "sibvic/mq5-templates",
       "url": "https://github.com/sibvic/mq5-templates",
       "updated_at": "2026-12-02T11:10:21Z",
-      "stars": 244,
+      "stars": 245,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -205,6 +201,10 @@
           },
           "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
           "profitability": "UNPROVEN"
+        },
+        {
+          "path": "snippets/Actions/AAction.mqh",
+          "sha256": "5f9a80c0f90a31def93c584efde56ddc12445ecbc6975259ab43beb428b64e34"
         }
       ],
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
@@ -213,7 +213,7 @@
     {
       "repository": "voq30113-bit/midas-smc-scalper",
       "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-      "updated_at": "2026-12-03T04:56:10Z",
+      "updated_at": "2026-12-04T05:45:08Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -228,14 +228,14 @@
           "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471"
         }
       ],
-      "commit": "74e67a8ec7024f55ae068c4683ab3fc33a9838a1",
+      "commit": "7758a6ccf5692f22b77b98653e7f7c6f44ccf2e5",
       "tree_truncated": false
     },
     {
       "repository": "yulz008/GOLD_ORB",
       "url": "https://github.com/yulz008/GOLD_ORB",
       "updated_at": "2023-07-29T05:42:05Z",
-      "stars": 346,
+      "stars": 347,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -337,129 +337,129 @@
     "visited": 12,
     "failed": 0,
     "current_url": null,
-    "queue_remaining": 11,
+    "queue_remaining": 4,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2_3.mq5",
+        "url": "https://raw.githubusercontent.com/sibvic/mq5-templates/57a74a356f1c7ff7d0e188501374a6c81060dfba/snippets/Actions/AAction.mqh",
+        "repository": "sibvic/mq5-templates",
+        "path": "snippets/Actions/AAction.mqh",
+        "sha256": "5f9a80c0f90a31def93c584efde56ddc12445ecbc6975259ab43beb428b64e34",
+        "bytes": 368,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796364312.1742163
+      },
+      {
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Trend_Scalper_M5_v2_3.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Trend_Scalper_M5_v2_3.mq5",
         "sha256": "1562acbd3c293cb8f0030c445670732a70d71f7df3d39c80595216d9f80e25d4",
         "bytes": 25115,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274936.3968441
+        "received_unix": 1796364312.0748744
       },
       {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2_2.mq5",
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Trend_Scalper_M5_v2_2.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Trend_Scalper_M5_v2_2.mq5",
         "sha256": "928085a6463d09c5a7fa298c702316bc7db9ae2c49d3bb2c13903bb2f1e332a9",
         "bytes": 24940,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274936.2404017
+        "received_unix": 1796364311.9856346
       },
       {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2_1.mq5",
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Trend_Scalper_M5_v2_1.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Trend_Scalper_M5_v2_1.mq5",
         "sha256": "7fe934da50076eb6477be089e7acd3bfecd9dd60d6eb132672cbdc303d389a69",
         "bytes": 24953,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274936.1042519
+        "received_unix": 1796364311.9033558
       },
       {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
         "sha256": "a62a9f25502398d9d1b6c9164672a119445fe217518e0059cb84f7bd4286071d",
         "bytes": 24753,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274935.9566064
+        "received_unix": 1796364311.8323658
       },
       {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
-        "sha256": "f3a969709974f1ed07cf370371d84b5c0297f168ae109188733cdcabc27d3b71",
-        "bytes": 26014,
+        "sha256": "4217d0ce7f033a0430140cb81f6d78f3b59721793fd2a688ce30468ccfbdaac9",
+        "bytes": 27253,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274935.8265831
+        "received_unix": 1796364311.7593544
       },
       {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M30.mq5",
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Trend_Scalper_M30.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Trend_Scalper_M30.mq5",
-        "sha256": "f3a969709974f1ed07cf370371d84b5c0297f168ae109188733cdcabc27d3b71",
-        "bytes": 26014,
+        "sha256": "5b7f914e0a91e2b5a0fa993b78a355ef890674d9fd61df4da139bc148c05fff9",
+        "bytes": 26015,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274935.685435
+        "received_unix": 1796364311.6722758
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/74e67a8ec7024f55ae068c4683ab3fc33a9838a1/tools/MIDAS_DukaImport.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/7758a6ccf5692f22b77b98653e7f7c6f44ccf2e5/tools/MIDAS_DukaImport.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_DukaImport.mq5",
         "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
         "bytes": 2815,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274932.3735156
+        "received_unix": 1796364310.2966533
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/74e67a8ec7024f55ae068c4683ab3fc33a9838a1/MIDAS_Gold_SMC_v3.4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/7758a6ccf5692f22b77b98653e7f7c6f44ccf2e5/MIDAS_Gold_SMC_v3.4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_Gold_SMC_v3.4.mq5",
         "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
         "bytes": 110727,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274932.2265935
+        "received_unix": 1796364310.2101505
       },
       {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/e1b7282fc8448f04532aa3cac02003b596e8ce39/MT5_EA_Test/uji-test-mt5.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "MT5_EA_Test/uji-test-mt5.mq5",
-        "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
-        "bytes": 28160,
+        "url": "https://raw.githubusercontent.com/imange2010/killerscalper/630fc0e19d6510545821c134d6936183d89d9581/KILLER_SCALPER_EA.mq5",
+        "repository": "imange2010/killerscalper",
+        "path": "KILLER_SCALPER_EA.mq5",
+        "sha256": "6fa5a22b95e92ecf8c3ead58248472c4ad7712101e2ae5ade0c5763402ef772b",
+        "bytes": 8768,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274932.003637
+        "received_unix": 1796364310.1316586
       },
       {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/e1b7282fc8448f04532aa3cac02003b596e8ce39/mt5/Experts/uji-test-mt5.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "mt5/Experts/uji-test-mt5.mq5",
-        "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
-        "bytes": 28929,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1796274931.8296616
-      },
-      {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Trend_Scalper_M1.mq5",
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Trend_Scalper_M1.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Trend_Scalper_M1.mq5",
-        "sha256": "a2da47c5a6788ce7a835738bab66fb19597321615e6cb0dfe44bb632fd2daeb7",
-        "bytes": 26080,
+        "sha256": "6bd4f512542b91ad2dd5c3f461ff5d20e42de1a218be7c65132f5d143bfe03a5",
+        "bytes": 27270,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274931.678508
+        "received_unix": 1796364310.0310173
       },
       {
-        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/328f0726bb2257e530c6a3db9980cd61f723fe19/ea-adapted/XAU_Cent_Scalper_M5.mq5",
+        "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/fd3bb34af770f61cab5ca73926e7caa5b320cfbc/ea-adapted/XAU_Cent_Scalper_M5.mq5",
         "repository": "alkiz/xauusd-scalping-cent",
         "path": "ea-adapted/XAU_Cent_Scalper_M5.mq5",
         "sha256": "fa48ae0fa93e333cd260026f591934f82299121fd8d850753925357711ba0797",
         "bytes": 27857,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796274931.532519
+        "received_unix": 1796364309.9446237
       }
     ],
     "external_code_executed": false,
-    "current_repository": "alkiz/xauusd-scalping-cent",
-    "observed_unix": 1796274936.400014,
-    "frontier_total_seen": 852
+    "current_repository": "sibvic/mq5-templates",
+    "observed_unix": 1796364312.1764278,
+    "frontier_total_seen": 864
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-d4f882b22c9f",
+    "mission_run_id": "mission-306a32cd0560",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-8971e47b45af",
+    "fleet_run_id": "fleet-8423c4c87d41",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -471,8 +471,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 14,
-    "open_findings": 1141,
+    "new_findings": 13,
+    "open_findings": 1154,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
