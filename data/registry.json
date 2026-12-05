@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,12 +95,12 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "voq30113-bit/midas-smc-scalper": {
     "repository": "voq30113-bit/midas-smc-scalper",
     "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-    "updated_at": "2026-12-05T04:10:23Z",
+    "updated_at": "2026-12-05T10:11:43Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -135,15 +135,15 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "11f68b450b9c6fdc8888676173730388df32b89b",
+    "commit": "38224bd15c72b26a9573cfb5c47b1bf0ba2da99b",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
     "url": "https://github.com/EA31337/EA31337",
     "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1392,
+    "stars": 1394,
     "license": "GPL-3.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -165,7 +165,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -207,7 +207,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "imange2010/killerscalper": {
     "repository": "imange2010/killerscalper",
@@ -249,12 +249,12 @@
     ],
     "commit": "2dadca6e07f1ecade1cc3e3198dda4d5ba29d338",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "iantaurus2000-lab/XAUUSD-Scalping-V4": {
     "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
     "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "updated_at": "2026-12-04T20:10:21Z",
+    "updated_at": "2026-12-05T06:48:25Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -289,9 +289,9 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "98c7bb5c6730ebc0a24ff1bb1e72230020b2c830",
+    "commit": "0d937262f505b74ea763b162c1f04d46e913c86c",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796444953.9179277
+    "last_reviewed_unix": 1796480986.1490617
   },
   "alkiz/xauusd-scalping-cent": {
     "repository": "alkiz/xauusd-scalping-cent",
