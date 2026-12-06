@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796509377.474582
+    "last_reviewed_unix": 1796527256.5851052
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796509377.474582
+    "last_reviewed_unix": 1796527256.5851052
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,49 +95,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796509377.474582
-  },
-  "voq30113-bit/midas-smc-scalper": {
-    "repository": "voq30113-bit/midas-smc-scalper",
-    "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-    "updated_at": "2026-12-05T10:11:43Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "MIDAS_Gold_SMC_v3.4.mq5",
-        "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "tools/MIDAS_DukaImport.mq5",
-        "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
-        "checks": {
-          "mentions_stop_loss": false,
-          "mentions_take_profit": false,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "38224bd15c72b26a9573cfb5c47b1bf0ba2da99b",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1796509377.474582
+    "last_reviewed_unix": 1796527256.5851052
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -165,7 +123,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796509377.474582
+    "last_reviewed_unix": 1796527256.5851052
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -207,7 +165,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796509377.474582
+    "last_reviewed_unix": 1796527256.5851052
   },
   "imange2010/killerscalper": {
     "repository": "imange2010/killerscalper",
@@ -249,12 +207,12 @@
     ],
     "commit": "a8e39c8eae25ef4c894a9f09aecaf53177c32a19",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796509377.474582
+    "last_reviewed_unix": 1796527256.5851052
   },
   "iantaurus2000-lab/XAUUSD-Scalping-V4": {
     "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
     "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "updated_at": "2026-12-05T06:48:25Z",
+    "updated_at": "2026-12-06T03:06:58Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -289,7 +247,77 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "0d937262f505b74ea763b162c1f04d46e913c86c",
+    "commit": "89aaf191bd06bbee43061d991607b58f6e7fe78a",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796527256.5851052
+  },
+  "kibetval/forex-scalper-bot": {
+    "repository": "kibetval/forex-scalper-bot",
+    "url": "https://github.com/kibetval/forex-scalper-bot",
+    "updated_at": "2026-12-05T23:02:45Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "65b246e394fe2b93460c9f74b5504c18298cc788",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796527256.5851052
+  },
+  "voq30113-bit/midas-smc-scalper": {
+    "repository": "voq30113-bit/midas-smc-scalper",
+    "url": "https://github.com/voq30113-bit/midas-smc-scalper",
+    "updated_at": "2026-12-05T10:11:43Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "MIDAS_Gold_SMC_v3.4.mq5",
+        "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": true,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "tools/MIDAS_DukaImport.mq5",
+        "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "38224bd15c72b26a9573cfb5c47b1bf0ba2da99b",
     "tree_truncated": false,
     "last_reviewed_unix": 1796509377.474582
   },
@@ -376,34 +404,6 @@
     "commit": "d17eddc56222670c4ad692eebdafc6b4019225af",
     "tree_truncated": false,
     "last_reviewed_unix": 1796186482.241785
-  },
-  "kibetval/forex-scalper-bot": {
-    "repository": "kibetval/forex-scalper-bot",
-    "url": "https://github.com/kibetval/forex-scalper-bot",
-    "updated_at": "2026-11-30T21:13:04Z",
-    "stars": 0,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ForexScalperEA.mq5",
-        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "9a2006c3173178a9bfe393b5059b9e4e4ba58842",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1796108519.577728
   },
   "maasagodfrey27-code/GoldScalper-MT5": {
     "repository": "maasagodfrey27-code/GoldScalper-MT5",
