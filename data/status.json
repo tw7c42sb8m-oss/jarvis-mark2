@@ -1,13 +1,40 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1796559297.0283754,
-  "status": "RESEARCH_PARTIAL",
+  "observed_unix": 1796589748.2814772,
+  "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
   "broker_orders_sent": 0,
   "paid_services": false,
   "repositories": [
+    {
+      "repository": "EA31337/EA31337",
+      "url": "https://github.com/EA31337/EA31337",
+      "updated_at": "2026-04-07T14:41:25Z",
+      "stars": 1396,
+      "license": "GPL-3.0",
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "src/EA31337.mq5",
+          "sha256": "21f7d34b1171396c416f3987b3cdf2f1c9921924c499dae59627a3fafb50786c",
+          "checks": {
+            "mentions_stop_loss": false,
+            "mentions_take_profit": false,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        }
+      ],
+      "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
+      "tree_truncated": false
+    },
     {
       "repository": "EarnForex/PositionSizer",
       "url": "https://github.com/EarnForex/PositionSizer",
@@ -16,24 +43,87 @@
       "license": "Apache-2.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [],
-      "error": "HTTP Error 403: rate limit exceeded"
+      "files": [
+        {
+          "path": "MQL5/Experts/Position Sizer/Position Sizer.mq5",
+          "sha256": "e8489467c0b4d8791524cacce5dba02f0c9dca8853ae131452f3208ee0ebf3c9",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        }
+      ],
+      "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
+      "tree_truncated": false
+    },
+    {
+      "repository": "brzozanet/dax-boot",
+      "url": "https://github.com/brzozanet/dax-boot",
+      "updated_at": "2026-12-06T20:42:15Z",
+      "stars": 0,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "DAXBoot.mq5",
+          "sha256": "7210d6dfa36936fdcc0f60c2ab59cf8724dae376c898323a88ff58dca8281a34"
+        }
+      ],
+      "commit": "e426d385ba199cb317c4ff93d51658ac0397db8c",
+      "tree_truncated": false
     },
     {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
-      "stars": 723,
+      "stars": 724,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [],
-      "error": "HTTP Error 403: rate limit exceeded"
+      "files": [
+        {
+          "path": "Experts/2MAAOS.mq5",
+          "sha256": "6be9d4196feebe94e7240ddfeb079ed677722735bea4a4c528a05ff17c341d77",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": true,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        },
+        {
+          "path": "Experts/2MACDSTO.mq5",
+          "sha256": "b2e3a95fde70c88b46fcab0c635b2b31132e1fe0969c22aeaa76a6b008e60105",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": true,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        }
+      ],
+      "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
+      "tree_truncated": false
     },
     {
       "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
       "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
-      "updated_at": "2026-12-06T11:48:13Z",
+      "updated_at": "2026-12-06T15:09:19Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -48,30 +138,70 @@
           "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9"
         }
       ],
-      "error": "HTTP Error 403: rate limit exceeded",
-      "commit": "857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51"
+      "commit": "67c227f880a66e2f73405fff0b23a1a5f959be4c",
+      "tree_truncated": false
     },
     {
       "repository": "imange2010/killerscalper",
       "url": "https://github.com/imange2010/killerscalper",
-      "updated_at": "2026-12-05T20:23:50Z",
+      "updated_at": "2026-12-06T20:30:18Z",
       "stars": 0,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [],
-      "error": "HTTP Error 403: rate limit exceeded"
+      "files": [
+        {
+          "path": ".github/workflows/KILLER_SCALPER_EA.mq5",
+          "sha256": "fbba86c01f706342d58c16ef9c7f3c043cecb54c69f8d723e534db3bb44db972"
+        },
+        {
+          "path": "KILLER_SCALPER_EA.mq5",
+          "sha256": "6fa5a22b95e92ecf8c3ead58248472c4ad7712101e2ae5ade0c5763402ef772b"
+        }
+      ],
+      "commit": "e3277fb84f828e5959d1d582a5fe31bdd47d1edd",
+      "tree_truncated": false
     },
     {
-      "repository": "kibetval/forex-scalper-bot",
-      "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-05T23:02:45Z",
-      "stars": 0,
-      "license": null,
+      "repository": "sibvic/mq5-templates",
+      "url": "https://github.com/sibvic/mq5-templates",
+      "updated_at": "2026-12-02T11:10:21Z",
+      "stars": 245,
+      "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [],
-      "error": "HTTP Error 403: rate limit exceeded"
+      "files": [
+        {
+          "path": "templates/EA_Base.mq5",
+          "sha256": "cbdb4a15683a0ffbf553403a649a1babd39aba6997cd6876fc5a375eaa9a816b",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": true,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": true,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        },
+        {
+          "path": "templates/arrows_indicator.mq5",
+          "sha256": "12d90c350d99d2a60519e480fabb0a0f2ed7710ac5d76649a01fd2508429c249",
+          "checks": {
+            "mentions_stop_loss": false,
+            "mentions_take_profit": false,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        }
+      ],
+      "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
+      "tree_truncated": false
     },
     {
       "repository": "yulz008/GOLD_ORB",
@@ -81,8 +211,24 @@
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [],
-      "error": "HTTP Error 403: rate limit exceeded"
+      "files": [
+        {
+          "path": "GOLD_ORB/GOLD_ORB.mq5",
+          "sha256": "259258ce70cf11fd97fb6d25d51c0f02fa00a24aeab5eeca5f159c1403d0b11f",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        }
+      ],
+      "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
+      "tree_truncated": false
     }
   ],
   "generated_candidates": [
@@ -144,53 +290,7 @@
       ]
     }
   ],
-  "errors": [
-    {
-      "stage": "curated_source",
-      "repository": "geraked/metatrader5",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "curated_source",
-      "repository": "EA31337/EA31337",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "curated_source",
-      "repository": "sibvic/mq5-templates",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "source_screen",
-      "repository": "EarnForex/PositionSizer",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "source_screen",
-      "repository": "geraked/metatrader5",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "source_screen",
-      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "source_screen",
-      "repository": "imange2010/killerscalper",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "source_screen",
-      "repository": "kibetval/forex-scalper-bot",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "stage": "source_screen",
-      "repository": "yulz008/GOLD_ORB",
-      "error": "HTTP Error 403: rate limit exceeded"
-    }
-  ],
+  "errors": [],
   "best_ea": null,
   "winner_status": "NO_VERIFIED_WINNER",
   "next_tasks": [
@@ -206,103 +306,130 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 2,
+    "visited": 5,
     "failed": 6,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/MT5_EA_Test/uji-test-mt5.mq5",
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/mt5/Experts/RayyanM15_entry.mq5",
+        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+        "path": "mt5/Experts/RayyanM15_entry.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1796589751.6598444
+      },
+      {
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/mt5/Experts/RayyanD1Standalone_127_BACKUP_FIB_STRUCTURE.mq5",
+        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+        "path": "mt5/Experts/RayyanD1Standalone_127_BACKUP_FIB_STRUCTURE.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1796589751.5384498
+      },
+      {
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/mt5/Experts/RayyanD1Standalone_127_BACKUP_ENTRYFIX.mq5",
+        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+        "path": "mt5/Experts/RayyanD1Standalone_127_BACKUP_ENTRYFIX.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1796589751.4112172
+      },
+      {
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/mt5/Experts/RayyanD1Standalone_127_BACKUP.mq5",
+        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+        "path": "mt5/Experts/RayyanD1Standalone_127_BACKUP.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1796589751.2653556
+      },
+      {
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/mt5/Experts/RayyanD1Standalone.mq5",
+        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+        "path": "mt5/Experts/RayyanD1Standalone.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1796589751.142858
+      },
+      {
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/mt5/Experts/Rayyan4GatewayEA.mq5",
+        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+        "path": "mt5/Experts/Rayyan4GatewayEA.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1796589751.0155568
+      },
+      {
+        "url": "https://raw.githubusercontent.com/imange2010/killerscalper/e3277fb84f828e5959d1d582a5fe31bdd47d1edd/KILLER_SCALPER_EA.mq5",
+        "repository": "imange2010/killerscalper",
+        "path": "KILLER_SCALPER_EA.mq5",
+        "sha256": "6fa5a22b95e92ecf8c3ead58248472c4ad7712101e2ae5ade0c5763402ef772b",
+        "bytes": 8768,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796589748.9390204
+      },
+      {
+        "url": "https://raw.githubusercontent.com/imange2010/killerscalper/e3277fb84f828e5959d1d582a5fe31bdd47d1edd/.github/workflows/KILLER_SCALPER_EA.mq5",
+        "repository": "imange2010/killerscalper",
+        "path": ".github/workflows/KILLER_SCALPER_EA.mq5",
+        "sha256": "fbba86c01f706342d58c16ef9c7f3c043cecb54c69f8d723e534db3bb44db972",
+        "bytes": 4118,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796589748.7659607
+      },
+      {
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/MT5_EA_Test/uji-test-mt5.mq5",
         "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
         "path": "MT5_EA_Test/uji-test-mt5.mq5",
         "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
         "bytes": 28160,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796559301.2254708
+        "received_unix": 1796589748.652393
       },
       {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/mt5/Experts/uji-test-mt5.mq5",
+        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/67c227f880a66e2f73405fff0b23a1a5f959be4c/mt5/Experts/uji-test-mt5.mq5",
         "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
         "path": "mt5/Experts/uji-test-mt5.mq5",
         "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
         "bytes": 28929,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796559301.084662
+        "received_unix": 1796589748.5444841
       },
       {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/mt5/Experts/RayyanM15_entry.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "mt5/Experts/RayyanM15_entry.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1796559300.9392936
-      },
-      {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/mt5/Experts/RayyanD1Standalone_127_BACKUP_FIB_STRUCTURE.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "mt5/Experts/RayyanD1Standalone_127_BACKUP_FIB_STRUCTURE.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1796559300.3007948
-      },
-      {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/mt5/Experts/RayyanD1Standalone_127_BACKUP_ENTRYFIX.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "mt5/Experts/RayyanD1Standalone_127_BACKUP_ENTRYFIX.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1796559299.884542
-      },
-      {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/mt5/Experts/RayyanD1Standalone_127_BACKUP.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "mt5/Experts/RayyanD1Standalone_127_BACKUP.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1796559299.6101265
-      },
-      {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/mt5/Experts/RayyanD1Standalone.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "mt5/Experts/RayyanD1Standalone.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1796559299.4434834
-      },
-      {
-        "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/857551cc99d9e88c1c5ae9e6b5ac87a06e6bdb51/mt5/Experts/Rayyan4GatewayEA.mq5",
-        "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-        "path": "mt5/Experts/Rayyan4GatewayEA.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1796559299.2338893
+        "url": "https://raw.githubusercontent.com/brzozanet/dax-boot/e426d385ba199cb317c4ff93d51658ac0397db8c/DAXBoot.mq5",
+        "repository": "brzozanet/dax-boot",
+        "path": "DAXBoot.mq5",
+        "sha256": "7210d6dfa36936fdcc0f60c2ab59cf8724dae376c898323a88ff58dca8281a34",
+        "bytes": 32785,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796589748.411615
       }
     ],
     "external_code_executed": false,
     "current_repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "observed_unix": 1796559301.2275288,
-    "frontier_total_seen": 919
+    "observed_unix": 1796589751.6619954,
+    "frontier_total_seen": 930
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-d20cf27a8db2",
+    "mission_run_id": "mission-4a19502bc50d",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-1c9af49b3c59",
+    "fleet_run_id": "fleet-aa8d60553f04",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
       "running": 0,
-      "completed": 18,
+      "completed": 24,
       "failed": 0,
       "timed_out": 0,
-      "repositories": 6,
-      "workers": 18,
-      "launched": 18
+      "repositories": 8,
+      "workers": 24,
+      "launched": 24
     },
-    "new_findings": 9,
-    "open_findings": 1211,
+    "new_findings": 12,
+    "open_findings": 1223,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
