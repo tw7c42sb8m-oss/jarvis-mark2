@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 724,
+    "stars": 725,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
+    "last_reviewed_unix": 1796611229.9862154
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
+    "last_reviewed_unix": 1796611229.9862154
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,7 +95,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
+    "last_reviewed_unix": 1796611229.9862154
   },
   "imange2010/killerscalper": {
     "repository": "imange2010/killerscalper",
@@ -137,55 +137,13 @@
     ],
     "commit": "e3277fb84f828e5959d1d582a5fe31bdd47d1edd",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
-  },
-  "iantaurus2000-lab/XAUUSD-Scalping-V4": {
-    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "updated_at": "2026-12-06T15:09:19Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "mt5/Experts/uji-test-mt5.mq5",
-        "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "MT5_EA_Test/uji-test-mt5.mq5",
-        "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "67c227f880a66e2f73405fff0b23a1a5f959be4c",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
+    "last_reviewed_unix": 1796611229.9862154
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
     "url": "https://github.com/EA31337/EA31337",
     "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1396,
+    "stars": 1397,
     "license": "GPL-3.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -207,7 +165,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
+    "last_reviewed_unix": 1796611229.9862154
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -249,7 +207,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
+    "last_reviewed_unix": 1796611229.9862154
   },
   "brzozanet/dax-boot": {
     "repository": "brzozanet/dax-boot",
@@ -276,6 +234,76 @@
       }
     ],
     "commit": "e426d385ba199cb317c4ff93d51658ac0397db8c",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796611229.9862154
+  },
+  "Favour-fundz/gold-hunter-aI": {
+    "repository": "Favour-fundz/gold-hunter-aI",
+    "url": "https://github.com/Favour-fundz/gold-hunter-aI",
+    "updated_at": "2026-12-06T23:56:10Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "GoldHunterAI.mq5",
+        "sha256": "6140e03d17cb4a2f2c1651dc7930ec4843c02a231351db504a6c9b0188ac2f20",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "7dc87aa37f919d42b45b5604924598df3a1e46ee",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796611229.9862154
+  },
+  "iantaurus2000-lab/XAUUSD-Scalping-V4": {
+    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+    "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
+    "updated_at": "2026-12-06T15:09:19Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "mt5/Experts/uji-test-mt5.mq5",
+        "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "MT5_EA_Test/uji-test-mt5.mq5",
+        "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "67c227f880a66e2f73405fff0b23a1a5f959be4c",
     "tree_truncated": false,
     "last_reviewed_unix": 1796589748.2814772
   },

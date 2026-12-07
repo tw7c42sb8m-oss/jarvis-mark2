@@ -12,6 +12,12 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
+    "repository": "Favour-fundz/gold-hunter-aI",
+    "source_files": 1,
+    "license": null,
+    "next_action": "REVIEW_LICENSE"
+  },
+  {
     "repository": "brzozanet/dax-boot",
     "source_files": 1,
     "license": null,
@@ -22,12 +28,6 @@
     "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
-  },
-  {
-    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "source_files": 2,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
   },
   {
     "repository": "imange2010/killerscalper",
