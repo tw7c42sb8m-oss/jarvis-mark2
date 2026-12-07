@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1796611229.9862154,
+  "observed_unix": 1796651396.8006995,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -63,26 +63,9 @@
       "tree_truncated": false
     },
     {
-      "repository": "Favour-fundz/gold-hunter-aI",
-      "url": "https://github.com/Favour-fundz/gold-hunter-aI",
-      "updated_at": "2026-12-06T23:56:10Z",
-      "stars": 0,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "GoldHunterAI.mq5",
-          "sha256": "6140e03d17cb4a2f2c1651dc7930ec4843c02a231351db504a6c9b0188ac2f20"
-        }
-      ],
-      "commit": "7dc87aa37f919d42b45b5604924598df3a1e46ee",
-      "tree_truncated": false
-    },
-    {
       "repository": "brzozanet/dax-boot",
       "url": "https://github.com/brzozanet/dax-boot",
-      "updated_at": "2026-12-06T20:42:15Z",
+      "updated_at": "2026-12-07T11:29:09Z",
       "stars": 0,
       "license": null,
       "performance": null,
@@ -90,20 +73,10 @@
       "files": [
         {
           "path": "DAXBoot.mq5",
-          "sha256": "7210d6dfa36936fdcc0f60c2ab59cf8724dae376c898323a88ff58dca8281a34",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "f5071468095b91348174bf3c887c15008fdcb70c2e94a4facd04329159082c2c"
         }
       ],
-      "commit": "e426d385ba199cb317c4ff93d51658ac0397db8c",
+      "commit": "319d1632e92d0bd64a84d73a9207e1ec1ae6acfb",
       "tree_truncated": false
     },
     {
@@ -150,7 +123,7 @@
     {
       "repository": "imange2010/killerscalper",
       "url": "https://github.com/imange2010/killerscalper",
-      "updated_at": "2026-12-06T20:30:18Z",
+      "updated_at": "2026-12-07T05:53:51Z",
       "stars": 0,
       "license": null,
       "performance": null,
@@ -158,34 +131,14 @@
       "files": [
         {
           "path": ".github/workflows/KILLER_SCALPER_EA.mq5",
-          "sha256": "fbba86c01f706342d58c16ef9c7f3c043cecb54c69f8d723e534db3bb44db972",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "fbba86c01f706342d58c16ef9c7f3c043cecb54c69f8d723e534db3bb44db972"
         },
         {
           "path": "KILLER_SCALPER_EA.mq5",
-          "sha256": "6fa5a22b95e92ecf8c3ead58248472c4ad7712101e2ae5ade0c5763402ef772b",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "6fa5a22b95e92ecf8c3ead58248472c4ad7712101e2ae5ade0c5763402ef772b"
         }
       ],
-      "commit": "e3277fb84f828e5959d1d582a5fe31bdd47d1edd",
+      "commit": "1e0c1d47ddd0e8df8c928607c5c1047b5de08479",
       "tree_truncated": false
     },
     {
@@ -227,6 +180,31 @@
         }
       ],
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
+      "tree_truncated": false
+    },
+    {
+      "repository": "voq30113-bit/midas-smc-scalper",
+      "url": "https://github.com/voq30113-bit/midas-smc-scalper",
+      "updated_at": "2026-12-07T13:38:10Z",
+      "stars": 1,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "MIDAS_Gold_SMC_v3.4.mq5",
+          "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07"
+        },
+        {
+          "path": "tools/MIDAS_DukaImport.mq5",
+          "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471"
+        },
+        {
+          "path": "tools/MIDAS_ExportBars.mq5",
+          "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e"
+        }
+      ],
+      "commit": "8edd910414231222e5541ec9007a11da49c2be04",
       "tree_truncated": false
     },
     {
@@ -332,33 +310,86 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 1,
-    "failed": 0,
+    "visited": 6,
+    "failed": 1,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/Favour-fundz/gold-hunter-aI/7dc87aa37f919d42b45b5604924598df3a1e46ee/GoldHunterAI.mq5",
-        "repository": "Favour-fundz/gold-hunter-aI",
-        "path": "GoldHunterAI.mq5",
-        "sha256": "6140e03d17cb4a2f2c1651dc7930ec4843c02a231351db504a6c9b0188ac2f20",
-        "bytes": 3653,
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/8edd910414231222e5541ec9007a11da49c2be04/tools/MIDAS_ExportBars.mq5",
+        "repository": "voq30113-bit/midas-smc-scalper",
+        "path": "tools/MIDAS_ExportBars.mq5",
+        "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
+        "bytes": 1566,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796611230.1276062
+        "received_unix": 1796651398.7851887
+      },
+      {
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/8edd910414231222e5541ec9007a11da49c2be04/MIDAS_SMC_v4.mq5",
+        "repository": "voq30113-bit/midas-smc-scalper",
+        "path": "MIDAS_SMC_v4.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1796651398.702621
+      },
+      {
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/8edd910414231222e5541ec9007a11da49c2be04/tools/MIDAS_DukaImport.mq5",
+        "repository": "voq30113-bit/midas-smc-scalper",
+        "path": "tools/MIDAS_DukaImport.mq5",
+        "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
+        "bytes": 2815,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796651397.2447286
+      },
+      {
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/8edd910414231222e5541ec9007a11da49c2be04/MIDAS_Gold_SMC_v3.4.mq5",
+        "repository": "voq30113-bit/midas-smc-scalper",
+        "path": "MIDAS_Gold_SMC_v3.4.mq5",
+        "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
+        "bytes": 110727,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796651397.1665874
+      },
+      {
+        "url": "https://raw.githubusercontent.com/imange2010/killerscalper/1e0c1d47ddd0e8df8c928607c5c1047b5de08479/KILLER_SCALPER_EA.mq5",
+        "repository": "imange2010/killerscalper",
+        "path": "KILLER_SCALPER_EA.mq5",
+        "sha256": "6fa5a22b95e92ecf8c3ead58248472c4ad7712101e2ae5ade0c5763402ef772b",
+        "bytes": 8768,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796651397.0680788
+      },
+      {
+        "url": "https://raw.githubusercontent.com/imange2010/killerscalper/1e0c1d47ddd0e8df8c928607c5c1047b5de08479/.github/workflows/KILLER_SCALPER_EA.mq5",
+        "repository": "imange2010/killerscalper",
+        "path": ".github/workflows/KILLER_SCALPER_EA.mq5",
+        "sha256": "fbba86c01f706342d58c16ef9c7f3c043cecb54c69f8d723e534db3bb44db972",
+        "bytes": 4118,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796651396.99761
+      },
+      {
+        "url": "https://raw.githubusercontent.com/brzozanet/dax-boot/319d1632e92d0bd64a84d73a9207e1ec1ae6acfb/DAXBoot.mq5",
+        "repository": "brzozanet/dax-boot",
+        "path": "DAXBoot.mq5",
+        "sha256": "f5071468095b91348174bf3c887c15008fdcb70c2e94a4facd04329159082c2c",
+        "bytes": 39132,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1796651396.9055884
       }
     ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1796611232.9889083,
-    "frontier_total_seen": 931
+    "current_repository": "voq30113-bit/midas-smc-scalper",
+    "observed_unix": 1796651398.7887447,
+    "frontier_total_seen": 938
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-92b1e4a4c2d6",
+    "mission_run_id": "mission-b89f5ac766d7",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-a86a2dc2a59f",
+    "fleet_run_id": "fleet-1db132fe4275",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -370,8 +401,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 4,
-    "open_findings": 1227,
+    "new_findings": 14,
+    "open_findings": 1241,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
