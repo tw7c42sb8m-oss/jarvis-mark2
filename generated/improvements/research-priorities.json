@@ -12,20 +12,26 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
+    "repository": "alkiz/xauusd-scalping-cent",
+    "source_files": 8,
+    "license": "MIT",
+    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
+  },
+  {
     "repository": "geraked/metatrader5",
     "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "kibetval/forex-scalper-bot",
-    "source_files": 1,
+    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+    "source_files": 2,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },
   {
     "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-    "source_files": 7,
+    "source_files": 1,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },
@@ -34,12 +40,6 @@
     "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
-  },
-  {
-    "repository": "voq30113-bit/midas-smc-scalper",
-    "source_files": 3,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
   },
   {
     "repository": "yulz008/GOLD_ORB",

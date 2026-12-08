@@ -39,13 +39,13 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796701128.0476308
+    "last_reviewed_unix": 1796744432.611206
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
     "url": "https://github.com/EarnForex/PositionSizer",
     "updated_at": "2026-11-10T08:58:54Z",
-    "stars": 621,
+    "stars": 622,
     "license": "Apache-2.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -67,13 +67,13 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796701128.0476308
+    "last_reviewed_unix": 1796744432.611206
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
     "url": "https://github.com/yulz008/GOLD_ORB",
     "updated_at": "2023-07-29T05:42:05Z",
-    "stars": 352,
+    "stars": 353,
     "license": null,
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -95,7 +95,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796701128.0476308
+    "last_reviewed_unix": 1796744432.611206
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -123,7 +123,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796701128.0476308
+    "last_reviewed_unix": 1796744432.611206
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -165,7 +165,119 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796701128.0476308
+    "last_reviewed_unix": 1796744432.611206
+  },
+  "michaelmloyi-netizen/mql5-market-shift-scalper": {
+    "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
+    "url": "https://github.com/michaelmloyi-netizen/mql5-market-shift-scalper",
+    "updated_at": "2026-12-08T01:24:30Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "mql5/Experts/MarketShiftScalper/MarketShiftScalper.mq5",
+        "sha256": "ad38c3f087a54b6395912aa149911ed8ea2bbe9871eb52d3978ab3fe1ff76e15",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "ddd4c7129e84ccbe5688069fc166999e60d1c170",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796744432.611206
+  },
+  "iantaurus2000-lab/XAUUSD-Scalping-V4": {
+    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+    "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
+    "updated_at": "2026-12-08T05:34:57Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "mt5/Experts/uji-test-mt5.mq5",
+        "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "MT5_EA_Test/uji-test-mt5.mq5",
+        "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "c7eba0473606b0dddf606447de4173514fdba4f9",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796744432.611206
+  },
+  "alkiz/xauusd-scalping-cent": {
+    "repository": "alkiz/xauusd-scalping-cent",
+    "url": "https://github.com/alkiz/xauusd-scalping-cent",
+    "updated_at": "2026-12-08T11:18:11Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ea-adapted/ALKIZ_v1_0.mq5",
+        "sha256": "f32c40ef46e81695a273090f700a579e74395a815fc53945cd459890313e53ce",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "ea-adapted/ALKIZ_v1_1.mq5",
+        "sha256": "6fa95c15c3a80fddb9ebdc54bdf5959b887fb94b95c5f4921faff65d2a3cbaf9",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1796744432.611206
   },
   "voq30113-bit/midas-smc-scalper": {
     "repository": "voq30113-bit/midas-smc-scalper",
@@ -234,34 +346,6 @@
       }
     ],
     "commit": "d07e7a1bd5cd0465a9cd0cbeaca5ba6de2116785",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1796701128.0476308
-  },
-  "michaelmloyi-netizen/mql5-market-shift-scalper": {
-    "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-    "url": "https://github.com/michaelmloyi-netizen/mql5-market-shift-scalper",
-    "updated_at": "2026-12-08T01:24:30Z",
-    "stars": 0,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "mql5/Experts/MarketShiftScalper/MarketShiftScalper.mq5",
-        "sha256": "ad38c3f087a54b6395912aa149911ed8ea2bbe9871eb52d3978ab3fe1ff76e15",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "ddd4c7129e84ccbe5688069fc166999e60d1c170",
     "tree_truncated": false,
     "last_reviewed_unix": 1796701128.0476308
   },
@@ -362,90 +446,6 @@
     "commit": "7dc87aa37f919d42b45b5604924598df3a1e46ee",
     "tree_truncated": false,
     "last_reviewed_unix": 1796611229.9862154
-  },
-  "iantaurus2000-lab/XAUUSD-Scalping-V4": {
-    "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "url": "https://github.com/iantaurus2000-lab/XAUUSD-Scalping-V4",
-    "updated_at": "2026-12-06T15:09:19Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "mt5/Experts/uji-test-mt5.mq5",
-        "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "MT5_EA_Test/uji-test-mt5.mq5",
-        "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "67c227f880a66e2f73405fff0b23a1a5f959be4c",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1796589748.2814772
-  },
-  "alkiz/xauusd-scalping-cent": {
-    "repository": "alkiz/xauusd-scalping-cent",
-    "url": "https://github.com/alkiz/xauusd-scalping-cent",
-    "updated_at": "2026-12-04T01:52:37Z",
-    "stars": 0,
-    "license": "MIT",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ea-adapted/XAU_Cent_Scalper_M5.mq5",
-        "sha256": "fa48ae0fa93e333cd260026f591934f82299121fd8d850753925357711ba0797",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "ea-adapted/XAU_Trend_Scalper_M1.mq5",
-        "sha256": "6bd4f512542b91ad2dd5c3f461ff5d20e42de1a218be7c65132f5d143bfe03a5",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "fd3bb34af770f61cab5ca73926e7caa5b320cfbc",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1796396616.1696584
   },
   "Mfalmeh/Aurex": {
     "repository": "Mfalmeh/Aurex",

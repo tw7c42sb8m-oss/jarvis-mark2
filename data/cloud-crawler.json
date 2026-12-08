@@ -1,121 +1,120 @@
 {
   "status": "BOUNDED_CRAWL_COMPLETE",
-  "visited": 11,
-  "failed": 1,
+  "visited": 10,
+  "failed": 2,
   "current_url": null,
-  "queue_remaining": 0,
+  "queue_remaining": 4,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/506c7f140c75c271c4bf939ea65b81378aa32b64/tools/MIDAS_ExportBars.mq5",
-      "repository": "voq30113-bit/midas-smc-scalper",
-      "path": "tools/MIDAS_ExportBars.mq5",
-      "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
-      "bytes": 1566,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1796701131.1947253
-    },
-    {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/506c7f140c75c271c4bf939ea65b81378aa32b64/MIDAS_SMC_v4.mq5",
-      "repository": "voq30113-bit/midas-smc-scalper",
-      "path": "MIDAS_SMC_v4.mq5",
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/c7eba0473606b0dddf606447de4173514fdba4f9/mt5/Experts/RayyanD1Standalone.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/RayyanD1Standalone.mq5",
       "result": "FETCH_FAILED",
       "error": "Source size limit",
-      "received_unix": 1796701131.0977733
+      "received_unix": 1796744441.8881621
     },
     {
-      "url": "https://raw.githubusercontent.com/michaelmloyi-netizen/mql5-market-shift-scalper/ddd4c7129e84ccbe5688069fc166999e60d1c170/mql5/Include/MarketShiftScalper/ZoneEngine.mqh",
-      "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-      "path": "mql5/Include/MarketShiftScalper/ZoneEngine.mqh",
-      "sha256": "c0752ae21e8e0d0396cd802abf2f1fbe4c56a6fe6371b1e3020ec5c6aac2e9f6",
-      "bytes": 4240,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1796701131.0000372
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/c7eba0473606b0dddf606447de4173514fdba4f9/mt5/Experts/Rayyan4GatewayEA.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/Rayyan4GatewayEA.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1796744441.3638692
     },
     {
-      "url": "https://raw.githubusercontent.com/michaelmloyi-netizen/mql5-market-shift-scalper/ddd4c7129e84ccbe5688069fc166999e60d1c170/mql5/Include/MarketShiftScalper/Types.mqh",
-      "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-      "path": "mql5/Include/MarketShiftScalper/Types.mqh",
-      "sha256": "d33301118e14c70625c41df7d0b15723053fb9d1fd3b1dae5c8be8e1a44ccf92",
-      "bytes": 2007,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M5_v2.mq5",
+      "sha256": "a62a9f25502398d9d1b6c9164672a119445fe217518e0059cb84f7bd4286071d",
+      "bytes": 24753,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701130.922014
+      "received_unix": 1796744440.8830755
     },
     {
-      "url": "https://raw.githubusercontent.com/michaelmloyi-netizen/mql5-market-shift-scalper/ddd4c7129e84ccbe5688069fc166999e60d1c170/mql5/Include/MarketShiftScalper/TelemetryLogger.mqh",
-      "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-      "path": "mql5/Include/MarketShiftScalper/TelemetryLogger.mqh",
-      "sha256": "f4e196712a3c0f26113ed5b7f59dce7ee25f123240bd0f7b18d876cf350aa459",
-      "bytes": 2472,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M30_v102.mq5",
+      "sha256": "4217d0ce7f033a0430140cb81f6d78f3b59721793fd2a688ce30468ccfbdaac9",
+      "bytes": 27253,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701130.8297892
+      "received_unix": 1796744440.7382772
     },
     {
-      "url": "https://raw.githubusercontent.com/michaelmloyi-netizen/mql5-market-shift-scalper/ddd4c7129e84ccbe5688069fc166999e60d1c170/mql5/Include/MarketShiftScalper/StructureEngine.mqh",
-      "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-      "path": "mql5/Include/MarketShiftScalper/StructureEngine.mqh",
-      "sha256": "66df6b921b6fb17a0665ecd34014bb316f808249f34b341a8c9617d256760150",
-      "bytes": 5488,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/XAU_Trend_Scalper_M30.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M30.mq5",
+      "sha256": "5b7f914e0a91e2b5a0fa993b78a355ef890674d9fd61df4da139bc148c05fff9",
+      "bytes": 26015,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701130.7557077
+      "received_unix": 1796744439.877433
     },
     {
-      "url": "https://raw.githubusercontent.com/michaelmloyi-netizen/mql5-market-shift-scalper/ddd4c7129e84ccbe5688069fc166999e60d1c170/mql5/Include/MarketShiftScalper/RiskGuardEngine.mqh",
-      "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-      "path": "mql5/Include/MarketShiftScalper/RiskGuardEngine.mqh",
-      "sha256": "8333ad6f22472db2b086b5b02abd156aecef58eae7bb7300357990e4365f93ac",
-      "bytes": 12871,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/XAU_Trend_Scalper_M1.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Trend_Scalper_M1.mq5",
+      "sha256": "6bd4f512542b91ad2dd5c3f461ff5d20e42de1a218be7c65132f5d143bfe03a5",
+      "bytes": 27270,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701130.6518512
+      "received_unix": 1796744439.481004
     },
     {
-      "url": "https://raw.githubusercontent.com/michaelmloyi-netizen/mql5-market-shift-scalper/ddd4c7129e84ccbe5688069fc166999e60d1c170/mql5/Include/MarketShiftScalper/EntrySignalEngine.mqh",
-      "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-      "path": "mql5/Include/MarketShiftScalper/EntrySignalEngine.mqh",
-      "sha256": "2bf0e86de7339d43ab24e3721fc0b38d8da33b4c22d26d285e9672e98a9c10cb",
-      "bytes": 7404,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/XAU_Cent_Scalper_M5.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/XAU_Cent_Scalper_M5.mq5",
+      "sha256": "fa48ae0fa93e333cd260026f591934f82299121fd8d850753925357711ba0797",
+      "bytes": 27857,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701130.5815463
+      "received_unix": 1796744439.2648518
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/506c7f140c75c271c4bf939ea65b81378aa32b64/tools/MIDAS_DukaImport.mq5",
-      "repository": "voq30113-bit/midas-smc-scalper",
-      "path": "tools/MIDAS_DukaImport.mq5",
-      "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
-      "bytes": 2815,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/ALKIZ_v1_2.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/ALKIZ_v1_2.mq5",
+      "sha256": "d103b3b13bdedc2d72adb263c8bae32b22ba289e3e617965c1d035ca96c139f2",
+      "bytes": 28970,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701128.5210774
+      "received_unix": 1796744438.9607112
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/506c7f140c75c271c4bf939ea65b81378aa32b64/MIDAS_Gold_SMC_v3.4.mq5",
-      "repository": "voq30113-bit/midas-smc-scalper",
-      "path": "MIDAS_Gold_SMC_v3.4.mq5",
-      "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
-      "bytes": 110727,
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/c7eba0473606b0dddf606447de4173514fdba4f9/MT5_EA_Test/uji-test-mt5.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "MT5_EA_Test/uji-test-mt5.mq5",
+      "sha256": "7e3e62f04b8881335acc432d7050aacbd7d88758bea6ac722579af27173fcdc9",
+      "bytes": 28160,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701128.4132833
+      "received_unix": 1796744434.1157045
     },
     {
-      "url": "https://raw.githubusercontent.com/michaelmloyi-netizen/mql5-market-shift-scalper/ddd4c7129e84ccbe5688069fc166999e60d1c170/mql5/Experts/MarketShiftScalper/MarketShiftScalper.mq5",
-      "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
-      "path": "mql5/Experts/MarketShiftScalper/MarketShiftScalper.mq5",
-      "sha256": "ad38c3f087a54b6395912aa149911ed8ea2bbe9871eb52d3978ab3fe1ff76e15",
-      "bytes": 10825,
+      "url": "https://raw.githubusercontent.com/iantaurus2000-lab/XAUUSD-Scalping-V4/c7eba0473606b0dddf606447de4173514fdba4f9/mt5/Experts/uji-test-mt5.mq5",
+      "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "path": "mt5/Experts/uji-test-mt5.mq5",
+      "sha256": "b7ed80cf8706cd6dd2ede37163494568f64e7297e5dd547c10ca4528241837ce",
+      "bytes": 28929,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701128.2828135
+      "received_unix": 1796744433.7588458
     },
     {
-      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/d07e7a1bd5cd0465a9cd0cbeaca5ba6de2116785/ForexScalperEA.mq5",
-      "repository": "kibetval/forex-scalper-bot",
-      "path": "ForexScalperEA.mq5",
-      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-      "bytes": 10639,
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/ALKIZ_v1_1.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/ALKIZ_v1_1.mq5",
+      "sha256": "6fa95c15c3a80fddb9ebdc54bdf5959b887fb94b95c5f4921faff65d2a3cbaf9",
+      "bytes": 26551,
       "result": "SOURCE_SAVED",
-      "received_unix": 1796701128.17214
+      "received_unix": 1796744433.3514478
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alkiz/xauusd-scalping-cent/ae16c0c296b47822d2386f7e8e0576ed41ebe3e2/ea-adapted/ALKIZ_v1_0.mq5",
+      "repository": "alkiz/xauusd-scalping-cent",
+      "path": "ea-adapted/ALKIZ_v1_0.mq5",
+      "sha256": "f32c40ef46e81695a273090f700a579e74395a815fc53945cd459890313e53ce",
+      "bytes": 26220,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1796744432.8500595
     }
   ],
   "external_code_executed": false,
-  "current_repository": "voq30113-bit/midas-smc-scalper",
-  "observed_unix": 1796701131.2002015,
+  "current_repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
+  "observed_unix": 1796744441.8911624,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -791,6 +790,46 @@
       "alkiz/xauusd-scalping-cent",
       "82f3377a8e7f682ae14b62760ec892ef064daba7",
       "ea-adapted/XAU_Cent_Scalper_M5.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/ALKIZ_v1_0.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/ALKIZ_v1_1.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/ALKIZ_v1_2.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/XAU_Cent_Scalper_M5.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/XAU_Trend_Scalper_M1.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/XAU_Trend_Scalper_M30.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/XAU_Trend_Scalper_M30_v102.mq5"
+    ],
+    [
+      "alkiz/xauusd-scalping-cent",
+      "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "ea-adapted/XAU_Trend_Scalper_M5_v2.mq5"
     ],
     [
       "alkiz/xauusd-scalping-cent",
@@ -2235,6 +2274,26 @@
     [
       "iantaurus2000-lab/XAUUSD-Scalping-V4",
       "c7178fad1577be5a16361abfebf82eb256438939",
+      "mt5/Experts/uji-test-mt5.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "c7eba0473606b0dddf606447de4173514fdba4f9",
+      "MT5_EA_Test/uji-test-mt5.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "c7eba0473606b0dddf606447de4173514fdba4f9",
+      "mt5/Experts/Rayyan4GatewayEA.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "c7eba0473606b0dddf606447de4173514fdba4f9",
+      "mt5/Experts/RayyanD1Standalone.mq5"
+    ],
+    [
+      "iantaurus2000-lab/XAUUSD-Scalping-V4",
+      "c7eba0473606b0dddf606447de4173514fdba4f9",
       "mt5/Experts/uji-test-mt5.mq5"
     ],
     [
