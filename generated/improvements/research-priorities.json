@@ -12,20 +12,20 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "brzozanet/dax-boot",
-    "source_files": 1,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
-  },
-  {
     "repository": "geraked/metatrader5",
     "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "imange2010/killerscalper",
-    "source_files": 2,
+    "repository": "kibetval/forex-scalper-bot",
+    "source_files": 1,
+    "license": null,
+    "next_action": "REVIEW_LICENSE"
+  },
+  {
+    "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
+    "source_files": 7,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },
