@@ -39,13 +39,13 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
     "url": "https://github.com/EarnForex/PositionSizer",
     "updated_at": "2026-11-10T08:58:54Z",
-    "stars": 622,
+    "stars": 623,
     "license": "Apache-2.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -67,7 +67,7 @@
     ],
     "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,13 +95,13 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
     "url": "https://github.com/EA31337/EA31337",
     "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1398,
+    "stars": 1399,
     "license": "GPL-3.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -123,7 +123,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -165,7 +165,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "michaelmloyi-netizen/mql5-market-shift-scalper": {
     "repository": "michaelmloyi-netizen/mql5-market-shift-scalper",
@@ -193,7 +193,7 @@
     ],
     "commit": "ddd4c7129e84ccbe5688069fc166999e60d1c170",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "iantaurus2000-lab/XAUUSD-Scalping-V4": {
     "repository": "iantaurus2000-lab/XAUUSD-Scalping-V4",
@@ -235,7 +235,7 @@
     ],
     "commit": "c7eba0473606b0dddf606447de4173514fdba4f9",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "alkiz/xauusd-scalping-cent": {
     "repository": "alkiz/xauusd-scalping-cent",
@@ -277,7 +277,7 @@
     ],
     "commit": "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
     "tree_truncated": false,
-    "last_reviewed_unix": 1796744432.611206
+    "last_reviewed_unix": 1796781403.176583
   },
   "voq30113-bit/midas-smc-scalper": {
     "repository": "voq30113-bit/midas-smc-scalper",

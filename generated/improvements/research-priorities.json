@@ -13,7 +13,7 @@
   },
   {
     "repository": "alkiz/xauusd-scalping-cent",
-    "source_files": 8,
+    "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
