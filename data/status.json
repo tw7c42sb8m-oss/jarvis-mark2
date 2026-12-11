@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1796944022.2572222,
+  "observed_unix": 1796990910.9571028,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -12,7 +12,7 @@
       "repository": "EA31337/EA31337",
       "url": "https://github.com/EA31337/EA31337",
       "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1401,
+      "stars": 1402,
       "license": "GPL-3.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -155,7 +155,17 @@
       "files": [
         {
           "path": "ForexScalperEA.mq5",
-          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "5290aad4fbeb59189340c47c9d3c814c93f2d701",
@@ -205,7 +215,7 @@
     {
       "repository": "voq30113-bit/midas-smc-scalper",
       "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-      "updated_at": "2026-12-10T16:51:15Z",
+      "updated_at": "2026-12-11T11:50:15Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -224,7 +234,7 @@
           "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e"
         }
       ],
-      "commit": "9bb5937f973d8778c28537ababac41a665744f99",
+      "commit": "61f95b2b4a364f2d1637058add0dbdeb69474c71",
       "tree_truncated": false
     },
     {
@@ -330,68 +340,59 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 4,
+    "visited": 3,
     "failed": 1,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/9bb5937f973d8778c28537ababac41a665744f99/tools/MIDAS_ExportBars.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/tools/MIDAS_ExportBars.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_ExportBars.mq5",
         "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
         "bytes": 1566,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796944025.5285134
+        "received_unix": 1796990914.6316452
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/9bb5937f973d8778c28537ababac41a665744f99/MIDAS_SMC_v4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/MIDAS_SMC_v4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_SMC_v4.mq5",
         "result": "FETCH_FAILED",
         "error": "Source size limit",
-        "received_unix": 1796944025.38435
+        "received_unix": 1796990914.50025
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/9bb5937f973d8778c28537ababac41a665744f99/tools/MIDAS_DukaImport.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/tools/MIDAS_DukaImport.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_DukaImport.mq5",
         "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
         "bytes": 2815,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796944022.7761092
+        "received_unix": 1796990911.3519082
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/9bb5937f973d8778c28537ababac41a665744f99/MIDAS_Gold_SMC_v3.4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/MIDAS_Gold_SMC_v3.4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_Gold_SMC_v3.4.mq5",
         "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
         "bytes": 110727,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796944022.6396813
-      },
-      {
-        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/5290aad4fbeb59189340c47c9d3c814c93f2d701/ForexScalperEA.mq5",
-        "repository": "kibetval/forex-scalper-bot",
-        "path": "ForexScalperEA.mq5",
-        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-        "bytes": 10639,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1796944022.4408422
+        "received_unix": 1796990911.1706178
       }
     ],
     "external_code_executed": false,
     "current_repository": "voq30113-bit/midas-smc-scalper",
-    "observed_unix": 1796944025.5341387,
-    "frontier_total_seen": 979
+    "observed_unix": 1796990914.633726,
+    "frontier_total_seen": 983
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-6748ce84c473",
+    "mission_run_id": "mission-5556f7d69218",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-0e502674184b",
+    "fleet_run_id": "fleet-5c8413ae32ad",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -403,8 +404,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 9,
-    "open_findings": 1281,
+    "new_findings": 5,
+    "open_findings": 1286,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
