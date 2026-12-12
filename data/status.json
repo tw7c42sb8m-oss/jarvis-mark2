@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1796990910.9571028,
+  "observed_unix": 1797055075.57768,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -215,7 +215,7 @@
     {
       "repository": "voq30113-bit/midas-smc-scalper",
       "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-      "updated_at": "2026-12-11T11:50:15Z",
+      "updated_at": "2026-12-12T05:55:22Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -234,14 +234,14 @@
           "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e"
         }
       ],
-      "commit": "61f95b2b4a364f2d1637058add0dbdeb69474c71",
+      "commit": "e16ae95d076458af34b72cfcdca1e6f2b7e37d43",
       "tree_truncated": false
     },
     {
       "repository": "yulz008/GOLD_ORB",
       "url": "https://github.com/yulz008/GOLD_ORB",
       "updated_at": "2023-07-29T05:42:05Z",
-      "stars": 356,
+      "stars": 357,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -346,53 +346,53 @@
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/tools/MIDAS_ExportBars.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/tools/MIDAS_ExportBars.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_ExportBars.mq5",
         "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
         "bytes": 1566,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796990914.6316452
+        "received_unix": 1797055079.2684507
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/MIDAS_SMC_v4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/MIDAS_SMC_v4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_SMC_v4.mq5",
         "result": "FETCH_FAILED",
         "error": "Source size limit",
-        "received_unix": 1796990914.50025
+        "received_unix": 1797055079.0823164
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/tools/MIDAS_DukaImport.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/tools/MIDAS_DukaImport.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_DukaImport.mq5",
         "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
         "bytes": 2815,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796990911.3519082
+        "received_unix": 1797055076.080655
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/61f95b2b4a364f2d1637058add0dbdeb69474c71/MIDAS_Gold_SMC_v3.4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/MIDAS_Gold_SMC_v3.4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_Gold_SMC_v3.4.mq5",
         "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
         "bytes": 110727,
         "result": "SOURCE_SAVED",
-        "received_unix": 1796990911.1706178
+        "received_unix": 1797055075.9111838
       }
     ],
     "external_code_executed": false,
     "current_repository": "voq30113-bit/midas-smc-scalper",
-    "observed_unix": 1796990914.633726,
-    "frontier_total_seen": 983
+    "observed_unix": 1797055079.2713985,
+    "frontier_total_seen": 987
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-5556f7d69218",
+    "mission_run_id": "mission-c80968e5bbb6",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-5c8413ae32ad",
+    "fleet_run_id": "fleet-af14024612bf",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -405,7 +405,7 @@
       "launched": 24
     },
     "new_findings": 5,
-    "open_findings": 1286,
+    "open_findings": 1291,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
