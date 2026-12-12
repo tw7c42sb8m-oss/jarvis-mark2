@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797055075.57768,
+  "observed_unix": 1797114528.5464447,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -12,7 +12,7 @@
       "repository": "EA31337/EA31337",
       "url": "https://github.com/EA31337/EA31337",
       "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1402,
+      "stars": 1403,
       "license": "GPL-3.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -38,7 +38,7 @@
     {
       "repository": "EarnForex/PositionSizer",
       "url": "https://github.com/EarnForex/PositionSizer",
-      "updated_at": "2026-11-10T08:58:54Z",
+      "updated_at": "2026-12-12T12:44:48Z",
       "stars": 623,
       "license": "Apache-2.0",
       "performance": null,
@@ -46,68 +46,41 @@
       "files": [
         {
           "path": "MQL5/Experts/Position Sizer/Position Sizer.mq5",
-          "sha256": "e8489467c0b4d8791524cacce5dba02f0c9dca8853ae131452f3208ee0ebf3c9",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "3b99c9dcc060bee8b9ebd602cc2556a8b41c9857",
-      "tree_truncated": false
-    },
-    {
-      "repository": "alkiz/xauusd-scalping-cent",
-      "url": "https://github.com/alkiz/xauusd-scalping-cent",
-      "updated_at": "2026-12-08T11:18:11Z",
-      "stars": 0,
-      "license": "MIT",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "ea-adapted/ALKIZ_v1_0.mq5",
-          "sha256": "f32c40ef46e81695a273090f700a579e74395a815fc53945cd459890313e53ce",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "d8787694375c5356a54f363da1c77e9d77abb417d4d6375b95e42fe9840c2864"
         },
         {
-          "path": "ea-adapted/ALKIZ_v1_1.mq5",
-          "sha256": "6fa95c15c3a80fddb9ebdc54bdf5959b887fb94b95c5f4921faff65d2a3cbaf9",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "MQL4/Experts/Position Sizer/Defines.mqh",
+          "sha256": "97a07aa088148fe2c1181d6fac4e8a9bd58f3b08ea47b0cb55b0a0cdaa125a18"
+        },
+        {
+          "path": "MQL4/Experts/Position Sizer/HorizontalRadioGroup.mqh",
+          "sha256": "f4692d5785c6269f8d50ccf67b259e2b05bdb7e3a15cd276da72904d88626ffd"
+        },
+        {
+          "path": "MQL4/Experts/Position Sizer/PortfolioMargin.mqh",
+          "sha256": "53d8f1586d9c825c9b4765d1ab0ba128dd8ff2535e7ac3eb289e8df02a38d782"
+        },
+        {
+          "path": "MQL4/Experts/Position Sizer/PortfolioRisk.mqh",
+          "sha256": "848461251fc0e066248c80f7a331a745abdb887ea48018f44e8a55edb2048942"
+        },
+        {
+          "path": "MQL4/Experts/Position Sizer/Position Sizer Trading.mqh",
+          "sha256": "cccb75cb3621a9e8dd8d3f0c1c86e6c88765108bb2614fc0dcf1eca185b0aa3d"
+        },
+        {
+          "path": "MQL4/Experts/Position Sizer/TesterSupport.mqh",
+          "sha256": "d44a8f85a62fd907fec38f5eef95f0feabadf21709e477c8a1c4fccb41bd4a2b"
         }
       ],
-      "commit": "ae16c0c296b47822d2386f7e8e0576ed41ebe3e2",
+      "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
       "tree_truncated": false
     },
     {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
-      "stars": 727,
+      "stars": 728,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -213,9 +186,26 @@
       "tree_truncated": false
     },
     {
+      "repository": "vespers2026/TrendRider-MT5",
+      "url": "https://github.com/vespers2026/TrendRider-MT5",
+      "updated_at": "2026-12-12T21:51:12Z",
+      "stars": 0,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "TrendRider.mq5",
+          "sha256": "4efa7f1049fe15fbd73fd57ac80cf81420f4522e2000de5997636cfb4fbf7e66"
+        }
+      ],
+      "commit": "5dac06692917d0611e9bba539a9f3e8c86aae3a5",
+      "tree_truncated": false
+    },
+    {
       "repository": "voq30113-bit/midas-smc-scalper",
       "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-      "updated_at": "2026-12-12T05:55:22Z",
+      "updated_at": "2026-12-12T22:26:19Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -228,13 +218,9 @@
         {
           "path": "tools/MIDAS_DukaImport.mq5",
           "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471"
-        },
-        {
-          "path": "tools/MIDAS_ExportBars.mq5",
-          "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e"
         }
       ],
-      "commit": "e16ae95d076458af34b72cfcdca1e6f2b7e37d43",
+      "commit": "a4afc1beeb11950df3333c74d66b7593f09b15c1",
       "tree_truncated": false
     },
     {
@@ -339,60 +325,131 @@
     "No LLM connected; this is a deterministic autonomous research worker"
   ],
   "crawler": {
-    "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 3,
-    "failed": 1,
+    "status": "BOUNDED_CRAWL_COMPLETE",
+    "visited": 10,
+    "failed": 2,
     "current_url": null,
-    "queue_remaining": 0,
+    "queue_remaining": 1,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/tools/MIDAS_ExportBars.mq5",
-        "repository": "voq30113-bit/midas-smc-scalper",
-        "path": "tools/MIDAS_ExportBars.mq5",
-        "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
-        "bytes": 1566,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797055079.2684507
-      },
-      {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/MIDAS_SMC_v4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/a4afc1beeb11950df3333c74d66b7593f09b15c1/MIDAS_SMC_v4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_SMC_v4.mq5",
         "result": "FETCH_FAILED",
         "error": "Source size limit",
-        "received_unix": 1797055079.0823164
+        "received_unix": 1797114531.554589
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/tools/MIDAS_DukaImport.mq5",
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL4/Experts/Position%20Sizer/TesterSupport.mqh",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL4/Experts/Position Sizer/TesterSupport.mqh",
+        "sha256": "d44a8f85a62fd907fec38f5eef95f0feabadf21709e477c8a1c4fccb41bd4a2b",
+        "bytes": 19119,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114531.4551983
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL4/Experts/Position%20Sizer/Position%20Sizer.mqh",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL4/Experts/Position Sizer/Position Sizer.mqh",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1797114531.3660002
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL4/Experts/Position%20Sizer/Position%20Sizer%20Trading.mqh",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL4/Experts/Position Sizer/Position Sizer Trading.mqh",
+        "sha256": "cccb75cb3621a9e8dd8d3f0c1c86e6c88765108bb2614fc0dcf1eca185b0aa3d",
+        "bytes": 63035,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114531.207694
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL4/Experts/Position%20Sizer/PortfolioRisk.mqh",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL4/Experts/Position Sizer/PortfolioRisk.mqh",
+        "sha256": "848461251fc0e066248c80f7a331a745abdb887ea48018f44e8a55edb2048942",
+        "bytes": 58742,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114531.1187356
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL4/Experts/Position%20Sizer/PortfolioMargin.mqh",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL4/Experts/Position Sizer/PortfolioMargin.mqh",
+        "sha256": "53d8f1586d9c825c9b4765d1ab0ba128dd8ff2535e7ac3eb289e8df02a38d782",
+        "bytes": 15262,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114530.9982185
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL4/Experts/Position%20Sizer/HorizontalRadioGroup.mqh",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL4/Experts/Position Sizer/HorizontalRadioGroup.mqh",
+        "sha256": "f4692d5785c6269f8d50ccf67b259e2b05bdb7e3a15cd276da72904d88626ffd",
+        "bytes": 8406,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114530.903317
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL4/Experts/Position%20Sizer/Defines.mqh",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL4/Experts/Position Sizer/Defines.mqh",
+        "sha256": "97a07aa088148fe2c1181d6fac4e8a9bd58f3b08ea47b0cb55b0a0cdaa125a18",
+        "bytes": 9358,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114530.7971194
+      },
+      {
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/a4afc1beeb11950df3333c74d66b7593f09b15c1/tools/MIDAS_DukaImport.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "tools/MIDAS_DukaImport.mq5",
         "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
         "bytes": 2815,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797055076.080655
+        "received_unix": 1797114528.9840817
       },
       {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/e16ae95d076458af34b72cfcdca1e6f2b7e37d43/MIDAS_Gold_SMC_v3.4.mq5",
+        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/a4afc1beeb11950df3333c74d66b7593f09b15c1/MIDAS_Gold_SMC_v3.4.mq5",
         "repository": "voq30113-bit/midas-smc-scalper",
         "path": "MIDAS_Gold_SMC_v3.4.mq5",
         "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
         "bytes": 110727,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797055075.9111838
+        "received_unix": 1797114528.8879774
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vespers2026/TrendRider-MT5/5dac06692917d0611e9bba539a9f3e8c86aae3a5/TrendRider.mq5",
+        "repository": "vespers2026/TrendRider-MT5",
+        "path": "TrendRider.mq5",
+        "sha256": "4efa7f1049fe15fbd73fd57ac80cf81420f4522e2000de5997636cfb4fbf7e66",
+        "bytes": 51066,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114528.7601159
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EarnForex/PositionSizer/b59fd2546cef72b5413a0a0c64905903321566a8/MQL5/Experts/Position%20Sizer/Position%20Sizer.mq5",
+        "repository": "EarnForex/PositionSizer",
+        "path": "MQL5/Experts/Position Sizer/Position Sizer.mq5",
+        "sha256": "d8787694375c5356a54f363da1c77e9d77abb417d4d6375b95e42fe9840c2864",
+        "bytes": 75728,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797114528.6486914
       }
     ],
     "external_code_executed": false,
     "current_repository": "voq30113-bit/midas-smc-scalper",
-    "observed_unix": 1797055079.2713985,
-    "frontier_total_seen": 987
+    "observed_unix": 1797114531.5581865,
+    "frontier_total_seen": 999
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-c80968e5bbb6",
+    "mission_run_id": "mission-9283cc5b8531",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-af14024612bf",
+    "fleet_run_id": "fleet-5d591f681463",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -404,8 +461,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 5,
-    "open_findings": 1291,
+    "new_findings": 12,
+    "open_findings": 1303,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
