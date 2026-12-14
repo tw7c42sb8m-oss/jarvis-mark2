@@ -1,67 +1,58 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 5,
+  "visited": 4,
   "failed": 1,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/c7f57140ae14d8f4e6307bbb6586b735b643c7e4/tools/MIDAS_ExportBars.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/tools/MIDAS_ExportBars.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "tools/MIDAS_ExportBars.mq5",
       "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
       "bytes": 1566,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797213612.4211633
+      "received_unix": 1797270071.8879926
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/c7f57140ae14d8f4e6307bbb6586b735b643c7e4/tools/MIDAS_DukaImport.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/MIDAS_SMC_v4.mq5",
+      "repository": "voq30113-bit/midas-smc-scalper",
+      "path": "MIDAS_SMC_v4.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1797270071.734455
+    },
+    {
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/tools/MIDAS_DukaImport.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "tools/MIDAS_DukaImport.mq5",
       "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
       "bytes": 2815,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797213612.2818654
+      "received_unix": 1797270068.1875181
     },
     {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/c7f57140ae14d8f4e6307bbb6586b735b643c7e4/MIDAS_SMC_v4.mq5",
-      "repository": "voq30113-bit/midas-smc-scalper",
-      "path": "MIDAS_SMC_v4.mq5",
-      "result": "FETCH_FAILED",
-      "error": "Source size limit",
-      "received_unix": 1797213612.1101992
-    },
-    {
-      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/c7f57140ae14d8f4e6307bbb6586b735b643c7e4/MIDAS_Gold_SMC_v3.4.mq5",
+      "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/MIDAS_Gold_SMC_v3.4.mq5",
       "repository": "voq30113-bit/midas-smc-scalper",
       "path": "MIDAS_Gold_SMC_v3.4.mq5",
       "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
       "bytes": 110727,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797213611.9421213
+      "received_unix": 1797270068.04537
     },
     {
-      "url": "https://raw.githubusercontent.com/brzozanet/dax-boot/a4b3676e4bbe5db5df5b4d30d4f2281873517fde/DAXBoot.mq5",
+      "url": "https://raw.githubusercontent.com/brzozanet/dax-boot/55d43a2386ae9c37608d398897adf0acb952d32f/DAXBoot.mq5",
       "repository": "brzozanet/dax-boot",
       "path": "DAXBoot.mq5",
       "sha256": "2f6e2c73dfad58d42db07c541f03317bdd07fe762e056ae26dc4428761a0fe60",
       "bytes": 49063,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797213611.767541
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/d82dc70f7febd7d3ff3683636a5f9a305cd2622a/MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5",
-      "sha256": "53b013c94483b6535d3cb23f2f2f7f30006a096d6c6ceb5722fc266cdad181cb",
-      "bytes": 9953,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797213611.6047509
+      "received_unix": 1797270067.5421095
     }
   ],
   "external_code_executed": false,
   "current_repository": "voq30113-bit/midas-smc-scalper",
-  "observed_unix": 1797213612.4235547,
+  "observed_unix": 1797270071.8914907,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -876,6 +867,11 @@
     [
       "brzozanet/dax-boot",
       "319d1632e92d0bd64a84d73a9207e1ec1ae6acfb",
+      "DAXBoot.mq5"
+    ],
+    [
+      "brzozanet/dax-boot",
+      "55d43a2386ae9c37608d398897adf0acb952d32f",
       "DAXBoot.mq5"
     ],
     [
@@ -4032,6 +4028,26 @@
       "voq30113-bit/midas-smc-scalper",
       "3983f3a05b90d5a96f6fed86d195e20b9033de1c",
       "MIDAS_SMC_v4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "414b33db911ceb4fc98a401a1eac55d4de7259c3",
+      "MIDAS_Gold_SMC_v3.4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "414b33db911ceb4fc98a401a1eac55d4de7259c3",
+      "MIDAS_SMC_v4.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "414b33db911ceb4fc98a401a1eac55d4de7259c3",
+      "tools/MIDAS_DukaImport.mq5"
+    ],
+    [
+      "voq30113-bit/midas-smc-scalper",
+      "414b33db911ceb4fc98a401a1eac55d4de7259c3",
+      "tools/MIDAS_ExportBars.mq5"
     ],
     [
       "voq30113-bit/midas-smc-scalper",
