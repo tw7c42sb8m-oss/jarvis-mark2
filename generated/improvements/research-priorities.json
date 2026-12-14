@@ -1,15 +1,15 @@
 [
   {
-    "repository": "EA31337/EA31337",
-    "source_files": 1,
-    "license": "GPL-3.0",
+    "repository": "EarnForex/PositionSizer",
+    "source_files": 0,
+    "license": "Apache-2.0",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "EarnForex/PositionSizer",
+    "repository": "Rdzn00/Gold-Scalper-EA",
     "source_files": 1,
-    "license": "Apache-2.0",
-    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
+    "license": null,
+    "next_action": "REVIEW_LICENSE"
   },
   {
     "repository": "brzozanet/dax-boot",
@@ -19,21 +19,9 @@
   },
   {
     "repository": "geraked/metatrader5",
-    "source_files": 2,
+    "source_files": 0,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
-  },
-  {
-    "repository": "sibvic/mq5-templates",
-    "source_files": 2,
-    "license": "MIT",
-    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
-  },
-  {
-    "repository": "vespers2026/TrendRider-MT5",
-    "source_files": 1,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
   },
   {
     "repository": "voq30113-bit/midas-smc-scalper",
@@ -43,7 +31,7 @@
   },
   {
     "repository": "yulz008/GOLD_ORB",
-    "source_files": 1,
+    "source_files": 0,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   }

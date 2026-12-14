@@ -7,95 +7,69 @@
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "Experts/2MAAOS.mq5",
-        "sha256": "6be9d4196feebe94e7240ddfeb079ed677722735bea4a4c528a05ff17c341d77",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "Experts/2MACDSTO.mq5",
-        "sha256": "b2e3a95fde70c88b46fcab0c635b2b31132e1fe0969c22aeaa76a6b008e60105",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797156239.9680693
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1797213609.2440917
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
     "url": "https://github.com/EarnForex/PositionSizer",
     "updated_at": "2026-12-12T12:44:48Z",
-    "stars": 623,
+    "stars": 624,
     "license": "Apache-2.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "MQL5/Experts/Position Sizer/Position Sizer.mq5",
-        "sha256": "d8787694375c5356a54f363da1c77e9d77abb417d4d6375b95e42fe9840c2864",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797156239.9680693
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1797213609.2440917
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
     "url": "https://github.com/yulz008/GOLD_ORB",
     "updated_at": "2023-07-29T05:42:05Z",
-    "stars": 357,
+    "stars": 358,
     "license": null,
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "GOLD_ORB/GOLD_ORB.mq5",
-        "sha256": "259258ce70cf11fd97fb6d25d51c0f02fa00a24aeab5eeca5f159c1403d0b11f",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797156239.9680693
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1797213609.2440917
+  },
+  "voq30113-bit/midas-smc-scalper": {
+    "repository": "voq30113-bit/midas-smc-scalper",
+    "url": "https://github.com/voq30113-bit/midas-smc-scalper",
+    "updated_at": "2026-12-14T01:54:06Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1797213609.2440917
+  },
+  "brzozanet/dax-boot": {
+    "repository": "brzozanet/dax-boot",
+    "url": "https://github.com/brzozanet/dax-boot",
+    "updated_at": "2026-12-13T19:05:15Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1797213609.2440917
+  },
+  "Rdzn00/Gold-Scalper-EA": {
+    "repository": "Rdzn00/Gold-Scalper-EA",
+    "url": "https://github.com/Rdzn00/Gold-Scalper-EA",
+    "updated_at": "2026-12-13T16:48:24Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1797213609.2440917
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -167,48 +141,6 @@
     "tree_truncated": false,
     "last_reviewed_unix": 1797156239.9680693
   },
-  "voq30113-bit/midas-smc-scalper": {
-    "repository": "voq30113-bit/midas-smc-scalper",
-    "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-    "updated_at": "2026-12-13T09:49:31Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "MIDAS_Gold_SMC_v3.4.mq5",
-        "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "tools/MIDAS_DukaImport.mq5",
-        "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
-        "checks": {
-          "mentions_stop_loss": false,
-          "mentions_take_profit": false,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "d99403b993d1c755ad8c9b36f63da50ad70838ee",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797156239.9680693
-  },
   "vespers2026/TrendRider-MT5": {
     "repository": "vespers2026/TrendRider-MT5",
     "url": "https://github.com/vespers2026/TrendRider-MT5",
@@ -234,34 +166,6 @@
       }
     ],
     "commit": "5dac06692917d0611e9bba539a9f3e8c86aae3a5",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797156239.9680693
-  },
-  "brzozanet/dax-boot": {
-    "repository": "brzozanet/dax-boot",
-    "url": "https://github.com/brzozanet/dax-boot",
-    "updated_at": "2026-12-13T09:02:28Z",
-    "stars": 0,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "DAXBoot.mq5",
-        "sha256": "f5071468095b91348174bf3c887c15008fdcb70c2e94a4facd04329159082c2c",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": true,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "14cbed5318c2b9e7edc472b5c24247351c62f054",
     "tree_truncated": false,
     "last_reviewed_unix": 1797156239.9680693
   },
