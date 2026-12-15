@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797270067.1905024,
+  "observed_unix": 1797343787.9916565,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -12,7 +12,7 @@
       "repository": "EA31337/EA31337",
       "url": "https://github.com/EA31337/EA31337",
       "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1406,
+      "stars": 1407,
       "license": "GPL-3.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -100,7 +100,17 @@
       "files": [
         {
           "path": "DAXBoot.mq5",
-          "sha256": "2f6e2c73dfad58d42db07c541f03317bdd07fe762e056ae26dc4428761a0fe60"
+          "sha256": "2f6e2c73dfad58d42db07c541f03317bdd07fe762e056ae26dc4428761a0fe60",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": true,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "55d43a2386ae9c37608d398897adf0acb952d32f",
@@ -110,7 +120,7 @@
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
-      "stars": 726,
+      "stars": 728,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -151,7 +161,7 @@
       "repository": "sibvic/mq5-templates",
       "url": "https://github.com/sibvic/mq5-templates",
       "updated_at": "2026-12-02T11:10:21Z",
-      "stars": 245,
+      "stars": 246,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -199,15 +209,31 @@
       "files": [
         {
           "path": "MIDAS_Gold_SMC_v3.4.mq5",
-          "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07"
+          "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": true,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         },
         {
           "path": "tools/MIDAS_DukaImport.mq5",
-          "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471"
-        },
-        {
-          "path": "tools/MIDAS_ExportBars.mq5",
-          "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e"
+          "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
+          "checks": {
+            "mentions_stop_loss": false,
+            "mentions_take_profit": false,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "414b33db911ceb4fc98a401a1eac55d4de7259c3",
@@ -316,68 +342,23 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 4,
-    "failed": 1,
+    "visited": 0,
+    "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
-    "recent": [
-      {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/tools/MIDAS_ExportBars.mq5",
-        "repository": "voq30113-bit/midas-smc-scalper",
-        "path": "tools/MIDAS_ExportBars.mq5",
-        "sha256": "64df51862034186fea6e907102f442d569a6004ab54e9330dfc8286ed285759e",
-        "bytes": 1566,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797270071.8879926
-      },
-      {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/MIDAS_SMC_v4.mq5",
-        "repository": "voq30113-bit/midas-smc-scalper",
-        "path": "MIDAS_SMC_v4.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1797270071.734455
-      },
-      {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/tools/MIDAS_DukaImport.mq5",
-        "repository": "voq30113-bit/midas-smc-scalper",
-        "path": "tools/MIDAS_DukaImport.mq5",
-        "sha256": "cf33e3ef21b7822be0bd692f8b647457bb10087fd9dec12af7f0116ebf802471",
-        "bytes": 2815,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797270068.1875181
-      },
-      {
-        "url": "https://raw.githubusercontent.com/voq30113-bit/midas-smc-scalper/414b33db911ceb4fc98a401a1eac55d4de7259c3/MIDAS_Gold_SMC_v3.4.mq5",
-        "repository": "voq30113-bit/midas-smc-scalper",
-        "path": "MIDAS_Gold_SMC_v3.4.mq5",
-        "sha256": "fbd94a775cdffbee256bc08a8603404c5e9dceceba0e11bb6cdd7828c8e98f07",
-        "bytes": 110727,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797270068.04537
-      },
-      {
-        "url": "https://raw.githubusercontent.com/brzozanet/dax-boot/55d43a2386ae9c37608d398897adf0acb952d32f/DAXBoot.mq5",
-        "repository": "brzozanet/dax-boot",
-        "path": "DAXBoot.mq5",
-        "sha256": "2f6e2c73dfad58d42db07c541f03317bdd07fe762e056ae26dc4428761a0fe60",
-        "bytes": 49063,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797270067.5421095
-      }
-    ],
+    "recent": [],
     "external_code_executed": false,
-    "current_repository": "voq30113-bit/midas-smc-scalper",
-    "observed_unix": 1797270071.8914907,
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1797343789.4545217,
     "frontier_total_seen": 1015
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-ebdaed43654a",
+    "mission_run_id": "mission-39fd31a1b5c6",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-2387053a4f9d",
+    "fleet_run_id": "fleet-b2ed8478bbf3",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -389,7 +370,7 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 10,
+    "new_findings": 0,
     "open_findings": 1337,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
