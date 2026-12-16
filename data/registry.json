@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797343787.9916565
+    "last_reviewed_unix": 1797404519.1659248
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797343787.9916565
+    "last_reviewed_unix": 1797404519.1659248
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,12 +95,12 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797343787.9916565
+    "last_reviewed_unix": 1797404519.1659248
   },
   "voq30113-bit/midas-smc-scalper": {
     "repository": "voq30113-bit/midas-smc-scalper",
     "url": "https://github.com/voq30113-bit/midas-smc-scalper",
-    "updated_at": "2026-12-14T14:17:37Z",
+    "updated_at": "2026-12-16T06:42:19Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -135,42 +135,14 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "414b33db911ceb4fc98a401a1eac55d4de7259c3",
+    "commit": "267e13e4b8c7f48eae56129f05ff638cdb6842bd",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797343787.9916565
-  },
-  "brzozanet/dax-boot": {
-    "repository": "brzozanet/dax-boot",
-    "url": "https://github.com/brzozanet/dax-boot",
-    "updated_at": "2026-12-14T12:31:10Z",
-    "stars": 0,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "DAXBoot.mq5",
-        "sha256": "2f6e2c73dfad58d42db07c541f03317bdd07fe762e056ae26dc4428761a0fe60",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": true,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "55d43a2386ae9c37608d398897adf0acb952d32f",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797343787.9916565
+    "last_reviewed_unix": 1797404519.1659248
   },
   "Rdzn00/Gold-Scalper-EA": {
     "repository": "Rdzn00/Gold-Scalper-EA",
     "url": "https://github.com/Rdzn00/Gold-Scalper-EA",
-    "updated_at": "2026-12-13T16:48:24Z",
+    "updated_at": "2026-12-16T06:51:03Z",
     "stars": 0,
     "license": "MIT",
     "performance": null,
@@ -178,7 +150,7 @@
     "files": [
       {
         "path": "MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5",
-        "sha256": "53b013c94483b6535d3cb23f2f2f7f30006a096d6c6ceb5722fc266cdad181cb",
+        "sha256": "d9b080dcfb6755e3adeb0eb929296bfe0e4afc1959a01cbd516ca04624ddc6b2",
         "checks": {
           "mentions_stop_loss": true,
           "mentions_take_profit": false,
@@ -191,9 +163,9 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "d82dc70f7febd7d3ff3683636a5f9a305cd2622a",
+    "commit": "c86bae8e56ea5cfb37e83d8a474ea0cee20df9ae",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797343787.9916565
+    "last_reviewed_unix": 1797404519.1659248
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -221,7 +193,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797343787.9916565
+    "last_reviewed_unix": 1797404519.1659248
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -262,6 +234,76 @@
       }
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797404519.1659248
+  },
+  "memomml/xauusd-scalping-ea": {
+    "repository": "memomml/xauusd-scalping-ea",
+    "url": "https://github.com/memomml/xauusd-scalping-ea",
+    "updated_at": "2026-12-16T05:59:07Z",
+    "stars": 5,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "mql5/AlwaysOnTrendScalperEA.mq5",
+        "sha256": "ae80d6408a70c9857089a0e653d2d490a4322735ccab3da7b2cf73c0f29b2d1d",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": true,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "mql5/BBTrendRunnerEA.mq5",
+        "sha256": "88b9c0354bb95cf8c905a9967b4eadf36b7a3b16a1a922577c00008b905530ea",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "636d5afdacef5c31f294a5b69925785369c05b64",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797404519.1659248
+  },
+  "brzozanet/dax-boot": {
+    "repository": "brzozanet/dax-boot",
+    "url": "https://github.com/brzozanet/dax-boot",
+    "updated_at": "2026-12-14T12:31:10Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "DAXBoot.mq5",
+        "sha256": "2f6e2c73dfad58d42db07c541f03317bdd07fe762e056ae26dc4428761a0fe60",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": true,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "55d43a2386ae9c37608d398897adf0acb952d32f",
     "tree_truncated": false,
     "last_reviewed_unix": 1797343787.9916565
   },
@@ -612,34 +654,6 @@
       }
     ],
     "commit": "0a326f104c020a774a10873099e63d0d5572e42f",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1795924131.8932073
-  },
-  "memomml/xauusd-scalping-ea": {
-    "repository": "memomml/xauusd-scalping-ea",
-    "url": "https://github.com/memomml/xauusd-scalping-ea",
-    "updated_at": "2026-11-28T18:26:31Z",
-    "stars": 2,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "mql5/ScalpingMomentumEA.mq5",
-        "sha256": "f8395ae86bce37cc93e89844bc8fd7299c7ba9520aba751e2a2ee5084ee8c54a",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "1fdff46e657b5e9c42e5ba92cffabcd308156f3d",
     "tree_truncated": false,
     "last_reviewed_unix": 1795924131.8932073
   },
