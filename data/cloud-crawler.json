@@ -1,50 +1,23 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 4,
+  "visited": 1,
   "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/experimental/AlwaysOnTrendScalperEA.mq5",
-      "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/experimental/AlwaysOnTrendScalperEA.mq5",
-      "sha256": "ae80d6408a70c9857089a0e653d2d490a4322735ccab3da7b2cf73c0f29b2d1d",
-      "bytes": 30791,
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/80c82743162121d831c54c7ea43d9f6015063bb6/ForexScalperEA.mq5",
+      "repository": "kibetval/forex-scalper-bot",
+      "path": "ForexScalperEA.mq5",
+      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+      "bytes": 10639,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797466806.6432414
-    },
-    {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/archive/GoldAlphaTripleEA_v5.10.mq5",
-      "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/archive/GoldAlphaTripleEA_v5.10.mq5",
-      "sha256": "bf54de1f7c6cbc83b3f30ce422ba06d2367e0c37c5c04dc21015ef782552de4b",
-      "bytes": 31751,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797466806.567191
-    },
-    {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-      "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-      "sha256": "e230e1d7c31ca29008d8445a31d4f781781f649ea022e2444dde625eaca10bf5",
-      "bytes": 27346,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797466806.4673588
-    },
-    {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/ScalpingMomentumEA.mq5",
-      "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/ScalpingMomentumEA.mq5",
-      "sha256": "a5dc409eea033974533d8d49d5bb5307819fcb7234080fa7ef46a7d4d58f8d1d",
-      "bytes": 105513,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797466806.3601654
+      "received_unix": 1797487751.825647
     }
   ],
   "external_code_executed": false,
-  "current_repository": "memomml/xauusd-scalping-ea",
-  "observed_unix": 1797466806.6478922,
+  "current_repository": "yulz008/GOLD_ORB",
+  "observed_unix": 1797487753.401868,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -2869,6 +2842,11 @@
     [
       "kibetval/forex-scalper-bot",
       "6e04861d5a57a01d07dc773c9622e458cb2b6a0a",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
+      "80c82743162121d831c54c7ea43d9f6015063bb6",
       "ForexScalperEA.mq5"
     ],
     [

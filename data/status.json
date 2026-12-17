@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797466804.8192732,
+  "observed_unix": 1797487751.7103271,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -104,33 +104,6 @@
       "tree_truncated": false
     },
     {
-      "repository": "brzozanet/dax-boot",
-      "url": "https://github.com/brzozanet/dax-boot",
-      "updated_at": "2026-12-14T12:31:10Z",
-      "stars": 0,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "DAXBoot.mq5",
-          "sha256": "2f6e2c73dfad58d42db07c541f03317bdd07fe762e056ae26dc4428761a0fe60",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": true,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "55d43a2386ae9c37608d398897adf0acb952d32f",
-      "tree_truncated": false
-    },
-    {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
@@ -172,6 +145,23 @@
       "tree_truncated": false
     },
     {
+      "repository": "kibetval/forex-scalper-bot",
+      "url": "https://github.com/kibetval/forex-scalper-bot",
+      "updated_at": "2026-12-17T00:52:42Z",
+      "stars": 1,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "ForexScalperEA.mq5",
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
+        }
+      ],
+      "commit": "80c82743162121d831c54c7ea43d9f6015063bb6",
+      "tree_truncated": false
+    },
+    {
       "repository": "memomml/xauusd-scalping-ea",
       "url": "https://github.com/memomml/xauusd-scalping-ea",
       "updated_at": "2026-12-16T17:05:07Z",
@@ -207,22 +197,6 @@
           },
           "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
           "profitability": "UNPROVEN"
-        },
-        {
-          "path": "mql5/ScalpingMomentumEA.mq5",
-          "sha256": "a5dc409eea033974533d8d49d5bb5307819fcb7234080fa7ef46a7d4d58f8d1d"
-        },
-        {
-          "path": "mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-          "sha256": "e230e1d7c31ca29008d8445a31d4f781781f649ea022e2444dde625eaca10bf5"
-        },
-        {
-          "path": "mql5/archive/GoldAlphaTripleEA_v5.10.mq5",
-          "sha256": "bf54de1f7c6cbc83b3f30ce422ba06d2367e0c37c5c04dc21015ef782552de4b"
-        },
-        {
-          "path": "mql5/experimental/AlwaysOnTrendScalperEA.mq5",
-          "sha256": "ae80d6408a70c9857089a0e653d2d490a4322735ccab3da7b2cf73c0f29b2d1d"
         }
       ],
       "commit": "9e0e77caec232e3d07f89df87899ac800040e55a",
@@ -372,60 +346,33 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 4,
+    "visited": 1,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/experimental/AlwaysOnTrendScalperEA.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/experimental/AlwaysOnTrendScalperEA.mq5",
-        "sha256": "ae80d6408a70c9857089a0e653d2d490a4322735ccab3da7b2cf73c0f29b2d1d",
-        "bytes": 30791,
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/80c82743162121d831c54c7ea43d9f6015063bb6/ForexScalperEA.mq5",
+        "repository": "kibetval/forex-scalper-bot",
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "bytes": 10639,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797466806.6432414
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/archive/GoldAlphaTripleEA_v5.10.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/archive/GoldAlphaTripleEA_v5.10.mq5",
-        "sha256": "bf54de1f7c6cbc83b3f30ce422ba06d2367e0c37c5c04dc21015ef782552de4b",
-        "bytes": 31751,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797466806.567191
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-        "sha256": "e230e1d7c31ca29008d8445a31d4f781781f649ea022e2444dde625eaca10bf5",
-        "bytes": 27346,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797466806.4673588
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/ScalpingMomentumEA.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/ScalpingMomentumEA.mq5",
-        "sha256": "a5dc409eea033974533d8d49d5bb5307819fcb7234080fa7ef46a7d4d58f8d1d",
-        "bytes": 105513,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797466806.3601654
+        "received_unix": 1797487751.825647
       }
     ],
     "external_code_executed": false,
-    "current_repository": "memomml/xauusd-scalping-ea",
-    "observed_unix": 1797466806.6478922,
-    "frontier_total_seen": 1043
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1797487753.401868,
+    "frontier_total_seen": 1044
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-b45a29386bf8",
+    "mission_run_id": "mission-90ac112d3cfb",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-26de09f11844",
+    "fleet_run_id": "fleet-e49311222c5c",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -437,8 +384,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 0,
-    "open_findings": 1359,
+    "new_findings": 4,
+    "open_findings": 1363,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
