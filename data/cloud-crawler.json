@@ -1,122 +1,50 @@
 {
-  "status": "BOUNDED_CRAWL_COMPLETE",
-  "visited": 12,
+  "status": "WATCHING_FOR_SOURCE_UPDATES",
+  "visited": 4,
   "failed": 0,
   "current_url": null,
-  "queue_remaining": 4,
+  "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/GoldAlphaTripleEA_v7.00.mq5",
+      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/experimental/AlwaysOnTrendScalperEA.mq5",
       "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/GoldAlphaTripleEA_v7.00.mq5",
-      "sha256": "5bc9e1511b37d33e3fcba3f768575d402a694c48edfe92a770550d7091d69dc3",
-      "bytes": 61835,
+      "path": "mql5/experimental/AlwaysOnTrendScalperEA.mq5",
+      "sha256": "ae80d6408a70c9857089a0e653d2d490a4322735ccab3da7b2cf73c0f29b2d1d",
+      "bytes": 30791,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797444390.9858742
+      "received_unix": 1797466806.6432414
     },
     {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/GoldAlphaTripleEA_v6.10.mq5",
+      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/archive/GoldAlphaTripleEA_v5.10.mq5",
       "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/GoldAlphaTripleEA_v6.10.mq5",
-      "sha256": "870fb1527b4e419238cfd75b884d9595b143bf12bd02834adc4b5f309228edaf",
-      "bytes": 51822,
+      "path": "mql5/archive/GoldAlphaTripleEA_v5.10.mq5",
+      "sha256": "bf54de1f7c6cbc83b3f30ce422ba06d2367e0c37c5c04dc21015ef782552de4b",
+      "bytes": 31751,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797444390.780149
+      "received_unix": 1797466806.567191
     },
     {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Include/GoldScalper/Journal.mqh",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Include/GoldScalper/Journal.mqh",
-      "sha256": "8b9a42480554159a0a2c0f503639ff23a315349adbab281ef12db9bddb5bdcbf",
-      "bytes": 4558,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444390.6411443
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Include/GoldScalper/Gatekeeper.mqh",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Include/GoldScalper/Gatekeeper.mqh",
-      "sha256": "10144c1ba1986b9ee5ac0c0280d2aeb856feaa96dfb5779ef73cbb11a9319bc7",
-      "bytes": 14151,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444390.5172238
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Include/GoldScalper/Common.mqh",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Include/GoldScalper/Common.mqh",
-      "sha256": "9fafe7b9bd84fa69519cf0bf494f3863497c6e16cde9bfb43ba12d01ba321a98",
-      "bytes": 3330,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444390.2147472
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Scripts/GoldScalper/GS_SelfTest.mq5",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Scripts/GoldScalper/GS_SelfTest.mq5",
-      "sha256": "d71a183518ea8ca479b8452cbc084bc8e1bc2f72d7497a81aa968bc5089afa4d",
-      "bytes": 6750,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444390.0013638
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Scripts/GoldScalper/GS_NewsToCsv.mq5",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Scripts/GoldScalper/GS_NewsToCsv.mq5",
-      "sha256": "6c95ce4fd38e4d37747287de719f5cbbdbf57206146a1cb20dcd384e2b063185",
-      "bytes": 3987,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444389.8183453
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5",
-      "sha256": "d9b080dcfb6755e3adeb0eb929296bfe0e4afc1959a01cbd516ca04624ddc6b2",
-      "bytes": 9951,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444389.6256435
-    },
-    {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/GoldAlphaTripleEA_v6.00.mq5",
+      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/archive/BBTrendRunnerEA_v3.60.mq5",
       "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/GoldAlphaTripleEA_v6.00.mq5",
-      "sha256": "01fc473674cc33b44dfc639dd212d7f00c59b864efb8cc204fdd317684a36acf",
-      "bytes": 38628,
+      "path": "mql5/archive/BBTrendRunnerEA_v3.60.mq5",
+      "sha256": "e230e1d7c31ca29008d8445a31d4f781781f649ea022e2444dde625eaca10bf5",
+      "bytes": 27346,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797444386.5748699
+      "received_unix": 1797466806.4673588
     },
     {
-      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/GoldAlphaTripleEA_v5.00.mq5",
+      "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/9e0e77caec232e3d07f89df87899ac800040e55a/mql5/ScalpingMomentumEA.mq5",
       "repository": "memomml/xauusd-scalping-ea",
-      "path": "mql5/GoldAlphaTripleEA_v5.00.mq5",
-      "sha256": "fae6fd14051b8dcc5653cb22c658668b8727f299a21ea73d85b1f16c0d68772f",
-      "bytes": 29915,
+      "path": "mql5/ScalpingMomentumEA.mq5",
+      "sha256": "a5dc409eea033974533d8d49d5bb5307819fcb7234080fa7ef46a7d4d58f8d1d",
+      "bytes": 105513,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797444386.4353898
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Indicators/GoldScalper/GoldMapper.mq5",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Indicators/GoldScalper/GoldMapper.mq5",
-      "sha256": "a3286c07955d4bc3a0521cf154c5b618e1467ac8cfdbd51b013f22e8b2d4046d",
-      "bytes": 13480,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444386.2886474
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/2d4b5449e7b5b0824d98e9bbb43129d4c82d65d5/MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "path": "MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
-      "sha256": "429c75685e459520a2c4643e190d2edb5d252a0e9293e22b90ec95834dcc5754",
-      "bytes": 47190,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797444386.060059
+      "received_unix": 1797466806.3601654
     }
   ],
   "external_code_executed": false,
   "current_repository": "memomml/xauusd-scalping-ea",
-  "observed_unix": 1797444391.0251594,
+  "observed_unix": 1797466806.6478922,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -3107,6 +3035,26 @@
       "memomml/xauusd-scalping-ea",
       "9e0e77caec232e3d07f89df87899ac800040e55a",
       "mql5/GoldAlphaTripleEA_v7.00.mq5"
+    ],
+    [
+      "memomml/xauusd-scalping-ea",
+      "9e0e77caec232e3d07f89df87899ac800040e55a",
+      "mql5/ScalpingMomentumEA.mq5"
+    ],
+    [
+      "memomml/xauusd-scalping-ea",
+      "9e0e77caec232e3d07f89df87899ac800040e55a",
+      "mql5/archive/BBTrendRunnerEA_v3.60.mq5"
+    ],
+    [
+      "memomml/xauusd-scalping-ea",
+      "9e0e77caec232e3d07f89df87899ac800040e55a",
+      "mql5/archive/GoldAlphaTripleEA_v5.10.mq5"
+    ],
+    [
+      "memomml/xauusd-scalping-ea",
+      "9e0e77caec232e3d07f89df87899ac800040e55a",
+      "mql5/experimental/AlwaysOnTrendScalperEA.mq5"
     ],
     [
       "michaelmloyi-netizen/mql5-market-shift-scalper",
