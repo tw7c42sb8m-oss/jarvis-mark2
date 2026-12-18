@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797610927.4139218,
+  "observed_unix": 1797626333.0914629,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -60,23 +60,6 @@
         }
       ],
       "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
-      "tree_truncated": false
-    },
-    {
-      "repository": "LunqFX/mt4-mt5-xauusd-gold-levels",
-      "url": "https://github.com/LunqFX/mt4-mt5-xauusd-gold-levels",
-      "updated_at": "2026-12-18T10:28:46Z",
-      "stars": 0,
-      "license": "MIT",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "mql5/LunqFX_XAUUSD_Levels_Lite.mq5",
-          "sha256": "b181984954f8704eec56d9cdc8621d1e2d6156c6e872f792db56a9fb54b0f250"
-        }
-      ],
-      "commit": "d62ae0e8a9de4859458191bcf07830a526504a6d",
       "tree_truncated": false
     },
     {
@@ -162,6 +145,23 @@
       "tree_truncated": false
     },
     {
+      "repository": "kibetval/forex-scalper-bot",
+      "url": "https://github.com/kibetval/forex-scalper-bot",
+      "updated_at": "2026-12-18T17:39:16Z",
+      "stars": 1,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "ForexScalperEA.mq5",
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
+        }
+      ],
+      "commit": "abab0017e72a7b09ea15b730aacf4991dd863b61",
+      "tree_truncated": false
+    },
+    {
       "repository": "memomml/xauusd-scalping-ea",
       "url": "https://github.com/memomml/xauusd-scalping-ea",
       "updated_at": "2026-12-18T15:54:26Z",
@@ -172,35 +172,31 @@
       "files": [
         {
           "path": "mql5/GoldAlphaTripleEA_v5.00.mq5",
-          "sha256": "fae6fd14051b8dcc5653cb22c658668b8727f299a21ea73d85b1f16c0d68772f"
+          "sha256": "fae6fd14051b8dcc5653cb22c658668b8727f299a21ea73d85b1f16c0d68772f",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": true,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         },
         {
           "path": "mql5/GoldAlphaTripleEA_v6.00.mq5",
-          "sha256": "01fc473674cc33b44dfc639dd212d7f00c59b864efb8cc204fdd317684a36acf"
-        },
-        {
-          "path": "mql5/GoldAlphaTripleEA_v6.10.mq5",
-          "sha256": "870fb1527b4e419238cfd75b884d9595b143bf12bd02834adc4b5f309228edaf"
-        },
-        {
-          "path": "mql5/GoldAlphaTripleEA_v7.00.mq5",
-          "sha256": "5bc9e1511b37d33e3fcba3f768575d402a694c48edfe92a770550d7091d69dc3"
-        },
-        {
-          "path": "mql5/GoldMartingaleSurvivorEA_v1.00.mq5",
-          "sha256": "297da719e4895949a5f12458c173e50e582f8ee09ab54f472933fc0250915e07"
-        },
-        {
-          "path": "mql5/GoldMartingaleSurvivorEA_v2.00.mq5",
-          "sha256": "a1dc7edb7e9207a023962f054da8b8304e20556ffdcfc1ea982cd602d8bdcf40"
-        },
-        {
-          "path": "mql5/ScalpingMomentumEA.mq5",
-          "sha256": "a5dc409eea033974533d8d49d5bb5307819fcb7234080fa7ef46a7d4d58f8d1d"
-        },
-        {
-          "path": "mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-          "sha256": "e230e1d7c31ca29008d8445a31d4f781781f649ea022e2444dde625eaca10bf5"
+          "sha256": "01fc473674cc33b44dfc639dd212d7f00c59b864efb8cc204fdd317684a36acf",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": true,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "d9bc8506f66eca43351363fbf491c5162e2af1a5",
@@ -350,105 +346,33 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 9,
+    "visited": 1,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/archive/BBTrendRunnerEA_v3.60.mq5",
-        "sha256": "e230e1d7c31ca29008d8445a31d4f781781f649ea022e2444dde625eaca10bf5",
-        "bytes": 27346,
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/abab0017e72a7b09ea15b730aacf4991dd863b61/ForexScalperEA.mq5",
+        "repository": "kibetval/forex-scalper-bot",
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "bytes": 10639,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797610932.1461926
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/ScalpingMomentumEA.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/ScalpingMomentumEA.mq5",
-        "sha256": "a5dc409eea033974533d8d49d5bb5307819fcb7234080fa7ef46a7d4d58f8d1d",
-        "bytes": 105513,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610931.9365525
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/GoldMartingaleSurvivorEA_v2.00.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/GoldMartingaleSurvivorEA_v2.00.mq5",
-        "sha256": "a1dc7edb7e9207a023962f054da8b8304e20556ffdcfc1ea982cd602d8bdcf40",
-        "bytes": 42511,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610931.7610965
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/GoldMartingaleSurvivorEA_v1.00.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/GoldMartingaleSurvivorEA_v1.00.mq5",
-        "sha256": "297da719e4895949a5f12458c173e50e582f8ee09ab54f472933fc0250915e07",
-        "bytes": 40015,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610931.6322472
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/GoldAlphaTripleEA_v7.00.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/GoldAlphaTripleEA_v7.00.mq5",
-        "sha256": "5bc9e1511b37d33e3fcba3f768575d402a694c48edfe92a770550d7091d69dc3",
-        "bytes": 61835,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610931.4942703
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/GoldAlphaTripleEA_v6.10.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/GoldAlphaTripleEA_v6.10.mq5",
-        "sha256": "870fb1527b4e419238cfd75b884d9595b143bf12bd02834adc4b5f309228edaf",
-        "bytes": 51822,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610931.353534
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/GoldAlphaTripleEA_v6.00.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/GoldAlphaTripleEA_v6.00.mq5",
-        "sha256": "01fc473674cc33b44dfc639dd212d7f00c59b864efb8cc204fdd317684a36acf",
-        "bytes": 38628,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610927.8922145
-      },
-      {
-        "url": "https://raw.githubusercontent.com/memomml/xauusd-scalping-ea/d9bc8506f66eca43351363fbf491c5162e2af1a5/mql5/GoldAlphaTripleEA_v5.00.mq5",
-        "repository": "memomml/xauusd-scalping-ea",
-        "path": "mql5/GoldAlphaTripleEA_v5.00.mq5",
-        "sha256": "fae6fd14051b8dcc5653cb22c658668b8727f299a21ea73d85b1f16c0d68772f",
-        "bytes": 29915,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610927.7412066
-      },
-      {
-        "url": "https://raw.githubusercontent.com/LunqFX/mt4-mt5-xauusd-gold-levels/d62ae0e8a9de4859458191bcf07830a526504a6d/mql5/LunqFX_XAUUSD_Levels_Lite.mq5",
-        "repository": "LunqFX/mt4-mt5-xauusd-gold-levels",
-        "path": "mql5/LunqFX_XAUUSD_Levels_Lite.mq5",
-        "sha256": "b181984954f8704eec56d9cdc8621d1e2d6156c6e872f792db56a9fb54b0f250",
-        "bytes": 10174,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797610927.5626807
+        "received_unix": 1797626333.3119514
       }
     ],
     "external_code_executed": false,
-    "current_repository": "memomml/xauusd-scalping-ea",
-    "observed_unix": 1797610932.151187,
-    "frontier_total_seen": 1061
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1797626336.3892508,
+    "frontier_total_seen": 1062
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-2dc77ba35b4e",
+    "mission_run_id": "mission-526e8ebf6469",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-d2d2973ab90a",
+    "fleet_run_id": "fleet-c3a5e6df750a",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -460,8 +384,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 8,
-    "open_findings": 1375,
+    "new_findings": 4,
+    "open_findings": 1379,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
