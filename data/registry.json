@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797702260.4826186
+    "last_reviewed_unix": 1797715747.9502091
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797702260.4826186
+    "last_reviewed_unix": 1797715747.9502091
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,7 +95,161 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797702260.4826186
+    "last_reviewed_unix": 1797715747.9502091
+  },
+  "EA31337/EA31337": {
+    "repository": "EA31337/EA31337",
+    "url": "https://github.com/EA31337/EA31337",
+    "updated_at": "2026-04-07T14:41:25Z",
+    "stars": 1407,
+    "license": "GPL-3.0",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "src/EA31337.mq5",
+        "sha256": "21f7d34b1171396c416f3987b3cdf2f1c9921924c499dae59627a3fafb50786c",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797715747.9502091
+  },
+  "sibvic/mq5-templates": {
+    "repository": "sibvic/mq5-templates",
+    "url": "https://github.com/sibvic/mq5-templates",
+    "updated_at": "2026-12-02T11:10:21Z",
+    "stars": 246,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "templates/EA_Base.mq5",
+        "sha256": "cbdb4a15683a0ffbf553403a649a1babd39aba6997cd6876fc5a375eaa9a816b",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": true,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": true,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "templates/arrows_indicator.mq5",
+        "sha256": "12d90c350d99d2a60519e480fabb0a0f2ed7710ac5d76649a01fd2508429c249",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797715747.9502091
+  },
+  "kibetval/forex-scalper-bot": {
+    "repository": "kibetval/forex-scalper-bot",
+    "url": "https://github.com/kibetval/forex-scalper-bot",
+    "updated_at": "2026-12-19T18:14:57Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "f24f37f4189dd71717abc3653a19a9ae56aaee3b",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797715747.9502091
+  },
+  "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript": {
+    "repository": "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
+    "url": "https://github.com/tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
+    "updated_at": "2026-12-19T20:53:57Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "mt5/BreakOfStructure_Pro.mq5",
+        "sha256": "a86559ca9b96188faf729db50fa887bb0da2dc4bdf7b30f9d3077624a2a8fb85",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "d6e2e650a996bdbd33110dcb6ca818145bbf7912",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797715747.9502091
+  },
+  "tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript": {
+    "repository": "tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
+    "url": "https://github.com/tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
+    "updated_at": "2026-12-19T20:35:05Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "mt5/FairValueGap_Pro.mq5",
+        "sha256": "fb1939ed2bb5cefffef1e40591bdf5df8282742b06e6d1018e631e10b2162a06",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "a5e518a1b3080cf48fbe9f06a2e0812e07ad1862",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797715747.9502091
   },
   "Rdzn00/Gold-Scalper-EA": {
     "repository": "Rdzn00/Gold-Scalper-EA",
@@ -139,76 +293,6 @@
     "tree_truncated": false,
     "last_reviewed_unix": 1797702260.4826186
   },
-  "EA31337/EA31337": {
-    "repository": "EA31337/EA31337",
-    "url": "https://github.com/EA31337/EA31337",
-    "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1407,
-    "license": "GPL-3.0",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "src/EA31337.mq5",
-        "sha256": "21f7d34b1171396c416f3987b3cdf2f1c9921924c499dae59627a3fafb50786c",
-        "checks": {
-          "mentions_stop_loss": false,
-          "mentions_take_profit": false,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797702260.4826186
-  },
-  "sibvic/mq5-templates": {
-    "repository": "sibvic/mq5-templates",
-    "url": "https://github.com/sibvic/mq5-templates",
-    "updated_at": "2026-12-02T11:10:21Z",
-    "stars": 246,
-    "license": "MIT",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "templates/EA_Base.mq5",
-        "sha256": "cbdb4a15683a0ffbf553403a649a1babd39aba6997cd6876fc5a375eaa9a816b",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": true,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "templates/arrows_indicator.mq5",
-        "sha256": "12d90c350d99d2a60519e480fabb0a0f2ed7710ac5d76649a01fd2508429c249",
-        "checks": {
-          "mentions_stop_loss": false,
-          "mentions_take_profit": false,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797702260.4826186
-  },
   "memomml/xauusd-scalping-ea": {
     "repository": "memomml/xauusd-scalping-ea",
     "url": "https://github.com/memomml/xauusd-scalping-ea",
@@ -248,34 +332,6 @@
       }
     ],
     "commit": "d9bc8506f66eca43351363fbf491c5162e2af1a5",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797702260.4826186
-  },
-  "kibetval/forex-scalper-bot": {
-    "repository": "kibetval/forex-scalper-bot",
-    "url": "https://github.com/kibetval/forex-scalper-bot",
-    "updated_at": "2026-12-18T17:39:16Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ForexScalperEA.mq5",
-        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "abab0017e72a7b09ea15b730aacf4991dd863b61",
     "tree_truncated": false,
     "last_reviewed_unix": 1797702260.4826186
   },

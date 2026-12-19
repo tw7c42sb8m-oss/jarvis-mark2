@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797702260.4826186,
+  "observed_unix": 1797715747.9502091,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -63,47 +63,6 @@
       "tree_truncated": false
     },
     {
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "url": "https://github.com/Rdzn00/Gold-Scalper-EA",
-      "updated_at": "2026-12-19T01:44:06Z",
-      "stars": 0,
-      "license": "MIT",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
-          "sha256": "37b7de74c933efdf1ef62a837a5b444eb7df72200cec1e4430f41644ee96a551",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        },
-        {
-          "path": "MQL5/Indicators/GoldScalper/GoldMapper.mq5",
-          "sha256": "a3286c07955d4bc3a0521cf154c5b618e1467ac8cfdbd51b013f22e8b2d4046d",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "934df61fb45db691a830dddc4e247c65b61eb866",
-      "tree_truncated": false
-    },
-    {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
@@ -147,7 +106,7 @@
     {
       "repository": "kibetval/forex-scalper-bot",
       "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-18T17:39:16Z",
+      "updated_at": "2026-12-19T18:14:57Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -155,61 +114,10 @@
       "files": [
         {
           "path": "ForexScalperEA.mq5",
-          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
         }
       ],
-      "commit": "abab0017e72a7b09ea15b730aacf4991dd863b61",
-      "tree_truncated": false
-    },
-    {
-      "repository": "memomml/xauusd-scalping-ea",
-      "url": "https://github.com/memomml/xauusd-scalping-ea",
-      "updated_at": "2026-12-18T15:54:26Z",
-      "stars": 6,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "mql5/GoldAlphaTripleEA_v5.00.mq5",
-          "sha256": "fae6fd14051b8dcc5653cb22c658668b8727f299a21ea73d85b1f16c0d68772f",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        },
-        {
-          "path": "mql5/GoldAlphaTripleEA_v6.00.mq5",
-          "sha256": "01fc473674cc33b44dfc639dd212d7f00c59b864efb8cc204fdd317684a36acf",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "d9bc8506f66eca43351363fbf491c5162e2af1a5",
+      "commit": "f24f37f4189dd71717abc3653a19a9ae56aaee3b",
       "tree_truncated": false
     },
     {
@@ -251,6 +159,40 @@
         }
       ],
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
+      "tree_truncated": false
+    },
+    {
+      "repository": "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
+      "url": "https://github.com/tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
+      "updated_at": "2026-12-19T20:53:57Z",
+      "stars": 0,
+      "license": "MIT",
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "mt5/BreakOfStructure_Pro.mq5",
+          "sha256": "a86559ca9b96188faf729db50fa887bb0da2dc4bdf7b30f9d3077624a2a8fb85"
+        }
+      ],
+      "commit": "d6e2e650a996bdbd33110dcb6ca818145bbf7912",
+      "tree_truncated": false
+    },
+    {
+      "repository": "tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
+      "url": "https://github.com/tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
+      "updated_at": "2026-12-19T20:35:05Z",
+      "stars": 0,
+      "license": "MIT",
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "mt5/FairValueGap_Pro.mq5",
+          "sha256": "fb1939ed2bb5cefffef1e40591bdf5df8282742b06e6d1018e631e10b2162a06"
+        }
+      ],
+      "commit": "a5e518a1b3080cf48fbe9f06a2e0812e07ad1862",
       "tree_truncated": false
     },
     {
@@ -356,23 +298,51 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 0,
+    "visited": 3,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
-    "recent": [],
+    "recent": [
+      {
+        "url": "https://raw.githubusercontent.com/tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript/a5e518a1b3080cf48fbe9f06a2e0812e07ad1862/mt5/FairValueGap_Pro.mq5",
+        "repository": "tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
+        "path": "mt5/FairValueGap_Pro.mq5",
+        "sha256": "fb1939ed2bb5cefffef1e40591bdf5df8282742b06e6d1018e631e10b2162a06",
+        "bytes": 11445,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797715748.3482242
+      },
+      {
+        "url": "https://raw.githubusercontent.com/tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript/d6e2e650a996bdbd33110dcb6ca818145bbf7912/mt5/BreakOfStructure_Pro.mq5",
+        "repository": "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
+        "path": "mt5/BreakOfStructure_Pro.mq5",
+        "sha256": "a86559ca9b96188faf729db50fa887bb0da2dc4bdf7b30f9d3077624a2a8fb85",
+        "bytes": 13360,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797715748.2322495
+      },
+      {
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/f24f37f4189dd71717abc3653a19a9ae56aaee3b/ForexScalperEA.mq5",
+        "repository": "kibetval/forex-scalper-bot",
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "bytes": 10639,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797715748.1009045
+      }
+    ],
     "external_code_executed": false,
     "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1797702262.71559,
-    "frontier_total_seen": 1062
+    "observed_unix": 1797715751.1353767,
+    "frontier_total_seen": 1065
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-4f5947757cc3",
+    "mission_run_id": "mission-f3f7c13dd99f",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-ca1056a72f63",
+    "fleet_run_id": "fleet-349ae9f26211",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -384,8 +354,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 0,
-    "open_findings": 1379,
+    "new_findings": 10,
+    "open_findings": 1389,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
