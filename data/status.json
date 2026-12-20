@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797791769.0080254,
+  "observed_unix": 1797806011.3930657,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -145,6 +145,31 @@
       "tree_truncated": false
     },
     {
+      "repository": "kingsaqib25-code/-one-click-gold-trader",
+      "url": "https://github.com/kingsaqib25-code/-one-click-gold-trader",
+      "updated_at": "2026-12-20T20:52:01Z",
+      "stars": 0,
+      "license": "MIT",
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "Experts/KingOneClickTrader.mq5",
+          "sha256": "8efd0fb971cb4e7d9c89c597b28d319365f178d4670b2a8079173a73b2de99d2"
+        },
+        {
+          "path": "Indicators/KingEMA.mq5",
+          "sha256": "0315a42246e3ab2a5ed278f06e1b98d05fcf125865d1e3b2d3b63a28b67d8150"
+        },
+        {
+          "path": "Indicators/KingFootprint.mq5",
+          "sha256": "21eea2a253dbc3acae336e687731f0c258d0f0d7abfbecb2929e314f72414848"
+        }
+      ],
+      "commit": "ae448f9ef38b5faf499b4a4210360f907fff64f9",
+      "tree_truncated": false
+    },
+    {
       "repository": "sibvic/mq5-templates",
       "url": "https://github.com/sibvic/mq5-templates",
       "updated_at": "2026-12-02T11:10:21Z",
@@ -210,33 +235,6 @@
         }
       ],
       "commit": "d6e2e650a996bdbd33110dcb6ca818145bbf7912",
-      "tree_truncated": false
-    },
-    {
-      "repository": "tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
-      "url": "https://github.com/tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
-      "updated_at": "2026-12-19T20:35:05Z",
-      "stars": 0,
-      "license": "MIT",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "mt5/FairValueGap_Pro.mq5",
-          "sha256": "fb1939ed2bb5cefffef1e40591bdf5df8282742b06e6d1018e631e10b2162a06",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "a5e518a1b3080cf48fbe9f06a2e0812e07ad1862",
       "tree_truncated": false
     },
     {
@@ -342,23 +340,51 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 0,
+    "visited": 3,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
-    "recent": [],
+    "recent": [
+      {
+        "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Indicators/KingFootprint.mq5",
+        "repository": "kingsaqib25-code/-one-click-gold-trader",
+        "path": "Indicators/KingFootprint.mq5",
+        "sha256": "21eea2a253dbc3acae336e687731f0c258d0f0d7abfbecb2929e314f72414848",
+        "bytes": 18215,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797806014.5032015
+      },
+      {
+        "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Indicators/KingEMA.mq5",
+        "repository": "kingsaqib25-code/-one-click-gold-trader",
+        "path": "Indicators/KingEMA.mq5",
+        "sha256": "0315a42246e3ab2a5ed278f06e1b98d05fcf125865d1e3b2d3b63a28b67d8150",
+        "bytes": 4440,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797806011.6422777
+      },
+      {
+        "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Experts/KingOneClickTrader.mq5",
+        "repository": "kingsaqib25-code/-one-click-gold-trader",
+        "path": "Experts/KingOneClickTrader.mq5",
+        "sha256": "8efd0fb971cb4e7d9c89c597b28d319365f178d4670b2a8079173a73b2de99d2",
+        "bytes": 35164,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797806011.5173354
+      }
+    ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1797791771.614913,
-    "frontier_total_seen": 1071
+    "current_repository": "kingsaqib25-code/-one-click-gold-trader",
+    "observed_unix": 1797806014.5052686,
+    "frontier_total_seen": 1074
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-cc3358232f88",
+    "mission_run_id": "mission-860e1dfda3bd",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-a2210724bdb1",
+    "fleet_run_id": "fleet-f451f6214776",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -370,8 +396,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 0,
-    "open_findings": 1393,
+    "new_findings": 3,
+    "open_findings": 1396,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
