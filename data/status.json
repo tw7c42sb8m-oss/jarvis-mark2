@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797728843.2254922,
+  "observed_unix": 1797748544.7227838,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -73,27 +73,31 @@
       "files": [
         {
           "path": "EMA_Scalper.mq5",
-          "sha256": "386a30f0e489511423b66ba317086091fb0e29aefff2c93ad585f79a77ad3349"
+          "sha256": "386a30f0e489511423b66ba317086091fb0e29aefff2c93ad585f79a77ad3349",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         },
         {
           "path": "MACD_Scalper.mq5",
-          "sha256": "bae90102fe7fca8df85ffa22da293793491e8c49dad4d6e0cd224879769cba23"
-        },
-        {
-          "path": "RSI_Scalper.mq5",
-          "sha256": "d46cb57c7500a1dbd99dfe8cc83e09974831b535af56c76b9da3ec112a9683d0"
-        },
-        {
-          "path": "STC-Scalper.mq5",
-          "sha256": "c64ebcc1bd7da857e314dc47f69b9c59bc4f55a28aa33162062df400acd07869"
-        },
-        {
-          "path": "UOS_Scalper.mq5",
-          "sha256": "dc5f888015849263fc96cac0993ce00913e674e8b6424cff80360ae3ab6bb7cd"
-        },
-        {
-          "path": "WPR_Scalper.mq5",
-          "sha256": "85e9f161fe517389da04fc309643e6726b0511ea69d4191ee39d12fc42fc15de"
+          "sha256": "bae90102fe7fca8df85ffa22da293793491e8c49dad4d6e0cd224879769cba23",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "7d0226a7eddc05361dcf7e5236466580cd3ce7b4",
@@ -103,7 +107,7 @@
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
-      "stars": 730,
+      "stars": 731,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -338,78 +342,23 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 6,
+    "visited": 0,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
-    "recent": [
-      {
-        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/WPR_Scalper.mq5",
-        "repository": "alien-max/Trader",
-        "path": "WPR_Scalper.mq5",
-        "sha256": "85e9f161fe517389da04fc309643e6726b0511ea69d4191ee39d12fc42fc15de",
-        "bytes": 8243,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797728846.7031214
-      },
-      {
-        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/UOS_Scalper.mq5",
-        "repository": "alien-max/Trader",
-        "path": "UOS_Scalper.mq5",
-        "sha256": "dc5f888015849263fc96cac0993ce00913e674e8b6424cff80360ae3ab6bb7cd",
-        "bytes": 8431,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797728846.5856466
-      },
-      {
-        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/STC-Scalper.mq5",
-        "repository": "alien-max/Trader",
-        "path": "STC-Scalper.mq5",
-        "sha256": "c64ebcc1bd7da857e314dc47f69b9c59bc4f55a28aa33162062df400acd07869",
-        "bytes": 8394,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797728846.4499583
-      },
-      {
-        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/RSI_Scalper.mq5",
-        "repository": "alien-max/Trader",
-        "path": "RSI_Scalper.mq5",
-        "sha256": "d46cb57c7500a1dbd99dfe8cc83e09974831b535af56c76b9da3ec112a9683d0",
-        "bytes": 8201,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797728846.3099985
-      },
-      {
-        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/MACD_Scalper.mq5",
-        "repository": "alien-max/Trader",
-        "path": "MACD_Scalper.mq5",
-        "sha256": "bae90102fe7fca8df85ffa22da293793491e8c49dad4d6e0cd224879769cba23",
-        "bytes": 8524,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797728843.473202
-      },
-      {
-        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/EMA_Scalper.mq5",
-        "repository": "alien-max/Trader",
-        "path": "EMA_Scalper.mq5",
-        "sha256": "386a30f0e489511423b66ba317086091fb0e29aefff2c93ad585f79a77ad3349",
-        "bytes": 8210,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797728843.347882
-      }
-    ],
+    "recent": [],
     "external_code_executed": false,
-    "current_repository": "alien-max/Trader",
-    "observed_unix": 1797728846.7074647,
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1797748546.610956,
     "frontier_total_seen": 1071
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-51ef1cd636aa",
+    "mission_run_id": "mission-fa5b2ba1ec41",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-50783d30d2c5",
+    "fleet_run_id": "fleet-c32e15705a4f",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -421,7 +370,7 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 4,
+    "new_findings": 0,
     "open_findings": 1393,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",

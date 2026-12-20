@@ -1,68 +1,13 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 6,
+  "visited": 0,
   "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
-  "recent": [
-    {
-      "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/WPR_Scalper.mq5",
-      "repository": "alien-max/Trader",
-      "path": "WPR_Scalper.mq5",
-      "sha256": "85e9f161fe517389da04fc309643e6726b0511ea69d4191ee39d12fc42fc15de",
-      "bytes": 8243,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797728846.7031214
-    },
-    {
-      "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/UOS_Scalper.mq5",
-      "repository": "alien-max/Trader",
-      "path": "UOS_Scalper.mq5",
-      "sha256": "dc5f888015849263fc96cac0993ce00913e674e8b6424cff80360ae3ab6bb7cd",
-      "bytes": 8431,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797728846.5856466
-    },
-    {
-      "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/STC-Scalper.mq5",
-      "repository": "alien-max/Trader",
-      "path": "STC-Scalper.mq5",
-      "sha256": "c64ebcc1bd7da857e314dc47f69b9c59bc4f55a28aa33162062df400acd07869",
-      "bytes": 8394,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797728846.4499583
-    },
-    {
-      "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/RSI_Scalper.mq5",
-      "repository": "alien-max/Trader",
-      "path": "RSI_Scalper.mq5",
-      "sha256": "d46cb57c7500a1dbd99dfe8cc83e09974831b535af56c76b9da3ec112a9683d0",
-      "bytes": 8201,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797728846.3099985
-    },
-    {
-      "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/MACD_Scalper.mq5",
-      "repository": "alien-max/Trader",
-      "path": "MACD_Scalper.mq5",
-      "sha256": "bae90102fe7fca8df85ffa22da293793491e8c49dad4d6e0cd224879769cba23",
-      "bytes": 8524,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797728843.473202
-    },
-    {
-      "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/EMA_Scalper.mq5",
-      "repository": "alien-max/Trader",
-      "path": "EMA_Scalper.mq5",
-      "sha256": "386a30f0e489511423b66ba317086091fb0e29aefff2c93ad585f79a77ad3349",
-      "bytes": 8210,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797728843.347882
-    }
-  ],
+  "recent": [],
   "external_code_executed": false,
-  "current_repository": "alien-max/Trader",
-  "observed_unix": 1797728846.7074647,
+  "current_repository": "yulz008/GOLD_ORB",
+  "observed_unix": 1797748546.610956,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
