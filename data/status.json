@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797715747.9502091,
+  "observed_unix": 1797728843.2254922,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -63,6 +63,43 @@
       "tree_truncated": false
     },
     {
+      "repository": "alien-max/Trader",
+      "url": "https://github.com/alien-max/Trader",
+      "updated_at": "2026-12-20T01:02:01Z",
+      "stars": 0,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "EMA_Scalper.mq5",
+          "sha256": "386a30f0e489511423b66ba317086091fb0e29aefff2c93ad585f79a77ad3349"
+        },
+        {
+          "path": "MACD_Scalper.mq5",
+          "sha256": "bae90102fe7fca8df85ffa22da293793491e8c49dad4d6e0cd224879769cba23"
+        },
+        {
+          "path": "RSI_Scalper.mq5",
+          "sha256": "d46cb57c7500a1dbd99dfe8cc83e09974831b535af56c76b9da3ec112a9683d0"
+        },
+        {
+          "path": "STC-Scalper.mq5",
+          "sha256": "c64ebcc1bd7da857e314dc47f69b9c59bc4f55a28aa33162062df400acd07869"
+        },
+        {
+          "path": "UOS_Scalper.mq5",
+          "sha256": "dc5f888015849263fc96cac0993ce00913e674e8b6424cff80360ae3ab6bb7cd"
+        },
+        {
+          "path": "WPR_Scalper.mq5",
+          "sha256": "85e9f161fe517389da04fc309643e6726b0511ea69d4191ee39d12fc42fc15de"
+        }
+      ],
+      "commit": "7d0226a7eddc05361dcf7e5236466580cd3ce7b4",
+      "tree_truncated": false
+    },
+    {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
@@ -101,23 +138,6 @@
         }
       ],
       "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
-      "tree_truncated": false
-    },
-    {
-      "repository": "kibetval/forex-scalper-bot",
-      "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-19T18:14:57Z",
-      "stars": 1,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "ForexScalperEA.mq5",
-          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
-        }
-      ],
-      "commit": "f24f37f4189dd71717abc3653a19a9ae56aaee3b",
       "tree_truncated": false
     },
     {
@@ -172,7 +192,17 @@
       "files": [
         {
           "path": "mt5/BreakOfStructure_Pro.mq5",
-          "sha256": "a86559ca9b96188faf729db50fa887bb0da2dc4bdf7b30f9d3077624a2a8fb85"
+          "sha256": "a86559ca9b96188faf729db50fa887bb0da2dc4bdf7b30f9d3077624a2a8fb85",
+          "checks": {
+            "mentions_stop_loss": false,
+            "mentions_take_profit": false,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "d6e2e650a996bdbd33110dcb6ca818145bbf7912",
@@ -189,7 +219,17 @@
       "files": [
         {
           "path": "mt5/FairValueGap_Pro.mq5",
-          "sha256": "fb1939ed2bb5cefffef1e40591bdf5df8282742b06e6d1018e631e10b2162a06"
+          "sha256": "fb1939ed2bb5cefffef1e40591bdf5df8282742b06e6d1018e631e10b2162a06",
+          "checks": {
+            "mentions_stop_loss": false,
+            "mentions_take_profit": false,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "a5e518a1b3080cf48fbe9f06a2e0812e07ad1862",
@@ -298,51 +338,78 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 3,
+    "visited": 6,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript/a5e518a1b3080cf48fbe9f06a2e0812e07ad1862/mt5/FairValueGap_Pro.mq5",
-        "repository": "tucekpav-cloud/fair-value-gap-fvg-indicator-mt4-mt5-ctrader-pinescript",
-        "path": "mt5/FairValueGap_Pro.mq5",
-        "sha256": "fb1939ed2bb5cefffef1e40591bdf5df8282742b06e6d1018e631e10b2162a06",
-        "bytes": 11445,
+        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/WPR_Scalper.mq5",
+        "repository": "alien-max/Trader",
+        "path": "WPR_Scalper.mq5",
+        "sha256": "85e9f161fe517389da04fc309643e6726b0511ea69d4191ee39d12fc42fc15de",
+        "bytes": 8243,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797715748.3482242
+        "received_unix": 1797728846.7031214
       },
       {
-        "url": "https://raw.githubusercontent.com/tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript/d6e2e650a996bdbd33110dcb6ca818145bbf7912/mt5/BreakOfStructure_Pro.mq5",
-        "repository": "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
-        "path": "mt5/BreakOfStructure_Pro.mq5",
-        "sha256": "a86559ca9b96188faf729db50fa887bb0da2dc4bdf7b30f9d3077624a2a8fb85",
-        "bytes": 13360,
+        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/UOS_Scalper.mq5",
+        "repository": "alien-max/Trader",
+        "path": "UOS_Scalper.mq5",
+        "sha256": "dc5f888015849263fc96cac0993ce00913e674e8b6424cff80360ae3ab6bb7cd",
+        "bytes": 8431,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797715748.2322495
+        "received_unix": 1797728846.5856466
       },
       {
-        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/f24f37f4189dd71717abc3653a19a9ae56aaee3b/ForexScalperEA.mq5",
-        "repository": "kibetval/forex-scalper-bot",
-        "path": "ForexScalperEA.mq5",
-        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-        "bytes": 10639,
+        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/STC-Scalper.mq5",
+        "repository": "alien-max/Trader",
+        "path": "STC-Scalper.mq5",
+        "sha256": "c64ebcc1bd7da857e314dc47f69b9c59bc4f55a28aa33162062df400acd07869",
+        "bytes": 8394,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797715748.1009045
+        "received_unix": 1797728846.4499583
+      },
+      {
+        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/RSI_Scalper.mq5",
+        "repository": "alien-max/Trader",
+        "path": "RSI_Scalper.mq5",
+        "sha256": "d46cb57c7500a1dbd99dfe8cc83e09974831b535af56c76b9da3ec112a9683d0",
+        "bytes": 8201,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797728846.3099985
+      },
+      {
+        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/MACD_Scalper.mq5",
+        "repository": "alien-max/Trader",
+        "path": "MACD_Scalper.mq5",
+        "sha256": "bae90102fe7fca8df85ffa22da293793491e8c49dad4d6e0cd224879769cba23",
+        "bytes": 8524,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797728843.473202
+      },
+      {
+        "url": "https://raw.githubusercontent.com/alien-max/Trader/7d0226a7eddc05361dcf7e5236466580cd3ce7b4/EMA_Scalper.mq5",
+        "repository": "alien-max/Trader",
+        "path": "EMA_Scalper.mq5",
+        "sha256": "386a30f0e489511423b66ba317086091fb0e29aefff2c93ad585f79a77ad3349",
+        "bytes": 8210,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797728843.347882
       }
     ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1797715751.1353767,
-    "frontier_total_seen": 1065
+    "current_repository": "alien-max/Trader",
+    "observed_unix": 1797728846.7074647,
+    "frontier_total_seen": 1071
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-f3f7c13dd99f",
+    "mission_run_id": "mission-51ef1cd636aa",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-349ae9f26211",
+    "fleet_run_id": "fleet-50783d30d2c5",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -354,8 +421,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 10,
-    "open_findings": 1389,
+    "new_findings": 4,
+    "open_findings": 1393,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0

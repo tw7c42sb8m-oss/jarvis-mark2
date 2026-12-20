@@ -12,16 +12,16 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
+    "repository": "alien-max/Trader",
+    "source_files": 6,
+    "license": null,
+    "next_action": "REVIEW_LICENSE"
+  },
+  {
     "repository": "geraked/metatrader5",
     "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
-  },
-  {
-    "repository": "kibetval/forex-scalper-bot",
-    "source_files": 1,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
   },
   {
     "repository": "sibvic/mq5-templates",
