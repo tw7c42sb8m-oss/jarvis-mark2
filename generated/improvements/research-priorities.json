@@ -18,14 +18,14 @@
     "next_action": "REVIEW_LICENSE"
   },
   {
-    "repository": "geraked/metatrader5",
-    "source_files": 2,
-    "license": "MIT",
-    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
+    "repository": "bgrm7psgbf-arch/Gold-scalping-Robot",
+    "source_files": 1,
+    "license": null,
+    "next_action": "REVIEW_LICENSE"
   },
   {
-    "repository": "kingsaqib25-code/-one-click-gold-trader",
-    "source_files": 3,
+    "repository": "geraked/metatrader5",
+    "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },

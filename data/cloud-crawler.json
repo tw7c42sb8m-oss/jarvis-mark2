@@ -1,41 +1,23 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 3,
+  "visited": 1,
   "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Indicators/KingFootprint.mq5",
-      "repository": "kingsaqib25-code/-one-click-gold-trader",
-      "path": "Indicators/KingFootprint.mq5",
-      "sha256": "21eea2a253dbc3acae336e687731f0c258d0f0d7abfbecb2929e314f72414848",
-      "bytes": 18215,
+      "url": "https://raw.githubusercontent.com/bgrm7psgbf-arch/Gold-scalping-Robot/96a52b5bceef6f6d9ce22f413792ded0cb448ad9/Goldscalper.mq5",
+      "repository": "bgrm7psgbf-arch/Gold-scalping-Robot",
+      "path": "Goldscalper.mq5",
+      "sha256": "dd3e1d5c0f07d9bd1a68bbb6be7dde86d85ec00af826ac5a529d4ae5a57e9a47",
+      "bytes": 16,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797806014.5032015
-    },
-    {
-      "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Indicators/KingEMA.mq5",
-      "repository": "kingsaqib25-code/-one-click-gold-trader",
-      "path": "Indicators/KingEMA.mq5",
-      "sha256": "0315a42246e3ab2a5ed278f06e1b98d05fcf125865d1e3b2d3b63a28b67d8150",
-      "bytes": 4440,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797806011.6422777
-    },
-    {
-      "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Experts/KingOneClickTrader.mq5",
-      "repository": "kingsaqib25-code/-one-click-gold-trader",
-      "path": "Experts/KingOneClickTrader.mq5",
-      "sha256": "8efd0fb971cb4e7d9c89c597b28d319365f178d4670b2a8079173a73b2de99d2",
-      "bytes": 35164,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797806011.5173354
+      "received_unix": 1797819592.235784
     }
   ],
   "external_code_executed": false,
-  "current_repository": "kingsaqib25-code/-one-click-gold-trader",
-  "observed_unix": 1797806014.5052686,
+  "current_repository": "yulz008/GOLD_ORB",
+  "observed_unix": 1797819594.1190233,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -961,6 +943,11 @@
       "alkiz/xauusd-scalping-cent",
       "fd3bb34af770f61cab5ca73926e7caa5b320cfbc",
       "ea-adapted/XAU_Trend_Scalper_M5_v2_3.mq5"
+    ],
+    [
+      "bgrm7psgbf-arch/Gold-scalping-Robot",
+      "96a52b5bceef6f6d9ce22f413792ded0cb448ad9",
+      "Goldscalper.mq5"
     ],
     [
       "brzozanet/dax-boot",

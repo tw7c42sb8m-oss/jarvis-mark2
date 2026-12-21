@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797806011.3930657,
+  "observed_unix": 1797819592.0860615,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -12,7 +12,7 @@
       "repository": "EA31337/EA31337",
       "url": "https://github.com/EA31337/EA31337",
       "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1408,
+      "stars": 1409,
       "license": "GPL-3.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -104,6 +104,23 @@
       "tree_truncated": false
     },
     {
+      "repository": "bgrm7psgbf-arch/Gold-scalping-Robot",
+      "url": "https://github.com/bgrm7psgbf-arch/Gold-scalping-Robot",
+      "updated_at": "2026-12-21T02:03:36Z",
+      "stars": 0,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "Goldscalper.mq5",
+          "sha256": "dd3e1d5c0f07d9bd1a68bbb6be7dde86d85ec00af826ac5a529d4ae5a57e9a47"
+        }
+      ],
+      "commit": "96a52b5bceef6f6d9ce22f413792ded0cb448ad9",
+      "tree_truncated": false
+    },
+    {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
@@ -142,31 +159,6 @@
         }
       ],
       "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
-      "tree_truncated": false
-    },
-    {
-      "repository": "kingsaqib25-code/-one-click-gold-trader",
-      "url": "https://github.com/kingsaqib25-code/-one-click-gold-trader",
-      "updated_at": "2026-12-20T20:52:01Z",
-      "stars": 0,
-      "license": "MIT",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "Experts/KingOneClickTrader.mq5",
-          "sha256": "8efd0fb971cb4e7d9c89c597b28d319365f178d4670b2a8079173a73b2de99d2"
-        },
-        {
-          "path": "Indicators/KingEMA.mq5",
-          "sha256": "0315a42246e3ab2a5ed278f06e1b98d05fcf125865d1e3b2d3b63a28b67d8150"
-        },
-        {
-          "path": "Indicators/KingFootprint.mq5",
-          "sha256": "21eea2a253dbc3acae336e687731f0c258d0f0d7abfbecb2929e314f72414848"
-        }
-      ],
-      "commit": "ae448f9ef38b5faf499b4a4210360f907fff64f9",
       "tree_truncated": false
     },
     {
@@ -340,51 +332,33 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 3,
+    "visited": 1,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Indicators/KingFootprint.mq5",
-        "repository": "kingsaqib25-code/-one-click-gold-trader",
-        "path": "Indicators/KingFootprint.mq5",
-        "sha256": "21eea2a253dbc3acae336e687731f0c258d0f0d7abfbecb2929e314f72414848",
-        "bytes": 18215,
+        "url": "https://raw.githubusercontent.com/bgrm7psgbf-arch/Gold-scalping-Robot/96a52b5bceef6f6d9ce22f413792ded0cb448ad9/Goldscalper.mq5",
+        "repository": "bgrm7psgbf-arch/Gold-scalping-Robot",
+        "path": "Goldscalper.mq5",
+        "sha256": "dd3e1d5c0f07d9bd1a68bbb6be7dde86d85ec00af826ac5a529d4ae5a57e9a47",
+        "bytes": 16,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797806014.5032015
-      },
-      {
-        "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Indicators/KingEMA.mq5",
-        "repository": "kingsaqib25-code/-one-click-gold-trader",
-        "path": "Indicators/KingEMA.mq5",
-        "sha256": "0315a42246e3ab2a5ed278f06e1b98d05fcf125865d1e3b2d3b63a28b67d8150",
-        "bytes": 4440,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797806011.6422777
-      },
-      {
-        "url": "https://raw.githubusercontent.com/kingsaqib25-code/-one-click-gold-trader/ae448f9ef38b5faf499b4a4210360f907fff64f9/Experts/KingOneClickTrader.mq5",
-        "repository": "kingsaqib25-code/-one-click-gold-trader",
-        "path": "Experts/KingOneClickTrader.mq5",
-        "sha256": "8efd0fb971cb4e7d9c89c597b28d319365f178d4670b2a8079173a73b2de99d2",
-        "bytes": 35164,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797806011.5173354
+        "received_unix": 1797819592.235784
       }
     ],
     "external_code_executed": false,
-    "current_repository": "kingsaqib25-code/-one-click-gold-trader",
-    "observed_unix": 1797806014.5052686,
-    "frontier_total_seen": 1074
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1797819594.1190233,
+    "frontier_total_seen": 1075
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-860e1dfda3bd",
+    "mission_run_id": "mission-0f23a551198b",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-f451f6214776",
+    "fleet_run_id": "fleet-a9dc6c35b629",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -396,8 +370,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 3,
-    "open_findings": 1396,
+    "new_findings": 4,
+    "open_findings": 1400,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
