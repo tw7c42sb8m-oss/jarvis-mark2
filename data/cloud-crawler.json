@@ -1,23 +1,121 @@
 {
-  "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 1,
-  "failed": 0,
+  "status": "BOUNDED_CRAWL_COMPLETE",
+  "visited": 11,
+  "failed": 1,
   "current_url": null,
-  "queue_remaining": 0,
+  "queue_remaining": 1,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/2769040f8b7bacdc11657644d1c36ae25192bd91/ForexScalperEA.mq5",
+      "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
+      "repository": "vergeseniorshack/bbuxge",
+      "path": "Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
+      "sha256": "3a35cf5d20683cf1fd8cc70f7922dfd16bf8a62e28854b47892fc92a77345085",
+      "bytes": 47922,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.8008502
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/NewsFilter.mqh",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "Modules/NewsFilter.mqh",
+      "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd",
+      "bytes": 20180,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.7050107
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/MTFTrendMeter.mqh",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "Modules/MTFTrendMeter.mqh",
+      "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9",
+      "bytes": 5366,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.5837362
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/MSNREngine.mqh",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "Modules/MSNREngine.mqh",
+      "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353",
+      "bytes": 48994,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.4857888
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/FVGValidator.mqh",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "Modules/FVGValidator.mqh",
+      "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e",
+      "bytes": 14321,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.3772051
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/Defines.mqh",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "Modules/Defines.mqh",
+      "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06",
+      "bytes": 79606,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.2810838
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/GUI/StatsDashboard.mqh",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "GUI/StatsDashboard.mqh",
+      "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007",
+      "bytes": 82010,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.1484652
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/GUI/ControlPanel.mqh",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "GUI/ControlPanel.mqh",
+      "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5",
+      "bytes": 2086,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880341.0048428
+    },
+    {
+      "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/YANSTD.mq5",
+      "repository": "borderlocustditch40/bosayz",
+      "path": "YANSTD.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1797880340.9206064
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
+      "repository": "vergeseniorshack/bbuxge",
+      "path": "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
+      "sha256": "d4fe7c3924ae908ea9114f32b0dac7f2ce4595aea1c01610ef302c8052441ae5",
+      "bytes": 22240,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880338.7697206
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_Breakout.mq5",
+      "repository": "vergeseniorshack/bbuxge",
+      "path": "Experts/XAU_Quant_Reversion_Breakout.mq5",
+      "sha256": "436109aff176f6b9f978b6efce53a63637bc45f563d323cd834702bc830bc642",
+      "bytes": 32257,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797880338.6473982
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/e030bce7d9ae8a1421926b9af8ce06381f7dcae2/ForexScalperEA.mq5",
       "repository": "kibetval/forex-scalper-bot",
       "path": "ForexScalperEA.mq5",
       "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
       "bytes": 10639,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797844316.7250307
+      "received_unix": 1797880338.5280604
     }
   ],
   "external_code_executed": false,
-  "current_repository": "yulz008/GOLD_ORB",
-  "observed_unix": 1797844318.1870954,
+  "current_repository": "vergeseniorshack/bbuxge",
+  "observed_unix": 1797880341.805491,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -948,6 +1046,46 @@
       "bgrm7psgbf-arch/Gold-scalping-Robot",
       "96a52b5bceef6f6d9ce22f413792ded0cb448ad9",
       "Goldscalper.mq5"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "GUI/ControlPanel.mqh"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "GUI/StatsDashboard.mqh"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "Modules/Defines.mqh"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "Modules/FVGValidator.mqh"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "Modules/MSNREngine.mqh"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "Modules/MTFTrendMeter.mqh"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "Modules/NewsFilter.mqh"
+    ],
+    [
+      "borderlocustditch40/bosayz",
+      "cfd125db027c273bce61ce9917fc73627849fe96",
+      "YANSTD.mq5"
     ],
     [
       "brzozanet/dax-boot",
@@ -2981,6 +3119,11 @@
     ],
     [
       "kibetval/forex-scalper-bot",
+      "e030bce7d9ae8a1421926b9af8ce06381f7dcae2",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
       "e198f7383c1fd665d9fbf59102930a0b08e08511",
       "ForexScalperEA.mq5"
     ],
@@ -4028,6 +4171,21 @@
       "tzainab06-a11y/gold-ai-trading-bot",
       "fb003818c329f85c71a54a22682c55484c538cca",
       "AI_Gold_Scalper_Demo_v1_13.mq5"
+    ],
+    [
+      "vergeseniorshack/bbuxge",
+      "c48e62dd01f16276d0b9693453f262fbdca598d0",
+      "Experts/XAU_Quant_Reversion_Breakout.mq5"
+    ],
+    [
+      "vergeseniorshack/bbuxge",
+      "c48e62dd01f16276d0b9693453f262fbdca598d0",
+      "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5"
+    ],
+    [
+      "vergeseniorshack/bbuxge",
+      "c48e62dd01f16276d0b9693453f262fbdca598d0",
+      "Experts/XAU_Quant_Reversion_M1_OHLC.mq5"
     ],
     [
       "vespers2026/TrendRider-MT5",

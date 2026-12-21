@@ -12,16 +12,10 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "alien-max/Trader",
-    "source_files": 2,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
-  },
-  {
-    "repository": "bgrm7psgbf-arch/Gold-scalping-Robot",
-    "source_files": 1,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
+    "repository": "borderlocustditch40/bosayz",
+    "source_files": 7,
+    "license": "MIT",
+    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
     "repository": "geraked/metatrader5",
@@ -38,6 +32,12 @@
   {
     "repository": "sibvic/mq5-templates",
     "source_files": 2,
+    "license": "MIT",
+    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
+  },
+  {
+    "repository": "vergeseniorshack/bbuxge",
+    "source_files": 3,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },

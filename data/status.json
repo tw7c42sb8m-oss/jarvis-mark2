@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797844316.6263678,
+  "observed_unix": 1797880338.3903823,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -12,7 +12,7 @@
       "repository": "EA31337/EA31337",
       "url": "https://github.com/EA31337/EA31337",
       "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1410,
+      "stars": 1411,
       "license": "GPL-3.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -63,71 +63,44 @@
       "tree_truncated": false
     },
     {
-      "repository": "alien-max/Trader",
-      "url": "https://github.com/alien-max/Trader",
-      "updated_at": "2026-12-20T01:02:01Z",
+      "repository": "borderlocustditch40/bosayz",
+      "url": "https://github.com/borderlocustditch40/bosayz",
+      "updated_at": "2026-12-21T16:21:25Z",
       "stars": 0,
-      "license": null,
+      "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "EMA_Scalper.mq5",
-          "sha256": "386a30f0e489511423b66ba317086091fb0e29aefff2c93ad585f79a77ad3349",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "GUI/ControlPanel.mqh",
+          "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5"
         },
         {
-          "path": "MACD_Scalper.mq5",
-          "sha256": "bae90102fe7fca8df85ffa22da293793491e8c49dad4d6e0cd224879769cba23",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "7d0226a7eddc05361dcf7e5236466580cd3ce7b4",
-      "tree_truncated": false
-    },
-    {
-      "repository": "bgrm7psgbf-arch/Gold-scalping-Robot",
-      "url": "https://github.com/bgrm7psgbf-arch/Gold-scalping-Robot",
-      "updated_at": "2026-12-21T02:03:36Z",
-      "stars": 0,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
+          "path": "GUI/StatsDashboard.mqh",
+          "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007"
+        },
         {
-          "path": "Goldscalper.mq5",
-          "sha256": "dd3e1d5c0f07d9bd1a68bbb6be7dde86d85ec00af826ac5a529d4ae5a57e9a47",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "Modules/Defines.mqh",
+          "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06"
+        },
+        {
+          "path": "Modules/FVGValidator.mqh",
+          "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e"
+        },
+        {
+          "path": "Modules/MSNREngine.mqh",
+          "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353"
+        },
+        {
+          "path": "Modules/MTFTrendMeter.mqh",
+          "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9"
+        },
+        {
+          "path": "Modules/NewsFilter.mqh",
+          "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd"
         }
       ],
-      "commit": "96a52b5bceef6f6d9ce22f413792ded0cb448ad9",
+      "commit": "cfd125db027c273bce61ce9917fc73627849fe96",
       "tree_truncated": false
     },
     {
@@ -174,7 +147,7 @@
     {
       "repository": "kibetval/forex-scalper-bot",
       "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-21T07:09:54Z",
+      "updated_at": "2026-12-21T17:50:04Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -185,7 +158,7 @@
           "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
         }
       ],
-      "commit": "2769040f8b7bacdc11657644d1c36ae25192bd91",
+      "commit": "e030bce7d9ae8a1421926b9af8ce06381f7dcae2",
       "tree_truncated": false
     },
     {
@@ -230,10 +203,35 @@
       "tree_truncated": false
     },
     {
+      "repository": "vergeseniorshack/bbuxge",
+      "url": "https://github.com/vergeseniorshack/bbuxge",
+      "updated_at": "2026-12-21T13:28:07Z",
+      "stars": 0,
+      "license": "MIT",
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "Experts/XAU_Quant_Reversion_Breakout.mq5",
+          "sha256": "436109aff176f6b9f978b6efce53a63637bc45f563d323cd834702bc830bc642"
+        },
+        {
+          "path": "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
+          "sha256": "d4fe7c3924ae908ea9114f32b0dac7f2ce4595aea1c01610ef302c8052441ae5"
+        },
+        {
+          "path": "Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
+          "sha256": "3a35cf5d20683cf1fd8cc70f7922dfd16bf8a62e28854b47892fc92a77345085"
+        }
+      ],
+      "commit": "c48e62dd01f16276d0b9693453f262fbdca598d0",
+      "tree_truncated": false
+    },
+    {
       "repository": "yulz008/GOLD_ORB",
       "url": "https://github.com/yulz008/GOLD_ORB",
       "updated_at": "2023-07-29T05:42:05Z",
-      "stars": 358,
+      "stars": 359,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -331,34 +329,132 @@
     "No LLM connected; this is a deterministic autonomous research worker"
   ],
   "crawler": {
-    "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 1,
-    "failed": 0,
+    "status": "BOUNDED_CRAWL_COMPLETE",
+    "visited": 11,
+    "failed": 1,
     "current_url": null,
-    "queue_remaining": 0,
+    "queue_remaining": 1,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/2769040f8b7bacdc11657644d1c36ae25192bd91/ForexScalperEA.mq5",
+        "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
+        "repository": "vergeseniorshack/bbuxge",
+        "path": "Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
+        "sha256": "3a35cf5d20683cf1fd8cc70f7922dfd16bf8a62e28854b47892fc92a77345085",
+        "bytes": 47922,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.8008502
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/NewsFilter.mqh",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "Modules/NewsFilter.mqh",
+        "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd",
+        "bytes": 20180,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.7050107
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/MTFTrendMeter.mqh",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "Modules/MTFTrendMeter.mqh",
+        "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9",
+        "bytes": 5366,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.5837362
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/MSNREngine.mqh",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "Modules/MSNREngine.mqh",
+        "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353",
+        "bytes": 48994,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.4857888
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/FVGValidator.mqh",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "Modules/FVGValidator.mqh",
+        "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e",
+        "bytes": 14321,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.3772051
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/Defines.mqh",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "Modules/Defines.mqh",
+        "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06",
+        "bytes": 79606,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.2810838
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/GUI/StatsDashboard.mqh",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "GUI/StatsDashboard.mqh",
+        "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007",
+        "bytes": 82010,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.1484652
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/GUI/ControlPanel.mqh",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "GUI/ControlPanel.mqh",
+        "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5",
+        "bytes": 2086,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880341.0048428
+      },
+      {
+        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/YANSTD.mq5",
+        "repository": "borderlocustditch40/bosayz",
+        "path": "YANSTD.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1797880340.9206064
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
+        "repository": "vergeseniorshack/bbuxge",
+        "path": "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
+        "sha256": "d4fe7c3924ae908ea9114f32b0dac7f2ce4595aea1c01610ef302c8052441ae5",
+        "bytes": 22240,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880338.7697206
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_Breakout.mq5",
+        "repository": "vergeseniorshack/bbuxge",
+        "path": "Experts/XAU_Quant_Reversion_Breakout.mq5",
+        "sha256": "436109aff176f6b9f978b6efce53a63637bc45f563d323cd834702bc830bc642",
+        "bytes": 32257,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1797880338.6473982
+      },
+      {
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/e030bce7d9ae8a1421926b9af8ce06381f7dcae2/ForexScalperEA.mq5",
         "repository": "kibetval/forex-scalper-bot",
         "path": "ForexScalperEA.mq5",
         "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
         "bytes": 10639,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797844316.7250307
+        "received_unix": 1797880338.5280604
       }
     ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1797844318.1870954,
-    "frontier_total_seen": 1076
+    "current_repository": "vergeseniorshack/bbuxge",
+    "observed_unix": 1797880341.805491,
+    "frontier_total_seen": 1088
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-326b81d67353",
+    "mission_run_id": "mission-4b349f005025",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-f50c22de38b8",
+    "fleet_run_id": "fleet-4bc96d1aaf92",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -370,8 +466,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 4,
-    "open_findings": 1404,
+    "new_findings": 11,
+    "open_findings": 1415,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
