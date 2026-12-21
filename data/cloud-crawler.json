@@ -6,18 +6,18 @@
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/bgrm7psgbf-arch/Gold-scalping-Robot/96a52b5bceef6f6d9ce22f413792ded0cb448ad9/Goldscalper.mq5",
-      "repository": "bgrm7psgbf-arch/Gold-scalping-Robot",
-      "path": "Goldscalper.mq5",
-      "sha256": "dd3e1d5c0f07d9bd1a68bbb6be7dde86d85ec00af826ac5a529d4ae5a57e9a47",
-      "bytes": 16,
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/2769040f8b7bacdc11657644d1c36ae25192bd91/ForexScalperEA.mq5",
+      "repository": "kibetval/forex-scalper-bot",
+      "path": "ForexScalperEA.mq5",
+      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+      "bytes": 10639,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797819592.235784
+      "received_unix": 1797844316.7250307
     }
   ],
   "external_code_executed": false,
   "current_repository": "yulz008/GOLD_ORB",
-  "observed_unix": 1797819594.1190233,
+  "observed_unix": 1797844318.1870954,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -2862,6 +2862,11 @@
     [
       "kibetval/forex-scalper-bot",
       "20a8f00a75a7dd9ceca6067f589e19cca078e9d6",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
+      "2769040f8b7bacdc11657644d1c36ae25192bd91",
       "ForexScalperEA.mq5"
     ],
     [

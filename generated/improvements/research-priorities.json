@@ -30,14 +30,14 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "sibvic/mq5-templates",
-    "source_files": 2,
-    "license": "MIT",
-    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
+    "repository": "kibetval/forex-scalper-bot",
+    "source_files": 1,
+    "license": null,
+    "next_action": "REVIEW_LICENSE"
   },
   {
-    "repository": "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
-    "source_files": 1,
+    "repository": "sibvic/mq5-templates",
+    "source_files": 2,
     "license": "MIT",
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
