@@ -1,86 +1,23 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 8,
+  "visited": 1,
   "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Indicators/AlgoSphere/ASQ_RiskReward.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Indicators/AlgoSphere/ASQ_RiskReward.mq5",
-      "sha256": "7f4b00f05c27a32ad786497249a26291f760dec1eca1caa0a95addf18ccf1cae",
-      "bytes": 20654,
+      "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_TickRobust.mq5",
+      "repository": "vergeseniorshack/bbuxge",
+      "path": "Experts/XAU_Quant_Reversion_TickRobust.mq5",
+      "sha256": "4153eefc04bf7a2eaeaa5e9aaa4126c5305b3f2387db141f37c624ff7fc57841",
+      "bytes": 31509,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797903396.9104912
-    },
-    {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Indicators/AlgoSphere/ASQ_PropGuard.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Indicators/AlgoSphere/ASQ_PropGuard.mq5",
-      "sha256": "821ffa5e4859d5db14a2452c39095c11e420d0cae28068e15532f0f1571eabd5",
-      "bytes": 22999,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797903396.478204
-    },
-    {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_SafeScalping.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Experts/AlgoSphere/ASQ_SafeScalping.mq5",
-      "sha256": "a4983baf3057c90eeb5fb4a9854124202102e652b8fee2eda3b8519d2b621fe9",
-      "bytes": 17225,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797903396.0355678
-    },
-    {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_LearnTrader.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Experts/AlgoSphere/ASQ_LearnTrader.mq5",
-      "sha256": "a614e869b9aaaafd7d5003d7b8c934818ea94abc45c150d6431b134046c5d3ff",
-      "bytes": 7176,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797903395.9087346
-    },
-    {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_LearnDemo.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Experts/AlgoSphere/ASQ_LearnDemo.mq5",
-      "sha256": "66d27a970379f8aab0cfe156060d1ee1a62aace7dba3b331980a2b80fc747e23",
-      "bytes": 24175,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797903395.779086
-    },
-    {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_Learn3/ASQ_Learn3.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Experts/AlgoSphere/ASQ_Learn3/ASQ_Learn3.mq5",
-      "sha256": "2316f4e170d546ee2982117b7077fa989fe4ba6b364a337a5ffc15c2347ef6b3",
-      "bytes": 15633,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797903395.5925355
-    },
-    {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_EquityCurve.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Experts/AlgoSphere/ASQ_EquityCurve.mq5",
-      "sha256": "853b1902e6e7af324aafb36f1c2942d24933942044c778bb5c074803237a53e5",
-      "bytes": 15187,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797903392.9607778
-    },
-    {
-      "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_CommandDesk.mq5",
-      "repository": "circletanagervision/iljyzk",
-      "path": "mql5/Experts/AlgoSphere/ASQ_CommandDesk.mq5",
-      "sha256": "234d6fd6c8bc8f4fb60b69cb93ca360e49ab27cb322b16d8602b0c5f95070fe0",
-      "bytes": 44094,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1797903392.8083704
+      "received_unix": 1797930575.0024364
     }
   ],
   "external_code_executed": false,
-  "current_repository": "circletanagervision/iljyzk",
-  "observed_unix": 1797903396.9136279,
+  "current_repository": "vergeseniorshack/bbuxge",
+  "observed_unix": 1797930575.0054936,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -4191,6 +4128,11 @@
       "vergeseniorshack/bbuxge",
       "c48e62dd01f16276d0b9693453f262fbdca598d0",
       "Experts/XAU_Quant_Reversion_M1_OHLC.mq5"
+    ],
+    [
+      "vergeseniorshack/bbuxge",
+      "c48e62dd01f16276d0b9693453f262fbdca598d0",
+      "Experts/XAU_Quant_Reversion_TickRobust.mq5"
     ],
     [
       "vespers2026/TrendRider-MT5",
