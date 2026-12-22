@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1797880338.3903823,
+  "observed_unix": 1797903392.6427498,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -70,37 +70,53 @@
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
+      "files": [],
+      "commit": "cfd125db027c273bce61ce9917fc73627849fe96",
+      "tree_truncated": false
+    },
+    {
+      "repository": "circletanagervision/iljyzk",
+      "url": "https://github.com/circletanagervision/iljyzk",
+      "updated_at": "2026-12-21T19:50:45Z",
+      "stars": 0,
+      "license": "MIT",
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "GUI/ControlPanel.mqh",
-          "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5"
+          "path": "mql5/Experts/AlgoSphere/ASQ_CommandDesk.mq5",
+          "sha256": "234d6fd6c8bc8f4fb60b69cb93ca360e49ab27cb322b16d8602b0c5f95070fe0"
         },
         {
-          "path": "GUI/StatsDashboard.mqh",
-          "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007"
+          "path": "mql5/Experts/AlgoSphere/ASQ_EquityCurve.mq5",
+          "sha256": "853b1902e6e7af324aafb36f1c2942d24933942044c778bb5c074803237a53e5"
         },
         {
-          "path": "Modules/Defines.mqh",
-          "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06"
+          "path": "mql5/Experts/AlgoSphere/ASQ_Learn3/ASQ_Learn3.mq5",
+          "sha256": "2316f4e170d546ee2982117b7077fa989fe4ba6b364a337a5ffc15c2347ef6b3"
         },
         {
-          "path": "Modules/FVGValidator.mqh",
-          "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e"
+          "path": "mql5/Experts/AlgoSphere/ASQ_LearnDemo.mq5",
+          "sha256": "66d27a970379f8aab0cfe156060d1ee1a62aace7dba3b331980a2b80fc747e23"
         },
         {
-          "path": "Modules/MSNREngine.mqh",
-          "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353"
+          "path": "mql5/Experts/AlgoSphere/ASQ_LearnTrader.mq5",
+          "sha256": "a614e869b9aaaafd7d5003d7b8c934818ea94abc45c150d6431b134046c5d3ff"
         },
         {
-          "path": "Modules/MTFTrendMeter.mqh",
-          "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9"
+          "path": "mql5/Experts/AlgoSphere/ASQ_SafeScalping.mq5",
+          "sha256": "a4983baf3057c90eeb5fb4a9854124202102e652b8fee2eda3b8519d2b621fe9"
         },
         {
-          "path": "Modules/NewsFilter.mqh",
-          "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd"
+          "path": "mql5/Indicators/AlgoSphere/ASQ_PropGuard.mq5",
+          "sha256": "821ffa5e4859d5db14a2452c39095c11e420d0cae28068e15532f0f1571eabd5"
+        },
+        {
+          "path": "mql5/Indicators/AlgoSphere/ASQ_RiskReward.mq5",
+          "sha256": "7f4b00f05c27a32ad786497249a26291f760dec1eca1caa0a95addf18ccf1cae"
         }
       ],
-      "commit": "cfd125db027c273bce61ce9917fc73627849fe96",
+      "commit": "61308541dcd49efe3c40dda527130ccd3f13a6bb",
       "tree_truncated": false
     },
     {
@@ -155,7 +171,17 @@
       "files": [
         {
           "path": "ForexScalperEA.mq5",
-          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "e030bce7d9ae8a1421926b9af8ce06381f7dcae2",
@@ -200,31 +226,6 @@
         }
       ],
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
-      "tree_truncated": false
-    },
-    {
-      "repository": "vergeseniorshack/bbuxge",
-      "url": "https://github.com/vergeseniorshack/bbuxge",
-      "updated_at": "2026-12-21T13:28:07Z",
-      "stars": 0,
-      "license": "MIT",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "Experts/XAU_Quant_Reversion_Breakout.mq5",
-          "sha256": "436109aff176f6b9f978b6efce53a63637bc45f563d323cd834702bc830bc642"
-        },
-        {
-          "path": "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
-          "sha256": "d4fe7c3924ae908ea9114f32b0dac7f2ce4595aea1c01610ef302c8052441ae5"
-        },
-        {
-          "path": "Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
-          "sha256": "3a35cf5d20683cf1fd8cc70f7922dfd16bf8a62e28854b47892fc92a77345085"
-        }
-      ],
-      "commit": "c48e62dd01f16276d0b9693453f262fbdca598d0",
       "tree_truncated": false
     },
     {
@@ -329,132 +330,97 @@
     "No LLM connected; this is a deterministic autonomous research worker"
   ],
   "crawler": {
-    "status": "BOUNDED_CRAWL_COMPLETE",
-    "visited": 11,
-    "failed": 1,
+    "status": "WATCHING_FOR_SOURCE_UPDATES",
+    "visited": 8,
+    "failed": 0,
     "current_url": null,
-    "queue_remaining": 1,
+    "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
-        "repository": "vergeseniorshack/bbuxge",
-        "path": "Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
-        "sha256": "3a35cf5d20683cf1fd8cc70f7922dfd16bf8a62e28854b47892fc92a77345085",
-        "bytes": 47922,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Indicators/AlgoSphere/ASQ_RiskReward.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Indicators/AlgoSphere/ASQ_RiskReward.mq5",
+        "sha256": "7f4b00f05c27a32ad786497249a26291f760dec1eca1caa0a95addf18ccf1cae",
+        "bytes": 20654,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.8008502
+        "received_unix": 1797903396.9104912
       },
       {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/NewsFilter.mqh",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "Modules/NewsFilter.mqh",
-        "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd",
-        "bytes": 20180,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Indicators/AlgoSphere/ASQ_PropGuard.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Indicators/AlgoSphere/ASQ_PropGuard.mq5",
+        "sha256": "821ffa5e4859d5db14a2452c39095c11e420d0cae28068e15532f0f1571eabd5",
+        "bytes": 22999,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.7050107
+        "received_unix": 1797903396.478204
       },
       {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/MTFTrendMeter.mqh",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "Modules/MTFTrendMeter.mqh",
-        "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9",
-        "bytes": 5366,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_SafeScalping.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Experts/AlgoSphere/ASQ_SafeScalping.mq5",
+        "sha256": "a4983baf3057c90eeb5fb4a9854124202102e652b8fee2eda3b8519d2b621fe9",
+        "bytes": 17225,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.5837362
+        "received_unix": 1797903396.0355678
       },
       {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/MSNREngine.mqh",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "Modules/MSNREngine.mqh",
-        "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353",
-        "bytes": 48994,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_LearnTrader.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Experts/AlgoSphere/ASQ_LearnTrader.mq5",
+        "sha256": "a614e869b9aaaafd7d5003d7b8c934818ea94abc45c150d6431b134046c5d3ff",
+        "bytes": 7176,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.4857888
+        "received_unix": 1797903395.9087346
       },
       {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/FVGValidator.mqh",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "Modules/FVGValidator.mqh",
-        "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e",
-        "bytes": 14321,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_LearnDemo.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Experts/AlgoSphere/ASQ_LearnDemo.mq5",
+        "sha256": "66d27a970379f8aab0cfe156060d1ee1a62aace7dba3b331980a2b80fc747e23",
+        "bytes": 24175,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.3772051
+        "received_unix": 1797903395.779086
       },
       {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/Modules/Defines.mqh",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "Modules/Defines.mqh",
-        "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06",
-        "bytes": 79606,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_Learn3/ASQ_Learn3.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Experts/AlgoSphere/ASQ_Learn3/ASQ_Learn3.mq5",
+        "sha256": "2316f4e170d546ee2982117b7077fa989fe4ba6b364a337a5ffc15c2347ef6b3",
+        "bytes": 15633,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.2810838
+        "received_unix": 1797903395.5925355
       },
       {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/GUI/StatsDashboard.mqh",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "GUI/StatsDashboard.mqh",
-        "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007",
-        "bytes": 82010,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_EquityCurve.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Experts/AlgoSphere/ASQ_EquityCurve.mq5",
+        "sha256": "853b1902e6e7af324aafb36f1c2942d24933942044c778bb5c074803237a53e5",
+        "bytes": 15187,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.1484652
+        "received_unix": 1797903392.9607778
       },
       {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/GUI/ControlPanel.mqh",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "GUI/ControlPanel.mqh",
-        "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5",
-        "bytes": 2086,
+        "url": "https://raw.githubusercontent.com/circletanagervision/iljyzk/61308541dcd49efe3c40dda527130ccd3f13a6bb/mql5/Experts/AlgoSphere/ASQ_CommandDesk.mq5",
+        "repository": "circletanagervision/iljyzk",
+        "path": "mql5/Experts/AlgoSphere/ASQ_CommandDesk.mq5",
+        "sha256": "234d6fd6c8bc8f4fb60b69cb93ca360e49ab27cb322b16d8602b0c5f95070fe0",
+        "bytes": 44094,
         "result": "SOURCE_SAVED",
-        "received_unix": 1797880341.0048428
-      },
-      {
-        "url": "https://raw.githubusercontent.com/borderlocustditch40/bosayz/cfd125db027c273bce61ce9917fc73627849fe96/YANSTD.mq5",
-        "repository": "borderlocustditch40/bosayz",
-        "path": "YANSTD.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1797880340.9206064
-      },
-      {
-        "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
-        "repository": "vergeseniorshack/bbuxge",
-        "path": "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
-        "sha256": "d4fe7c3924ae908ea9114f32b0dac7f2ce4595aea1c01610ef302c8052441ae5",
-        "bytes": 22240,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797880338.7697206
-      },
-      {
-        "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_Breakout.mq5",
-        "repository": "vergeseniorshack/bbuxge",
-        "path": "Experts/XAU_Quant_Reversion_Breakout.mq5",
-        "sha256": "436109aff176f6b9f978b6efce53a63637bc45f563d323cd834702bc830bc642",
-        "bytes": 32257,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797880338.6473982
-      },
-      {
-        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/e030bce7d9ae8a1421926b9af8ce06381f7dcae2/ForexScalperEA.mq5",
-        "repository": "kibetval/forex-scalper-bot",
-        "path": "ForexScalperEA.mq5",
-        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-        "bytes": 10639,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1797880338.5280604
+        "received_unix": 1797903392.8083704
       }
     ],
     "external_code_executed": false,
-    "current_repository": "vergeseniorshack/bbuxge",
-    "observed_unix": 1797880341.805491,
-    "frontier_total_seen": 1088
+    "current_repository": "circletanagervision/iljyzk",
+    "observed_unix": 1797903396.9136279,
+    "frontier_total_seen": 1096
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-4b349f005025",
+    "mission_run_id": "mission-560a78371ff8",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-4bc96d1aaf92",
+    "fleet_run_id": "fleet-eede873e7069",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -466,8 +432,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 11,
-    "open_findings": 1415,
+    "new_findings": 5,
+    "open_findings": 1420,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
