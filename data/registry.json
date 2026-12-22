@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 730,
+    "stars": 731,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797958665.7292252
+    "last_reviewed_unix": 1797977411.7185533
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797958665.7292252
+    "last_reviewed_unix": 1797977411.7185533
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,7 +95,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797958665.7292252
+    "last_reviewed_unix": 1797977411.7185533
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -123,7 +123,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797958665.7292252
+    "last_reviewed_unix": 1797977411.7185533
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -165,7 +165,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797958665.7292252
+    "last_reviewed_unix": 1797977411.7185533
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
@@ -193,7 +193,91 @@
     ],
     "commit": "e030bce7d9ae8a1421926b9af8ce06381f7dcae2",
     "tree_truncated": false,
-    "last_reviewed_unix": 1797958665.7292252
+    "last_reviewed_unix": 1797977411.7185533
+  },
+  "Rdzn00/Gold-Scalper-EA": {
+    "repository": "Rdzn00/Gold-Scalper-EA",
+    "url": "https://github.com/Rdzn00/Gold-Scalper-EA",
+    "updated_at": "2026-12-22T16:35:01Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
+        "sha256": "4a0dc6cc52aa6e866377d0221045c50c65c4d1c3140014ede46380dbb39b92dc",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": true,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "MQL5/Indicators/GoldScalper/GoldMapper.mq5",
+        "sha256": "a3286c07955d4bc3a0521cf154c5b618e1467ac8cfdbd51b013f22e8b2d4046d",
+        "checks": {
+          "mentions_stop_loss": false,
+          "mentions_take_profit": false,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "96b0c2c5185d725cb23299c41fb0459444e1844e",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797977411.7185533
+  },
+  "vergeseniorshack/bbuxge": {
+    "repository": "vergeseniorshack/bbuxge",
+    "url": "https://github.com/vergeseniorshack/bbuxge",
+    "updated_at": "2026-12-21T13:28:07Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "Experts/XAU_Quant_Reversion_Breakout.mq5",
+        "sha256": "436109aff176f6b9f978b6efce53a63637bc45f563d323cd834702bc830bc642",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
+        "sha256": "d4fe7c3924ae908ea9114f32b0dac7f2ce4595aea1c01610ef302c8052441ae5",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "c48e62dd01f16276d0b9693453f262fbdca598d0",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1797977411.7185533
   },
   "circletanagervision/iljyzk": {
     "repository": "circletanagervision/iljyzk",
@@ -236,90 +320,6 @@
     "commit": "61308541dcd49efe3c40dda527130ccd3f13a6bb",
     "tree_truncated": false,
     "last_reviewed_unix": 1797958665.7292252
-  },
-  "Rdzn00/Gold-Scalper-EA": {
-    "repository": "Rdzn00/Gold-Scalper-EA",
-    "url": "https://github.com/Rdzn00/Gold-Scalper-EA",
-    "updated_at": "2026-12-22T16:35:01Z",
-    "stars": 0,
-    "license": "MIT",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
-        "sha256": "4a0dc6cc52aa6e866377d0221045c50c65c4d1c3140014ede46380dbb39b92dc",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "MQL5/Indicators/GoldScalper/GoldMapper.mq5",
-        "sha256": "a3286c07955d4bc3a0521cf154c5b618e1467ac8cfdbd51b013f22e8b2d4046d",
-        "checks": {
-          "mentions_stop_loss": false,
-          "mentions_take_profit": false,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "96b0c2c5185d725cb23299c41fb0459444e1844e",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797958665.7292252
-  },
-  "vergeseniorshack/bbuxge": {
-    "repository": "vergeseniorshack/bbuxge",
-    "url": "https://github.com/vergeseniorshack/bbuxge",
-    "updated_at": "2026-12-21T13:28:07Z",
-    "stars": 0,
-    "license": "MIT",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "Experts/XAU_Quant_Reversion_Breakout.mq5",
-        "sha256": "436109aff176f6b9f978b6efce53a63637bc45f563d323cd834702bc830bc642",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
-        "sha256": "d4fe7c3924ae908ea9114f32b0dac7f2ce4595aea1c01610ef302c8052441ae5",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "c48e62dd01f16276d0b9693453f262fbdca598d0",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1797930573.3512914
   },
   "borderlocustditch40/bosayz": {
     "repository": "borderlocustditch40/bosayz",
