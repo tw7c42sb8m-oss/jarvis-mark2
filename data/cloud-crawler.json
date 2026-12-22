@@ -1,23 +1,86 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 1,
+  "visited": 8,
   "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/vergeseniorshack/bbuxge/c48e62dd01f16276d0b9693453f262fbdca598d0/Experts/XAU_Quant_Reversion_TickRobust.mq5",
-      "repository": "vergeseniorshack/bbuxge",
-      "path": "Experts/XAU_Quant_Reversion_TickRobust.mq5",
-      "sha256": "4153eefc04bf7a2eaeaa5e9aaa4126c5305b3f2387db141f37c624ff7fc57841",
-      "bytes": 31509,
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Include/GoldScalper/Gatekeeper.mqh",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Include/GoldScalper/Gatekeeper.mqh",
+      "sha256": "10144c1ba1986b9ee5ac0c0280d2aeb856feaa96dfb5779ef73cbb11a9319bc7",
+      "bytes": 14151,
       "result": "SOURCE_SAVED",
-      "received_unix": 1797930575.0024364
+      "received_unix": 1797958668.5471907
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Include/GoldScalper/Common.mqh",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Include/GoldScalper/Common.mqh",
+      "sha256": "9fafe7b9bd84fa69519cf0bf494f3863497c6e16cde9bfb43ba12d01ba321a98",
+      "bytes": 3330,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797958668.4510787
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Scripts/GoldScalper/GS_SelfTest.mq5",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Scripts/GoldScalper/GS_SelfTest.mq5",
+      "sha256": "e90399199f7b8a5dfba95977f0d0cfa6181c8069ec563dad49dc6c95ad74e852",
+      "bytes": 8040,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797958668.3296382
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Scripts/GoldScalper/GS_NewsToCsv.mq5",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Scripts/GoldScalper/GS_NewsToCsv.mq5",
+      "sha256": "6c95ce4fd38e4d37747287de719f5cbbdbf57206146a1cb20dcd384e2b063185",
+      "bytes": 3987,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797958668.2400813
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Scripts/GoldScalper/GS_ImportDuka.mq5",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Scripts/GoldScalper/GS_ImportDuka.mq5",
+      "sha256": "8b7a8bd379b02e76eb72abe48faa0a41529dba149bc2c51cb47841d83f47ef7b",
+      "bytes": 5788,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797958668.1427915
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5",
+      "sha256": "d9b080dcfb6755e3adeb0eb929296bfe0e4afc1959a01cbd516ca04624ddc6b2",
+      "bytes": 9951,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797958668.0170746
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Indicators/GoldScalper/GoldMapper.mq5",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Indicators/GoldScalper/GoldMapper.mq5",
+      "sha256": "a3286c07955d4bc3a0521cf154c5b618e1467ac8cfdbd51b013f22e8b2d4046d",
+      "bytes": 13480,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797958665.9865975
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Rdzn00/Gold-Scalper-EA/96b0c2c5185d725cb23299c41fb0459444e1844e/MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
+      "repository": "Rdzn00/Gold-Scalper-EA",
+      "path": "MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
+      "sha256": "4a0dc6cc52aa6e866377d0221045c50c65c4d1c3140014ede46380dbb39b92dc",
+      "bytes": 61687,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1797958665.8692088
     }
   ],
   "external_code_executed": false,
-  "current_repository": "vergeseniorshack/bbuxge",
-  "observed_unix": 1797930575.0054936,
+  "current_repository": "Rdzn00/Gold-Scalper-EA",
+  "observed_unix": 1797958668.55015,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -752,6 +815,46 @@
     [
       "Rdzn00/Gold-Scalper-EA",
       "934df61fb45db691a830dddc4e247c65b61eb866",
+      "MQL5/Scripts/GoldScalper/GS_SelfTest.mq5"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "MQL5/Experts/GoldScalper/GoldScalperEA.mq5"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "MQL5/Include/GoldScalper/Common.mqh"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "MQL5/Include/GoldScalper/Gatekeeper.mqh"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "MQL5/Indicators/GoldScalper/GoldMapper.mq5"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "MQL5/Scripts/GoldScalper/GS_BrokerInfo.mq5"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "MQL5/Scripts/GoldScalper/GS_ImportDuka.mq5"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "MQL5/Scripts/GoldScalper/GS_NewsToCsv.mq5"
+    ],
+    [
+      "Rdzn00/Gold-Scalper-EA",
+      "96b0c2c5185d725cb23299c41fb0459444e1844e",
       "MQL5/Scripts/GoldScalper/GS_SelfTest.mq5"
     ],
     [
