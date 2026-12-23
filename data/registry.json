@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 732,
+    "stars": 733,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798021561.0603492
+    "last_reviewed_unix": 1798048664.0539675
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -67,7 +67,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798021561.0603492
+    "last_reviewed_unix": 1798048664.0539675
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -109,7 +109,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798021561.0603492
+    "last_reviewed_unix": 1798048664.0539675
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -137,7 +137,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798021561.0603492
+    "last_reviewed_unix": 1798048664.0539675
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -165,12 +165,12 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798021561.0603492
+    "last_reviewed_unix": 1798048664.0539675
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
     "url": "https://github.com/kibetval/forex-scalper-bot",
-    "updated_at": "2026-12-21T17:50:04Z",
+    "updated_at": "2026-12-23T16:29:15Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -191,9 +191,50 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "e030bce7d9ae8a1421926b9af8ce06381f7dcae2",
+    "commit": "5660a7d0428489a7eb41279769635c638f087085",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798021561.0603492
+    "last_reviewed_unix": 1798048664.0539675
+  },
+  "enromero/institutional-smc-scalper-mt5": {
+    "repository": "enromero/institutional-smc-scalper-mt5",
+    "url": "https://github.com/enromero/institutional-smc-scalper-mt5",
+    "updated_at": "2026-12-23T09:54:04Z",
+    "stars": 0,
+    "license": "MIT",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "commit": "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798048664.0539675
+  },
+  "syahdannoor/Scalp-LightBGM": {
+    "repository": "syahdannoor/Scalp-LightBGM",
+    "url": "https://github.com/syahdannoor/Scalp-LightBGM",
+    "updated_at": "2026-12-23T16:36:02Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ScalpLGBM.mq5",
+        "sha256": "b34114de9bd1633ecc98647cde91fb05cd058aeb175fd72f1033eaf49687f4c5",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "1909d56fb07198b655ad86bb28aacc751c5d0609",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798048664.0539675
   },
   "Rdzn00/Gold-Scalper-EA": {
     "repository": "Rdzn00/Gold-Scalper-EA",

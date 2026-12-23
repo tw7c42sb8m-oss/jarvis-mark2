@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798021561.0603492,
+  "observed_unix": 1798048664.0539675,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -63,51 +63,51 @@
       "tree_truncated": false
     },
     {
-      "repository": "Rdzn00/Gold-Scalper-EA",
-      "url": "https://github.com/Rdzn00/Gold-Scalper-EA",
-      "updated_at": "2026-12-22T16:35:01Z",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "url": "https://github.com/enromero/institutional-smc-scalper-mt5",
+      "updated_at": "2026-12-23T09:54:04Z",
       "stars": 0,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "MQL5/Experts/GoldScalper/GoldScalperEA.mq5",
-          "sha256": "4a0dc6cc52aa6e866377d0221045c50c65c4d1c3140014ede46380dbb39b92dc",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "GUI/ControlPanel.mqh",
+          "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5"
         },
         {
-          "path": "MQL5/Indicators/GoldScalper/GoldMapper.mq5",
-          "sha256": "a3286c07955d4bc3a0521cf154c5b618e1467ac8cfdbd51b013f22e8b2d4046d",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "GUI/StatsDashboard.mqh",
+          "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007"
+        },
+        {
+          "path": "Modules/Defines.mqh",
+          "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06"
+        },
+        {
+          "path": "Modules/FVGValidator.mqh",
+          "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e"
+        },
+        {
+          "path": "Modules/MSNREngine.mqh",
+          "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353"
+        },
+        {
+          "path": "Modules/MTFTrendMeter.mqh",
+          "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9"
+        },
+        {
+          "path": "Modules/NewsFilter.mqh",
+          "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd"
         }
       ],
-      "commit": "96b0c2c5185d725cb23299c41fb0459444e1844e",
+      "commit": "49ceb6e6570728447c6dad52aba02d14c4c17e94",
       "tree_truncated": false
     },
     {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
-      "stars": 732,
+      "stars": 733,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -145,26 +145,9 @@
       "tree_truncated": false
     },
     {
-      "repository": "groundmasterwhisper/ionidd",
-      "url": "https://github.com/groundmasterwhisper/ionidd",
-      "updated_at": "2026-12-23T05:14:21Z",
-      "stars": 0,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "mt5/BotVolumn2_ForcePeak_EMA.mq5",
-          "sha256": "18497247c85441258065f4d1643f38e0ccb55cab5096c07ec254046871e07492"
-        }
-      ],
-      "commit": "c8297a0bae7ebb4c7519acac85fd147a152210ef",
-      "tree_truncated": false
-    },
-    {
       "repository": "kibetval/forex-scalper-bot",
       "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-21T17:50:04Z",
+      "updated_at": "2026-12-23T16:29:15Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -172,20 +155,10 @@
       "files": [
         {
           "path": "ForexScalperEA.mq5",
-          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
         }
       ],
-      "commit": "e030bce7d9ae8a1421926b9af8ce06381f7dcae2",
+      "commit": "5660a7d0428489a7eb41279769635c638f087085",
       "tree_truncated": false
     },
     {
@@ -227,6 +200,23 @@
         }
       ],
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
+      "tree_truncated": false
+    },
+    {
+      "repository": "syahdannoor/Scalp-LightBGM",
+      "url": "https://github.com/syahdannoor/Scalp-LightBGM",
+      "updated_at": "2026-12-23T16:36:02Z",
+      "stars": 1,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "ScalpLGBM.mq5",
+          "sha256": "b34114de9bd1633ecc98647cde91fb05cd058aeb175fd72f1033eaf49687f4c5"
+        }
+      ],
+      "commit": "1909d56fb07198b655ad86bb28aacc751c5d0609",
       "tree_truncated": false
     },
     {
@@ -332,33 +322,113 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 1,
-    "failed": 0,
+    "visited": 9,
+    "failed": 1,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/groundmasterwhisper/ionidd/c8297a0bae7ebb4c7519acac85fd147a152210ef/mt5/BotVolumn2_ForcePeak_EMA.mq5",
-        "repository": "groundmasterwhisper/ionidd",
-        "path": "mt5/BotVolumn2_ForcePeak_EMA.mq5",
-        "sha256": "18497247c85441258065f4d1643f38e0ccb55cab5096c07ec254046871e07492",
-        "bytes": 13766,
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/NewsFilter.mqh",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "Modules/NewsFilter.mqh",
+        "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd",
+        "bytes": 20180,
         "result": "SOURCE_SAVED",
-        "received_unix": 1798021561.212317
+        "received_unix": 1798048669.04405
+      },
+      {
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/MTFTrendMeter.mqh",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "Modules/MTFTrendMeter.mqh",
+        "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9",
+        "bytes": 5366,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048668.904143
+      },
+      {
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/MSNREngine.mqh",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "Modules/MSNREngine.mqh",
+        "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353",
+        "bytes": 48994,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048668.7777214
+      },
+      {
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/FVGValidator.mqh",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "Modules/FVGValidator.mqh",
+        "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e",
+        "bytes": 14321,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048668.6316266
+      },
+      {
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/Defines.mqh",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "Modules/Defines.mqh",
+        "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06",
+        "bytes": 79606,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048668.4975605
+      },
+      {
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/GUI/StatsDashboard.mqh",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "GUI/StatsDashboard.mqh",
+        "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007",
+        "bytes": 82010,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048668.3484292
+      },
+      {
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/GUI/ControlPanel.mqh",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "GUI/ControlPanel.mqh",
+        "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5",
+        "bytes": 2086,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048668.1909466
+      },
+      {
+        "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/YANSTD.mq5",
+        "repository": "enromero/institutional-smc-scalper-mt5",
+        "path": "YANSTD.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1798048668.0599434
+      },
+      {
+        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/1909d56fb07198b655ad86bb28aacc751c5d0609/ScalpLGBM.mq5",
+        "repository": "syahdannoor/Scalp-LightBGM",
+        "path": "ScalpLGBM.mq5",
+        "sha256": "b34114de9bd1633ecc98647cde91fb05cd058aeb175fd72f1033eaf49687f4c5",
+        "bytes": 141437,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048664.43187
+      },
+      {
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/5660a7d0428489a7eb41279769635c638f087085/ForexScalperEA.mq5",
+        "repository": "kibetval/forex-scalper-bot",
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "bytes": 10639,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798048664.2442415
       }
     ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1798021563.4102426,
-    "frontier_total_seen": 1106
+    "current_repository": "enromero/institutional-smc-scalper-mt5",
+    "observed_unix": 1798048669.049006,
+    "frontier_total_seen": 1116
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-106074fd4388",
+    "mission_run_id": "mission-6bd3b1a8be0f",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-dac95bdc3ce2",
+    "fleet_run_id": "fleet-210f1c5ff389",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -370,8 +440,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 4,
-    "open_findings": 1428,
+    "new_findings": 12,
+    "open_findings": 1440,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0

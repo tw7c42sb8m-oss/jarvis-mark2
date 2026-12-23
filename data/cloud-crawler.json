@@ -1,23 +1,103 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 1,
-  "failed": 0,
+  "visited": 9,
+  "failed": 1,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/groundmasterwhisper/ionidd/c8297a0bae7ebb4c7519acac85fd147a152210ef/mt5/BotVolumn2_ForcePeak_EMA.mq5",
-      "repository": "groundmasterwhisper/ionidd",
-      "path": "mt5/BotVolumn2_ForcePeak_EMA.mq5",
-      "sha256": "18497247c85441258065f4d1643f38e0ccb55cab5096c07ec254046871e07492",
-      "bytes": 13766,
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/NewsFilter.mqh",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "Modules/NewsFilter.mqh",
+      "sha256": "c1b85e0453131bd78d7ec9247e36faab586c3911c0cf685a003857a7ee6e92cd",
+      "bytes": 20180,
       "result": "SOURCE_SAVED",
-      "received_unix": 1798021561.212317
+      "received_unix": 1798048669.04405
+    },
+    {
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/MTFTrendMeter.mqh",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "Modules/MTFTrendMeter.mqh",
+      "sha256": "a5a991ef6bc7e21e7eef9823a42d182071a5c3db065fb147c3485b845cc70ae9",
+      "bytes": 5366,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048668.904143
+    },
+    {
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/MSNREngine.mqh",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "Modules/MSNREngine.mqh",
+      "sha256": "6b84666e772dc0650031ebb627b6b39a00e40ba226eb525e5715734fda709353",
+      "bytes": 48994,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048668.7777214
+    },
+    {
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/FVGValidator.mqh",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "Modules/FVGValidator.mqh",
+      "sha256": "4a55f8ff87ed9f568d30ae11f3c1ec9b13cbe8dbc06dc311f0f560c5d5bb904e",
+      "bytes": 14321,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048668.6316266
+    },
+    {
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/Modules/Defines.mqh",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "Modules/Defines.mqh",
+      "sha256": "92403a297b3ac95480483ea35fe0c5360f61ee91f5a5135f0c495417789abb06",
+      "bytes": 79606,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048668.4975605
+    },
+    {
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/GUI/StatsDashboard.mqh",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "GUI/StatsDashboard.mqh",
+      "sha256": "2e08b38981aa850402f963eda67e36f70e51becaa1468f1f9642a46ddc0c4007",
+      "bytes": 82010,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048668.3484292
+    },
+    {
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/GUI/ControlPanel.mqh",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "GUI/ControlPanel.mqh",
+      "sha256": "d6bef66bd225839a0a4b60ce7036a0c76ad1299478c4b12ca722dbe09f3f52a5",
+      "bytes": 2086,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048668.1909466
+    },
+    {
+      "url": "https://raw.githubusercontent.com/enromero/institutional-smc-scalper-mt5/49ceb6e6570728447c6dad52aba02d14c4c17e94/YANSTD.mq5",
+      "repository": "enromero/institutional-smc-scalper-mt5",
+      "path": "YANSTD.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1798048668.0599434
+    },
+    {
+      "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/1909d56fb07198b655ad86bb28aacc751c5d0609/ScalpLGBM.mq5",
+      "repository": "syahdannoor/Scalp-LightBGM",
+      "path": "ScalpLGBM.mq5",
+      "sha256": "b34114de9bd1633ecc98647cde91fb05cd058aeb175fd72f1033eaf49687f4c5",
+      "bytes": 141437,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048664.43187
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/5660a7d0428489a7eb41279769635c638f087085/ForexScalperEA.mq5",
+      "repository": "kibetval/forex-scalper-bot",
+      "path": "ForexScalperEA.mq5",
+      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+      "bytes": 10639,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798048664.2442415
     }
   ],
   "external_code_executed": false,
-  "current_repository": "yulz008/GOLD_ORB",
-  "observed_unix": 1798021563.4102426,
+  "current_repository": "enromero/institutional-smc-scalper-mt5",
+  "observed_unix": 1798048669.049006,
   "seen_sources": [
     [
       "Dummydeveloper101/Fxboys-pro-scalper",
@@ -1093,6 +1173,46 @@
       "circletanagervision/iljyzk",
       "61308541dcd49efe3c40dda527130ccd3f13a6bb",
       "mql5/Indicators/AlgoSphere/ASQ_RiskReward.mq5"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "GUI/ControlPanel.mqh"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "GUI/StatsDashboard.mqh"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "Modules/Defines.mqh"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "Modules/FVGValidator.mqh"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "Modules/MSNREngine.mqh"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "Modules/MTFTrendMeter.mqh"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "Modules/NewsFilter.mqh"
+    ],
+    [
+      "enromero/institutional-smc-scalper-mt5",
+      "49ceb6e6570728447c6dad52aba02d14c4c17e94",
+      "YANSTD.mq5"
     ],
     [
       "ezaam253/Yasin-Testing",
@@ -3026,6 +3146,11 @@
     ],
     [
       "kibetval/forex-scalper-bot",
+      "5660a7d0428489a7eb41279769635c638f087085",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
       "56bb1d913250a5eda918eda058ff15d41fbc78c9",
       "ForexScalperEA.mq5"
     ],
@@ -4143,6 +4268,11 @@
       "sibvic/mq5-templates",
       "fc30a956ccefee34aa6a017b830b3d89e18d6d51",
       "templates/indicator.mq5"
+    ],
+    [
+      "syahdannoor/Scalp-LightBGM",
+      "1909d56fb07198b655ad86bb28aacc751c5d0609",
+      "ScalpLGBM.mq5"
     ],
     [
       "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
