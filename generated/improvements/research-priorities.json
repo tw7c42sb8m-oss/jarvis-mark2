@@ -12,8 +12,8 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "feralcloudshaft/vfyeia",
-    "source_files": 2,
+    "repository": "HiddenDestroyer/jhmibf",
+    "source_files": 8,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },
@@ -24,7 +24,7 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "sacplus4u-code/gold-scalper",
+    "repository": "kibetval/forex-scalper-bot",
     "source_files": 1,
     "license": null,
     "next_action": "REVIEW_LICENSE"

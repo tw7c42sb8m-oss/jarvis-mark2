@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 733,
+    "stars": 734,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798112491.9526446
+    "last_reviewed_unix": 1798138571.027884
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -67,7 +67,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798112491.9526446
+    "last_reviewed_unix": 1798138571.027884
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -109,13 +109,13 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798112491.9526446
+    "last_reviewed_unix": 1798138571.027884
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
     "url": "https://github.com/EarnForex/PositionSizer",
     "updated_at": "2026-12-12T12:44:48Z",
-    "stars": 627,
+    "stars": 628,
     "license": "Apache-2.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -137,7 +137,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798112491.9526446
+    "last_reviewed_unix": 1798138571.027884
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -165,7 +165,91 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798112491.9526446
+    "last_reviewed_unix": 1798138571.027884
+  },
+  "syahdannoor/Scalp-LightBGM": {
+    "repository": "syahdannoor/Scalp-LightBGM",
+    "url": "https://github.com/syahdannoor/Scalp-LightBGM",
+    "updated_at": "2026-12-24T09:47:32Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ScalpLGBM.mq5",
+        "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798138571.027884
+  },
+  "kibetval/forex-scalper-bot": {
+    "repository": "kibetval/forex-scalper-bot",
+    "url": "https://github.com/kibetval/forex-scalper-bot",
+    "updated_at": "2026-12-24T17:12:18Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "5eeda97838651f0c5c6e1ef87b26f7dd3d199aab",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798138571.027884
+  },
+  "HiddenDestroyer/jhmibf": {
+    "repository": "HiddenDestroyer/jhmibf",
+    "url": "https://github.com/HiddenDestroyer/jhmibf",
+    "updated_at": "2026-12-24T13:15:11Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "MQL5/Experts/ScalpingBot.mq5",
+        "sha256": "4c25e55f660832ee06766db5d2e20177b3459d944ef781ca8309d3357b29ccf3",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798138571.027884
   },
   "feralcloudshaft/vfyeia": {
     "repository": "feralcloudshaft/vfyeia",
@@ -236,62 +320,6 @@
     "commit": "8e22aa85748b0a034c41a14c9a143e074774e734",
     "tree_truncated": false,
     "last_reviewed_unix": 1798112491.9526446
-  },
-  "syahdannoor/Scalp-LightBGM": {
-    "repository": "syahdannoor/Scalp-LightBGM",
-    "url": "https://github.com/syahdannoor/Scalp-LightBGM",
-    "updated_at": "2026-12-24T09:47:32Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ScalpLGBM.mq5",
-        "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798112491.9526446
-  },
-  "kibetval/forex-scalper-bot": {
-    "repository": "kibetval/forex-scalper-bot",
-    "url": "https://github.com/kibetval/forex-scalper-bot",
-    "updated_at": "2026-12-23T21:54:00Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ForexScalperEA.mq5",
-        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "8b4b615dfa7bbd97345d3f4613c5ed8872c6b0e2",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798082858.6023524
   },
   "ConvergeStorekeeper/xztmkc": {
     "repository": "ConvergeStorekeeper/xztmkc",

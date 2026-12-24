@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798112491.9526446,
+  "observed_unix": 1798138571.027884,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -39,7 +39,7 @@
       "repository": "EarnForex/PositionSizer",
       "url": "https://github.com/EarnForex/PositionSizer",
       "updated_at": "2026-12-12T12:44:48Z",
-      "stars": 627,
+      "stars": 628,
       "license": "Apache-2.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -63,51 +63,55 @@
       "tree_truncated": false
     },
     {
-      "repository": "feralcloudshaft/vfyeia",
-      "url": "https://github.com/feralcloudshaft/vfyeia",
-      "updated_at": "2026-12-23T23:15:06Z",
+      "repository": "HiddenDestroyer/jhmibf",
+      "url": "https://github.com/HiddenDestroyer/jhmibf",
+      "updated_at": "2026-12-24T13:15:11Z",
       "stars": 0,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "EAs/exness-market-hunter/exness-market-hunter.mq5",
-          "sha256": "2ff84add9535d78bb95a4792ec1478544cf65ecebd6aaf757192a0c75a2f8f05",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": true,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "MQL5/Experts/ScalpingBot.mq5",
+          "sha256": "4c25e55f660832ee06766db5d2e20177b3459d944ef781ca8309d3357b29ccf3"
         },
         {
-          "path": "EAs/gold-ea/gold-ea.mq5",
-          "sha256": "8967860b97e41bf4dfcb437835ce314380a4038e5352c8f4666fccaad10b0382",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": true,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "MQL5/Include/ScalpingBot/BrokerTimeConfig.mqh",
+          "sha256": "58621f085934d5c283e89b01eaa2115b5c1f04134413f3b675c2f447e8232829"
+        },
+        {
+          "path": "MQL5/Include/ScalpingBot/Config.mqh",
+          "sha256": "9d74851da754642944e4b55d02c241429ee160af07981d82244186addc6a3a20"
+        },
+        {
+          "path": "MQL5/Include/ScalpingBot/Diagnostics.mqh",
+          "sha256": "672e8be2488ef054e531806ba878c3235e2af3083a9cc714f955b8567ad3031f"
+        },
+        {
+          "path": "MQL5/Include/ScalpingBot/FourHourBreakout.mqh",
+          "sha256": "c019d778fa69649f7dc64c2ff1ff656c9cc38a5642250a984257001560eed817"
+        },
+        {
+          "path": "MQL5/Include/ScalpingBot/LiquiditySweep.mqh",
+          "sha256": "e73ce1e75a86205d03350194970b5182a05f6ac65193190818ea3fbf0ab41348"
+        },
+        {
+          "path": "MQL5/Include/ScalpingBot/NewYorkTime.mqh",
+          "sha256": "f71bacb07350b403cd706809e766cab27f0b1c1df4c8a3fada37d9cca8df03d0"
+        },
+        {
+          "path": "MQL5/Include/ScalpingBot/ORBEngine.mqh",
+          "sha256": "6241cde443376785776cefb45f017123a87eede83c20f8d2aef7e58dc3ca2ee4"
         }
       ],
-      "commit": "19dbaf1136d1cff09f8e65f89a60c23b973b78c5",
+      "commit": "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
       "tree_truncated": false
     },
     {
       "repository": "geraked/metatrader5",
       "url": "https://github.com/geraked/metatrader5",
       "updated_at": "2025-11-15T04:39:29Z",
-      "stars": 733,
+      "stars": 734,
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -145,30 +149,20 @@
       "tree_truncated": false
     },
     {
-      "repository": "sacplus4u-code/gold-scalper",
-      "url": "https://github.com/sacplus4u-code/gold-scalper",
-      "updated_at": "2026-12-24T01:19:26Z",
-      "stars": 0,
+      "repository": "kibetval/forex-scalper-bot",
+      "url": "https://github.com/kibetval/forex-scalper-bot",
+      "updated_at": "2026-12-24T17:12:18Z",
+      "stars": 1,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "aggressive4.mq5",
-          "sha256": "521c2163384d094788eb844bea81c1dbf8943db923fa485e76383d1d9f9c9e2c",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "ForexScalperEA.mq5",
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
         }
       ],
-      "commit": "8e22aa85748b0a034c41a14c9a143e074774e734",
+      "commit": "5eeda97838651f0c5c6e1ef87b26f7dd3d199aab",
       "tree_truncated": false
     },
     {
@@ -223,7 +217,17 @@
       "files": [
         {
           "path": "ScalpLGBM.mq5",
-          "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05"
+          "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
@@ -332,33 +336,105 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 1,
+    "visited": 9,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5251fc8f80166b1d1ae06304e77e5666f891b683/ScalpLGBM.mq5",
-        "repository": "syahdannoor/Scalp-LightBGM",
-        "path": "ScalpLGBM.mq5",
-        "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
-        "bytes": 111069,
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/ORBEngine.mqh",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Include/ScalpingBot/ORBEngine.mqh",
+        "sha256": "6241cde443376785776cefb45f017123a87eede83c20f8d2aef7e58dc3ca2ee4",
+        "bytes": 8521,
         "result": "SOURCE_SAVED",
-        "received_unix": 1798112492.12637
+        "received_unix": 1798138573.9359224
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/NewYorkTime.mqh",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Include/ScalpingBot/NewYorkTime.mqh",
+        "sha256": "f71bacb07350b403cd706809e766cab27f0b1c1df4c8a3fada37d9cca8df03d0",
+        "bytes": 4311,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138573.847005
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/LiquiditySweep.mqh",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Include/ScalpingBot/LiquiditySweep.mqh",
+        "sha256": "e73ce1e75a86205d03350194970b5182a05f6ac65193190818ea3fbf0ab41348",
+        "bytes": 1717,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138573.7660284
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/FourHourBreakout.mqh",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Include/ScalpingBot/FourHourBreakout.mqh",
+        "sha256": "c019d778fa69649f7dc64c2ff1ff656c9cc38a5642250a984257001560eed817",
+        "bytes": 5164,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138573.6787028
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/Diagnostics.mqh",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Include/ScalpingBot/Diagnostics.mqh",
+        "sha256": "672e8be2488ef054e531806ba878c3235e2af3083a9cc714f955b8567ad3031f",
+        "bytes": 6372,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138573.5968125
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/Config.mqh",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Include/ScalpingBot/Config.mqh",
+        "sha256": "9d74851da754642944e4b55d02c241429ee160af07981d82244186addc6a3a20",
+        "bytes": 21519,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138573.4994628
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/BrokerTimeConfig.mqh",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Include/ScalpingBot/BrokerTimeConfig.mqh",
+        "sha256": "58621f085934d5c283e89b01eaa2115b5c1f04134413f3b675c2f447e8232829",
+        "bytes": 3368,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138573.4069085
+      },
+      {
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/5eeda97838651f0c5c6e1ef87b26f7dd3d199aab/ForexScalperEA.mq5",
+        "repository": "kibetval/forex-scalper-bot",
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "bytes": 10639,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138571.485145
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Experts/ScalpingBot.mq5",
+        "repository": "HiddenDestroyer/jhmibf",
+        "path": "MQL5/Experts/ScalpingBot.mq5",
+        "sha256": "4c25e55f660832ee06766db5d2e20177b3459d944ef781ca8309d3357b29ccf3",
+        "bytes": 16640,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798138571.2993617
       }
     ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1798112496.1939867,
-    "frontier_total_seen": 1133
+    "current_repository": "HiddenDestroyer/jhmibf",
+    "observed_unix": 1798138573.9738436,
+    "frontier_total_seen": 1142
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-6930d651cdae",
+    "mission_run_id": "mission-8fbb3e0672ff",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-dc994e9719b8",
+    "fleet_run_id": "fleet-bd9fabcef5f7",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -370,8 +446,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 4,
-    "open_findings": 1465,
+    "new_findings": 8,
+    "open_findings": 1473,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0

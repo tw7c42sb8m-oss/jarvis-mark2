@@ -1,23 +1,95 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 1,
+  "visited": 9,
   "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5251fc8f80166b1d1ae06304e77e5666f891b683/ScalpLGBM.mq5",
-      "repository": "syahdannoor/Scalp-LightBGM",
-      "path": "ScalpLGBM.mq5",
-      "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
-      "bytes": 111069,
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/ORBEngine.mqh",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Include/ScalpingBot/ORBEngine.mqh",
+      "sha256": "6241cde443376785776cefb45f017123a87eede83c20f8d2aef7e58dc3ca2ee4",
+      "bytes": 8521,
       "result": "SOURCE_SAVED",
-      "received_unix": 1798112492.12637
+      "received_unix": 1798138573.9359224
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/NewYorkTime.mqh",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Include/ScalpingBot/NewYorkTime.mqh",
+      "sha256": "f71bacb07350b403cd706809e766cab27f0b1c1df4c8a3fada37d9cca8df03d0",
+      "bytes": 4311,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138573.847005
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/LiquiditySweep.mqh",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Include/ScalpingBot/LiquiditySweep.mqh",
+      "sha256": "e73ce1e75a86205d03350194970b5182a05f6ac65193190818ea3fbf0ab41348",
+      "bytes": 1717,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138573.7660284
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/FourHourBreakout.mqh",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Include/ScalpingBot/FourHourBreakout.mqh",
+      "sha256": "c019d778fa69649f7dc64c2ff1ff656c9cc38a5642250a984257001560eed817",
+      "bytes": 5164,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138573.6787028
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/Diagnostics.mqh",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Include/ScalpingBot/Diagnostics.mqh",
+      "sha256": "672e8be2488ef054e531806ba878c3235e2af3083a9cc714f955b8567ad3031f",
+      "bytes": 6372,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138573.5968125
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/Config.mqh",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Include/ScalpingBot/Config.mqh",
+      "sha256": "9d74851da754642944e4b55d02c241429ee160af07981d82244186addc6a3a20",
+      "bytes": 21519,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138573.4994628
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Include/ScalpingBot/BrokerTimeConfig.mqh",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Include/ScalpingBot/BrokerTimeConfig.mqh",
+      "sha256": "58621f085934d5c283e89b01eaa2115b5c1f04134413f3b675c2f447e8232829",
+      "bytes": 3368,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138573.4069085
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/5eeda97838651f0c5c6e1ef87b26f7dd3d199aab/ForexScalperEA.mq5",
+      "repository": "kibetval/forex-scalper-bot",
+      "path": "ForexScalperEA.mq5",
+      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+      "bytes": 10639,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138571.485145
+    },
+    {
+      "url": "https://raw.githubusercontent.com/HiddenDestroyer/jhmibf/7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9/MQL5/Experts/ScalpingBot.mq5",
+      "repository": "HiddenDestroyer/jhmibf",
+      "path": "MQL5/Experts/ScalpingBot.mq5",
+      "sha256": "4c25e55f660832ee06766db5d2e20177b3459d944ef781ca8309d3357b29ccf3",
+      "bytes": 16640,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798138571.2993617
     }
   ],
   "external_code_executed": false,
-  "current_repository": "yulz008/GOLD_ORB",
-  "observed_unix": 1798112496.1939867,
+  "current_repository": "HiddenDestroyer/jhmibf",
+  "observed_unix": 1798138573.9738436,
   "seen_sources": [
     [
       "ConvergeStorekeeper/xztmkc",
@@ -268,6 +340,46 @@
       "Ghost-Coder23/scalpingbot-mt5",
       "b2d7e0904d83ba5557c92270155cb8a5163e2e37",
       "ScalpingBot.mqh"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Experts/ScalpingBot.mq5"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Include/ScalpingBot/BrokerTimeConfig.mqh"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Include/ScalpingBot/Config.mqh"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Include/ScalpingBot/Diagnostics.mqh"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Include/ScalpingBot/FourHourBreakout.mqh"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Include/ScalpingBot/LiquiditySweep.mqh"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Include/ScalpingBot/NewYorkTime.mqh"
+    ],
+    [
+      "HiddenDestroyer/jhmibf",
+      "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
+      "MQL5/Include/ScalpingBot/ORBEngine.mqh"
     ],
     [
       "LunqFX/mt4-mt5-xauusd-gold-levels",
@@ -3152,6 +3264,11 @@
     [
       "kibetval/forex-scalper-bot",
       "5d264e020b639b7a0ff47dbd8692105e2de73d65",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
+      "5eeda97838651f0c5c6e1ef87b26f7dd3d199aab",
       "ForexScalperEA.mq5"
     ],
     [
