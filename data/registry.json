@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798067643.5546794
+    "last_reviewed_unix": 1798082858.6023524
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -67,7 +67,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798067643.5546794
+    "last_reviewed_unix": 1798082858.6023524
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -109,7 +109,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798067643.5546794
+    "last_reviewed_unix": 1798082858.6023524
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -137,7 +137,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798067643.5546794
+    "last_reviewed_unix": 1798082858.6023524
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -165,7 +165,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798067643.5546794
+    "last_reviewed_unix": 1798082858.6023524
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
@@ -193,7 +193,77 @@
     ],
     "commit": "8b4b615dfa7bbd97345d3f4613c5ed8872c6b0e2",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798067643.5546794
+    "last_reviewed_unix": 1798082858.6023524
+  },
+  "feralcloudshaft/vfyeia": {
+    "repository": "feralcloudshaft/vfyeia",
+    "url": "https://github.com/feralcloudshaft/vfyeia",
+    "updated_at": "2026-12-23T23:15:06Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "EAs/exness-market-hunter/exness-market-hunter.mq5",
+        "sha256": "2ff84add9535d78bb95a4792ec1478544cf65ecebd6aaf757192a0c75a2f8f05",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": true,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      },
+      {
+        "path": "EAs/gold-ea/gold-ea.mq5",
+        "sha256": "8967860b97e41bf4dfcb437835ce314380a4038e5352c8f4666fccaad10b0382",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": true,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "19dbaf1136d1cff09f8e65f89a60c23b973b78c5",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798082858.6023524
+  },
+  "sacplus4u-code/gold-scalper": {
+    "repository": "sacplus4u-code/gold-scalper",
+    "url": "https://github.com/sacplus4u-code/gold-scalper",
+    "updated_at": "2026-12-24T01:19:26Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "aggressive4.mq5",
+        "sha256": "521c2163384d094788eb844bea81c1dbf8943db923fa485e76383d1d9f9c9e2c",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": true
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "8e22aa85748b0a034c41a14c9a143e074774e734",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798082858.6023524
   },
   "syahdannoor/Scalp-LightBGM": {
     "repository": "syahdannoor/Scalp-LightBGM",
