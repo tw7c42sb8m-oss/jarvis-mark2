@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798082858.6023524,
+  "observed_unix": 1798112491.9526446,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -12,7 +12,7 @@
       "repository": "EA31337/EA31337",
       "url": "https://github.com/EA31337/EA31337",
       "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1413,
+      "stars": 1414,
       "license": "GPL-3.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
@@ -73,35 +73,31 @@
       "files": [
         {
           "path": "EAs/exness-market-hunter/exness-market-hunter.mq5",
-          "sha256": "2ff84add9535d78bb95a4792ec1478544cf65ecebd6aaf757192a0c75a2f8f05"
+          "sha256": "2ff84add9535d78bb95a4792ec1478544cf65ecebd6aaf757192a0c75a2f8f05",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": true,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         },
         {
           "path": "EAs/gold-ea/gold-ea.mq5",
-          "sha256": "8967860b97e41bf4dfcb437835ce314380a4038e5352c8f4666fccaad10b0382"
-        },
-        {
-          "path": "EAs/gold-stop-grid-scalper/gold-stop-grid-scalper.mq5",
-          "sha256": "bb0773b02841695fcabba2d697207defea8feaadb76267ab6bd6dc57d6b0558a"
-        },
-        {
-          "path": "EAs/grid-martingale-demo/grid-martingale-demo.mq5",
-          "sha256": "358b99dd115afac9d0df73df1b867634b1bbee931a46a8f7ecfe15c88386365e"
-        },
-        {
-          "path": "EAs/liquidity-flow/liquidity-flow.mq5",
-          "sha256": "2f2a8b506162346ef19802f265035b23e04a43ef57e749d99fc0aeb9c1c298f9"
-        },
-        {
-          "path": "EAs/momentum-trend/momentum-trend.mq5",
-          "sha256": "ab7c2c5f42a69fed4251d32dcffd892af49cf4e8ec8d4effe26e327beddd7fa7"
-        },
-        {
-          "path": "EAs/pulse-real-high-rr/pulse-real-high-rr.mq5",
-          "sha256": "b2c45526bf6c8548e286a22a0e533a48559667f3d07af00e6dee5bb4539de578"
-        },
-        {
-          "path": "EAs/quant-alpha-scalper/quant-alpha-scalper.mq5",
-          "sha256": "93697e0e58ee0e5809989eaa6ca9e024dd4fb7c2ee82db8b68580db4864bc98a"
+          "sha256": "8967860b97e41bf4dfcb437835ce314380a4038e5352c8f4666fccaad10b0382",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": true,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "19dbaf1136d1cff09f8e65f89a60c23b973b78c5",
@@ -149,33 +145,6 @@
       "tree_truncated": false
     },
     {
-      "repository": "kibetval/forex-scalper-bot",
-      "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-23T21:54:00Z",
-      "stars": 1,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "ForexScalperEA.mq5",
-          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "8b4b615dfa7bbd97345d3f4613c5ed8872c6b0e2",
-      "tree_truncated": false
-    },
-    {
       "repository": "sacplus4u-code/gold-scalper",
       "url": "https://github.com/sacplus4u-code/gold-scalper",
       "updated_at": "2026-12-24T01:19:26Z",
@@ -186,7 +155,17 @@
       "files": [
         {
           "path": "aggressive4.mq5",
-          "sha256": "521c2163384d094788eb844bea81c1dbf8943db923fa485e76383d1d9f9c9e2c"
+          "sha256": "521c2163384d094788eb844bea81c1dbf8943db923fa485e76383d1d9f9c9e2c",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "8e22aa85748b0a034c41a14c9a143e074774e734",
@@ -231,6 +210,23 @@
         }
       ],
       "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
+      "tree_truncated": false
+    },
+    {
+      "repository": "syahdannoor/Scalp-LightBGM",
+      "url": "https://github.com/syahdannoor/Scalp-LightBGM",
+      "updated_at": "2026-12-24T09:47:32Z",
+      "stars": 1,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "ScalpLGBM.mq5",
+          "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05"
+        }
+      ],
+      "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
       "tree_truncated": false
     },
     {
@@ -336,105 +332,33 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 9,
+    "visited": 1,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/quant-alpha-scalper/quant-alpha-scalper.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/quant-alpha-scalper/quant-alpha-scalper.mq5",
-        "sha256": "93697e0e58ee0e5809989eaa6ca9e024dd4fb7c2ee82db8b68580db4864bc98a",
-        "bytes": 54721,
+        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5251fc8f80166b1d1ae06304e77e5666f891b683/ScalpLGBM.mq5",
+        "repository": "syahdannoor/Scalp-LightBGM",
+        "path": "ScalpLGBM.mq5",
+        "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
+        "bytes": 111069,
         "result": "SOURCE_SAVED",
-        "received_unix": 1798082863.8176775
-      },
-      {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/pulse-real-high-rr/pulse-real-high-rr.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/pulse-real-high-rr/pulse-real-high-rr.mq5",
-        "sha256": "b2c45526bf6c8548e286a22a0e533a48559667f3d07af00e6dee5bb4539de578",
-        "bytes": 59555,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082863.6378326
-      },
-      {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/momentum-trend/momentum-trend.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/momentum-trend/momentum-trend.mq5",
-        "sha256": "ab7c2c5f42a69fed4251d32dcffd892af49cf4e8ec8d4effe26e327beddd7fa7",
-        "bytes": 27001,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082863.375794
-      },
-      {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/liquidity-flow/liquidity-flow.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/liquidity-flow/liquidity-flow.mq5",
-        "sha256": "2f2a8b506162346ef19802f265035b23e04a43ef57e749d99fc0aeb9c1c298f9",
-        "bytes": 35753,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082863.0617828
-      },
-      {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/grid-martingale-demo/grid-martingale-demo.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/grid-martingale-demo/grid-martingale-demo.mq5",
-        "sha256": "358b99dd115afac9d0df73df1b867634b1bbee931a46a8f7ecfe15c88386365e",
-        "bytes": 43943,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082862.9032855
-      },
-      {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/gold-stop-grid-scalper/gold-stop-grid-scalper.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/gold-stop-grid-scalper/gold-stop-grid-scalper.mq5",
-        "sha256": "bb0773b02841695fcabba2d697207defea8feaadb76267ab6bd6dc57d6b0558a",
-        "bytes": 60742,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082862.580096
-      },
-      {
-        "url": "https://raw.githubusercontent.com/sacplus4u-code/gold-scalper/8e22aa85748b0a034c41a14c9a143e074774e734/aggressive4.mq5",
-        "repository": "sacplus4u-code/gold-scalper",
-        "path": "aggressive4.mq5",
-        "sha256": "521c2163384d094788eb844bea81c1dbf8943db923fa485e76383d1d9f9c9e2c",
-        "bytes": 5100,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082859.181782
-      },
-      {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/gold-ea/gold-ea.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/gold-ea/gold-ea.mq5",
-        "sha256": "8967860b97e41bf4dfcb437835ce314380a4038e5352c8f4666fccaad10b0382",
-        "bytes": 99646,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082859.0143492
-      },
-      {
-        "url": "https://raw.githubusercontent.com/feralcloudshaft/vfyeia/19dbaf1136d1cff09f8e65f89a60c23b973b78c5/EAs/exness-market-hunter/exness-market-hunter.mq5",
-        "repository": "feralcloudshaft/vfyeia",
-        "path": "EAs/exness-market-hunter/exness-market-hunter.mq5",
-        "sha256": "2ff84add9535d78bb95a4792ec1478544cf65ecebd6aaf757192a0c75a2f8f05",
-        "bytes": 128615,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798082858.780942
+        "received_unix": 1798112492.12637
       }
     ],
     "external_code_executed": false,
-    "current_repository": "feralcloudshaft/vfyeia",
-    "observed_unix": 1798082863.831294,
-    "frontier_total_seen": 1132
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1798112496.1939867,
+    "frontier_total_seen": 1133
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-db794ffd29d7",
+    "mission_run_id": "mission-6930d651cdae",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-bf70dc43771c",
+    "fleet_run_id": "fleet-dc994e9719b8",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -446,8 +370,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 10,
-    "open_findings": 1461,
+    "new_findings": 4,
+    "open_findings": 1465,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
