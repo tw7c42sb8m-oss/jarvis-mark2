@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 734,
+    "stars": 735,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,13 +39,13 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
     "url": "https://github.com/EA31337/EA31337",
     "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1414,
+    "stars": 1415,
     "license": "GPL-3.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -67,7 +67,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -109,7 +109,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -137,7 +137,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -165,7 +165,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "syahdannoor/Scalp-LightBGM": {
     "repository": "syahdannoor/Scalp-LightBGM",
@@ -193,12 +193,12 @@
     ],
     "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
     "url": "https://github.com/kibetval/forex-scalper-bot",
-    "updated_at": "2026-12-24T22:44:26Z",
+    "updated_at": "2026-12-25T10:13:05Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -219,9 +219,9 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "020acbfc59bb347072ffd3d766d879cea9805360",
+    "commit": "3e3ea0a7dbc4a8890ba6f8da58b08d3817b83b0d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "HiddenDestroyer/jhmibf": {
     "repository": "HiddenDestroyer/jhmibf",
@@ -249,7 +249,7 @@
     ],
     "commit": "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798179999.9854643
+    "last_reviewed_unix": 1798210412.7342274
   },
   "feralcloudshaft/vfyeia": {
     "repository": "feralcloudshaft/vfyeia",
