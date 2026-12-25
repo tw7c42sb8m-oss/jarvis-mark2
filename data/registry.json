@@ -7,39 +7,69 @@
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "Experts/2MAAOS.mq5",
-        "sha256": "6be9d4196feebe94e7240ddfeb079ed677722735bea4a4c528a05ff17c341d77",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      },
-      {
-        "path": "Experts/2MACDSTO.mq5",
-        "sha256": "b2e3a95fde70c88b46fcab0c635b2b31132e1fe0969c22aeaa76a6b008e60105",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": true,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798210412.7342274
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1798231144.0875683
+  },
+  "EarnForex/PositionSizer": {
+    "repository": "EarnForex/PositionSizer",
+    "url": "https://github.com/EarnForex/PositionSizer",
+    "updated_at": "2026-12-12T12:44:48Z",
+    "stars": 628,
+    "license": "Apache-2.0",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1798231144.0875683
+  },
+  "yulz008/GOLD_ORB": {
+    "repository": "yulz008/GOLD_ORB",
+    "url": "https://github.com/yulz008/GOLD_ORB",
+    "updated_at": "2023-07-29T05:42:05Z",
+    "stars": 360,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1798231144.0875683
+  },
+  "syahdannoor/Scalp-LightBGM": {
+    "repository": "syahdannoor/Scalp-LightBGM",
+    "url": "https://github.com/syahdannoor/Scalp-LightBGM",
+    "updated_at": "2026-12-24T09:47:32Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1798231144.0875683
+  },
+  "kibetval/forex-scalper-bot": {
+    "repository": "kibetval/forex-scalper-bot",
+    "url": "https://github.com/kibetval/forex-scalper-bot",
+    "updated_at": "2026-12-25T17:37:43Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1798231144.0875683
+  },
+  "HiddenDestroyer/jhmibf": {
+    "repository": "HiddenDestroyer/jhmibf",
+    "url": "https://github.com/HiddenDestroyer/jhmibf",
+    "updated_at": "2026-12-24T13:15:11Z",
+    "stars": 0,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "error": "HTTP Error 403: rate limit exceeded",
+    "last_reviewed_unix": 1798231144.0875683
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -108,146 +138,6 @@
       }
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798210412.7342274
-  },
-  "EarnForex/PositionSizer": {
-    "repository": "EarnForex/PositionSizer",
-    "url": "https://github.com/EarnForex/PositionSizer",
-    "updated_at": "2026-12-12T12:44:48Z",
-    "stars": 628,
-    "license": "Apache-2.0",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "MQL5/Experts/Position Sizer/Position Sizer.mq5",
-        "sha256": "d8787694375c5356a54f363da1c77e9d77abb417d4d6375b95e42fe9840c2864",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798210412.7342274
-  },
-  "yulz008/GOLD_ORB": {
-    "repository": "yulz008/GOLD_ORB",
-    "url": "https://github.com/yulz008/GOLD_ORB",
-    "updated_at": "2023-07-29T05:42:05Z",
-    "stars": 360,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "GOLD_ORB/GOLD_ORB.mq5",
-        "sha256": "259258ce70cf11fd97fb6d25d51c0f02fa00a24aeab5eeca5f159c1403d0b11f",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798210412.7342274
-  },
-  "syahdannoor/Scalp-LightBGM": {
-    "repository": "syahdannoor/Scalp-LightBGM",
-    "url": "https://github.com/syahdannoor/Scalp-LightBGM",
-    "updated_at": "2026-12-24T09:47:32Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ScalpLGBM.mq5",
-        "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798210412.7342274
-  },
-  "kibetval/forex-scalper-bot": {
-    "repository": "kibetval/forex-scalper-bot",
-    "url": "https://github.com/kibetval/forex-scalper-bot",
-    "updated_at": "2026-12-25T10:13:05Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ForexScalperEA.mq5",
-        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": true
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "3e3ea0a7dbc4a8890ba6f8da58b08d3817b83b0d",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798210412.7342274
-  },
-  "HiddenDestroyer/jhmibf": {
-    "repository": "HiddenDestroyer/jhmibf",
-    "url": "https://github.com/HiddenDestroyer/jhmibf",
-    "updated_at": "2026-12-24T13:15:11Z",
-    "stars": 0,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "MQL5/Experts/ScalpingBot.mq5",
-        "sha256": "4c25e55f660832ee06766db5d2e20177b3459d944ef781ca8309d3357b29ccf3",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
     "tree_truncated": false,
     "last_reviewed_unix": 1798210412.7342274
   },

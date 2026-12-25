@@ -1,40 +1,13 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798210412.7342274,
-  "status": "RESEARCH_COMPLETE",
+  "observed_unix": 1798231144.0875683,
+  "status": "RESEARCH_PARTIAL",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
   "broker_orders_sent": 0,
   "paid_services": false,
   "repositories": [
-    {
-      "repository": "EA31337/EA31337",
-      "url": "https://github.com/EA31337/EA31337",
-      "updated_at": "2026-04-07T14:41:25Z",
-      "stars": 1415,
-      "license": "GPL-3.0",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "src/EA31337.mq5",
-          "sha256": "21f7d34b1171396c416f3987b3cdf2f1c9921924c499dae59627a3fafb50786c",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
-      "tree_truncated": false
-    },
     {
       "repository": "EarnForex/PositionSizer",
       "url": "https://github.com/EarnForex/PositionSizer",
@@ -43,24 +16,8 @@
       "license": "Apache-2.0",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "MQL5/Experts/Position Sizer/Position Sizer.mq5",
-          "sha256": "d8787694375c5356a54f363da1c77e9d77abb417d4d6375b95e42fe9840c2864",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
-      "tree_truncated": false
+      "files": [],
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "repository": "HiddenDestroyer/jhmibf",
@@ -70,24 +27,8 @@
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "MQL5/Experts/ScalpingBot.mq5",
-          "sha256": "4c25e55f660832ee06766db5d2e20177b3459d944ef781ca8309d3357b29ccf3",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
-      "tree_truncated": false
+      "files": [],
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "repository": "geraked/metatrader5",
@@ -97,43 +38,13 @@
       "license": "MIT",
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "Experts/2MAAOS.mq5",
-          "sha256": "6be9d4196feebe94e7240ddfeb079ed677722735bea4a4c528a05ff17c341d77",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        },
-        {
-          "path": "Experts/2MACDSTO.mq5",
-          "sha256": "b2e3a95fde70c88b46fcab0c635b2b31132e1fe0969c22aeaa76a6b008e60105",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
-      "tree_truncated": false
+      "files": [],
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "repository": "kibetval/forex-scalper-bot",
       "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-25T10:13:05Z",
+      "updated_at": "2026-12-25T17:37:43Z",
       "stars": 1,
       "license": null,
       "performance": null,
@@ -144,49 +55,8 @@
           "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
         }
       ],
-      "commit": "3e3ea0a7dbc4a8890ba6f8da58b08d3817b83b0d",
-      "tree_truncated": false
-    },
-    {
-      "repository": "sibvic/mq5-templates",
-      "url": "https://github.com/sibvic/mq5-templates",
-      "updated_at": "2026-12-02T11:10:21Z",
-      "stars": 246,
-      "license": "MIT",
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "templates/EA_Base.mq5",
-          "sha256": "cbdb4a15683a0ffbf553403a649a1babd39aba6997cd6876fc5a375eaa9a816b",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": true,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": true,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        },
-        {
-          "path": "templates/arrows_indicator.mq5",
-          "sha256": "12d90c350d99d2a60519e480fabb0a0f2ed7710ac5d76649a01fd2508429c249",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
-      "tree_truncated": false
+      "error": "HTTP Error 403: rate limit exceeded",
+      "commit": "6dd5bbfd15e78a83043697cf3c402128dc6e615b"
     },
     {
       "repository": "syahdannoor/Scalp-LightBGM",
@@ -196,24 +66,8 @@
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "ScalpLGBM.mq5",
-          "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
-      "tree_truncated": false
+      "files": [],
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "repository": "yulz008/GOLD_ORB",
@@ -223,24 +77,8 @@
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "GOLD_ORB/GOLD_ORB.mq5",
-          "sha256": "259258ce70cf11fd97fb6d25d51c0f02fa00a24aeab5eeca5f159c1403d0b11f",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
-      "tree_truncated": false
+      "files": [],
+      "error": "HTTP Error 403: rate limit exceeded"
     }
   ],
   "generated_candidates": [
@@ -302,7 +140,53 @@
       ]
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "stage": "curated_source",
+      "repository": "geraked/metatrader5",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "curated_source",
+      "repository": "EA31337/EA31337",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "curated_source",
+      "repository": "sibvic/mq5-templates",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "source_screen",
+      "repository": "EarnForex/PositionSizer",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "source_screen",
+      "repository": "HiddenDestroyer/jhmibf",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "source_screen",
+      "repository": "geraked/metatrader5",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "source_screen",
+      "repository": "kibetval/forex-scalper-bot",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "source_screen",
+      "repository": "syahdannoor/Scalp-LightBGM",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "stage": "source_screen",
+      "repository": "yulz008/GOLD_ORB",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ],
   "best_ea": null,
   "winner_status": "NO_VERIFIED_WINNER",
   "next_tasks": [
@@ -324,40 +208,40 @@
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/3e3ea0a7dbc4a8890ba6f8da58b08d3817b83b0d/ForexScalperEA.mq5",
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/6dd5bbfd15e78a83043697cf3c402128dc6e615b/ForexScalperEA.mq5",
         "repository": "kibetval/forex-scalper-bot",
         "path": "ForexScalperEA.mq5",
         "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
         "bytes": 10639,
         "result": "SOURCE_SAVED",
-        "received_unix": 1798210412.887674
+        "received_unix": 1798231146.636336
       }
     ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1798210416.088621,
-    "frontier_total_seen": 1144
+    "current_repository": "kibetval/forex-scalper-bot",
+    "observed_unix": 1798231146.638383,
+    "frontier_total_seen": 1145
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-79e18a081752",
+    "mission_run_id": "mission-cd4508e1d931",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-945156114669",
+    "fleet_run_id": "fleet-518c80008ee0",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
       "running": 0,
-      "completed": 24,
+      "completed": 18,
       "failed": 0,
       "timed_out": 0,
-      "repositories": 8,
-      "workers": 24,
-      "launched": 24
+      "repositories": 6,
+      "workers": 18,
+      "launched": 18
     },
-    "new_findings": 4,
-    "open_findings": 1481,
+    "new_findings": 14,
+    "open_findings": 1495,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
