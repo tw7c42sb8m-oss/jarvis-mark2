@@ -36,10 +36,10 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "syahdannoor/Scalp-LightBGM",
-    "source_files": 1,
-    "license": null,
-    "next_action": "REVIEW_LICENSE"
+    "repository": "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
+    "source_files": 0,
+    "license": "GPL-3.0",
+    "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
     "repository": "yulz008/GOLD_ORB",

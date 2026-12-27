@@ -1,13 +1,31 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 0,
-  "failed": 0,
+  "visited": 1,
+  "failed": 1,
   "current_url": null,
   "queue_remaining": 0,
-  "recent": [],
+  "recent": [
+    {
+      "url": "https://raw.githubusercontent.com/tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor/83d2fee2cf71b32a876208f5d10df98b5dc7d8cb/BTCUSDmM1.mq5",
+      "repository": "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
+      "path": "BTCUSDmM1.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1798378668.8390274
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/e0bcaf75635e3174f9fcf5606affaee7abf61752/ForexScalperEA.mq5",
+      "repository": "kibetval/forex-scalper-bot",
+      "path": "ForexScalperEA.mq5",
+      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+      "bytes": 10639,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798378665.5027542
+    }
+  ],
   "external_code_executed": false,
-  "current_repository": "yulz008/GOLD_ORB",
-  "observed_unix": 1798351184.834837,
+  "current_repository": "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
+  "observed_unix": 1798378668.8414557,
   "seen_sources": [
     [
       "ConvergeStorekeeper/xztmkc",
@@ -3296,6 +3314,11 @@
     ],
     [
       "kibetval/forex-scalper-bot",
+      "e0bcaf75635e3174f9fcf5606affaee7abf61752",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
       "e198f7383c1fd665d9fbf59102930a0b08e08511",
       "ForexScalperEA.mq5"
     ],
@@ -4343,6 +4366,11 @@
       "syahdannoor/Scalp-LightBGM",
       "5251fc8f80166b1d1ae06304e77e5666f891b683",
       "ScalpLGBM.mq5"
+    ],
+    [
+      "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
+      "83d2fee2cf71b32a876208f5d10df98b5dc7d8cb",
+      "BTCUSDmM1.mq5"
     ],
     [
       "tucekpav-cloud/break-of-structure-bos-choch-indicator-mt4-mt5-ctrader-pinescript",
