@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 740,
+    "stars": 741,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -67,7 +67,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -109,7 +109,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -137,7 +137,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -165,7 +165,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
@@ -193,7 +193,7 @@
     ],
     "commit": "e0bcaf75635e3174f9fcf5606affaee7abf61752",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "HiddenDestroyer/jhmibf": {
     "repository": "HiddenDestroyer/jhmibf",
@@ -221,7 +221,7 @@
     ],
     "commit": "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor": {
     "repository": "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
@@ -234,7 +234,7 @@
     "files": [],
     "commit": "83d2fee2cf71b32a876208f5d10df98b5dc7d8cb",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798378665.271896
+    "last_reviewed_unix": 1798397814.0997674
   },
   "syahdannoor/Scalp-LightBGM": {
     "repository": "syahdannoor/Scalp-LightBGM",
