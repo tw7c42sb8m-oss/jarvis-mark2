@@ -3,7 +3,7 @@
     "repository": "geraked/metatrader5",
     "url": "https://github.com/geraked/metatrader5",
     "updated_at": "2025-11-15T04:39:29Z",
-    "stars": 741,
+    "stars": 742,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -39,13 +39,13 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798458794.0650983
+    "last_reviewed_unix": 1798497751.4287977
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
     "url": "https://github.com/EA31337/EA31337",
     "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1418,
+    "stars": 1419,
     "license": "GPL-3.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -67,13 +67,13 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798458794.0650983
+    "last_reviewed_unix": 1798497751.4287977
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
     "url": "https://github.com/sibvic/mq5-templates",
     "updated_at": "2026-12-02T11:10:21Z",
-    "stars": 246,
+    "stars": 247,
     "license": "MIT",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -109,7 +109,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798458794.0650983
+    "last_reviewed_unix": 1798497751.4287977
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -137,13 +137,13 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798426573.8532596
+    "last_reviewed_unix": 1798497751.4287977
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
     "url": "https://github.com/yulz008/GOLD_ORB",
     "updated_at": "2023-07-29T05:42:05Z",
-    "stars": 363,
+    "stars": 364,
     "license": null,
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -165,7 +165,7 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798426573.8532596
+    "last_reviewed_unix": 1798497751.4287977
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
@@ -193,20 +193,7 @@
     ],
     "commit": "1eb0802b211fa3f0337cd518eab0cee08c15e813",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798426573.8532596
-  },
-  "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor": {
-    "repository": "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
-    "url": "https://github.com/tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
-    "updated_at": "2026-12-27T10:45:54Z",
-    "stars": 0,
-    "license": "GPL-3.0",
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [],
-    "commit": "83d2fee2cf71b32a876208f5d10df98b5dc7d8cb",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798426573.8532596
+    "last_reviewed_unix": 1798497751.4287977
   },
   "enromero/institutional-smc-scalper-mt5": {
     "repository": "enromero/institutional-smc-scalper-mt5",
@@ -218,6 +205,47 @@
     "status": "SOURCE_SCREEN_ONLY",
     "files": [],
     "commit": "18b60f4b1ea2062a503f1a1a67a299b090b4fe0d",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798497751.4287977
+  },
+  "syahdannoor/Scalp-LightBGM": {
+    "repository": "syahdannoor/Scalp-LightBGM",
+    "url": "https://github.com/syahdannoor/Scalp-LightBGM",
+    "updated_at": "2026-12-28T03:03:05Z",
+    "stars": 1,
+    "license": null,
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [
+      {
+        "path": "ScalpLGBM.mq5",
+        "sha256": "488af23ebcd3fd38912caceac1179893cb7663b7acaafbdd569c06411fed470c",
+        "checks": {
+          "mentions_stop_loss": true,
+          "mentions_take_profit": true,
+          "uses_dll_import": false,
+          "uses_web_request": false,
+          "mentions_martingale_or_grid": false,
+          "mentions_order_execution": false
+        },
+        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+        "profitability": "UNPROVEN"
+      }
+    ],
+    "commit": "670aa973d9b56435dd20a41fdc365dc193e67a94",
+    "tree_truncated": false,
+    "last_reviewed_unix": 1798497751.4287977
+  },
+  "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor": {
+    "repository": "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
+    "url": "https://github.com/tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
+    "updated_at": "2026-12-27T10:45:54Z",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "performance": null,
+    "status": "SOURCE_SCREEN_ONLY",
+    "files": [],
+    "commit": "83d2fee2cf71b32a876208f5d10df98b5dc7d8cb",
     "tree_truncated": false,
     "last_reviewed_unix": 1798426573.8532596
   },
@@ -248,34 +276,6 @@
     "commit": "7885761a67f62e6f31b0aa3ec0ec2773f25eb6c9",
     "tree_truncated": false,
     "last_reviewed_unix": 1798397814.0997674
-  },
-  "syahdannoor/Scalp-LightBGM": {
-    "repository": "syahdannoor/Scalp-LightBGM",
-    "url": "https://github.com/syahdannoor/Scalp-LightBGM",
-    "updated_at": "2026-12-24T09:47:32Z",
-    "stars": 1,
-    "license": null,
-    "performance": null,
-    "status": "SOURCE_SCREEN_ONLY",
-    "files": [
-      {
-        "path": "ScalpLGBM.mq5",
-        "sha256": "1b7fbfd54de3afdb5e475392be34d52dcd2009cde80f9a246129242041754e05",
-        "checks": {
-          "mentions_stop_loss": true,
-          "mentions_take_profit": true,
-          "uses_dll_import": false,
-          "uses_web_request": false,
-          "mentions_martingale_or_grid": false,
-          "mentions_order_execution": false
-        },
-        "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-        "profitability": "UNPROVEN"
-      }
-    ],
-    "commit": "5251fc8f80166b1d1ae06304e77e5666f891b683",
-    "tree_truncated": false,
-    "last_reviewed_unix": 1798351181.5579588
   },
   "feralcloudshaft/vfyeia": {
     "repository": "feralcloudshaft/vfyeia",
