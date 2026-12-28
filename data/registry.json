@@ -39,13 +39,13 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
     "url": "https://github.com/EA31337/EA31337",
     "updated_at": "2026-04-07T14:41:25Z",
-    "stars": 1415,
+    "stars": 1416,
     "license": "GPL-3.0",
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -67,7 +67,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -109,7 +109,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -137,13 +137,13 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
     "url": "https://github.com/yulz008/GOLD_ORB",
     "updated_at": "2023-07-29T05:42:05Z",
-    "stars": 362,
+    "stars": 363,
     "license": null,
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
@@ -165,12 +165,12 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
     "url": "https://github.com/kibetval/forex-scalper-bot",
-    "updated_at": "2026-12-27T07:01:11Z",
+    "updated_at": "2026-12-27T23:41:31Z",
     "stars": 1,
     "license": null,
     "performance": null,
@@ -191,9 +191,9 @@
         "profitability": "UNPROVEN"
       }
     ],
-    "commit": "e0bcaf75635e3174f9fcf5606affaee7abf61752",
+    "commit": "1eb0802b211fa3f0337cd518eab0cee08c15e813",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor": {
     "repository": "tokosedaya-bit/BTCUSDm-M1-MT5-Scalping-Expert-Advisor",
@@ -206,7 +206,7 @@
     "files": [],
     "commit": "83d2fee2cf71b32a876208f5d10df98b5dc7d8cb",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "enromero/institutional-smc-scalper-mt5": {
     "repository": "enromero/institutional-smc-scalper-mt5",
@@ -219,7 +219,7 @@
     "files": [],
     "commit": "18b60f4b1ea2062a503f1a1a67a299b090b4fe0d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798412266.6637554
+    "last_reviewed_unix": 1798426573.8532596
   },
   "HiddenDestroyer/jhmibf": {
     "repository": "HiddenDestroyer/jhmibf",
