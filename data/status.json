@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798497751.4287977,
+  "observed_unix": 1798519361.4380116,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -194,7 +194,17 @@
       "files": [
         {
           "path": "ScalpLGBM.mq5",
-          "sha256": "488af23ebcd3fd38912caceac1179893cb7663b7acaafbdd569c06411fed470c"
+          "sha256": "488af23ebcd3fd38912caceac1179893cb7663b7acaafbdd569c06411fed470c",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "670aa973d9b56435dd20a41fdc365dc193e67a94",
@@ -303,33 +313,23 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 1,
+    "visited": 0,
     "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
-    "recent": [
-      {
-        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/670aa973d9b56435dd20a41fdc365dc193e67a94/ScalpLGBM.mq5",
-        "repository": "syahdannoor/Scalp-LightBGM",
-        "path": "ScalpLGBM.mq5",
-        "sha256": "488af23ebcd3fd38912caceac1179893cb7663b7acaafbdd569c06411fed470c",
-        "bytes": 107881,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798497751.5529485
-      }
-    ],
+    "recent": [],
     "external_code_executed": false,
     "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1798497753.0052621,
+    "observed_unix": 1798519363.6792226,
     "frontier_total_seen": 1160
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-587bd6e58a3a",
+    "mission_run_id": "mission-bd988e5acd15",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-d51bfc1aa974",
+    "fleet_run_id": "fleet-406fcb0406f6",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -341,7 +341,7 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 4,
+    "new_findings": 0,
     "open_findings": 1528,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
