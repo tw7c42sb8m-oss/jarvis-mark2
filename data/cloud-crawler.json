@@ -1,22 +1,95 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 0,
-  "failed": 1,
+  "visited": 9,
+  "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/d40c7d00b74e72943dfbe173db6accb93bd8bf9b/ScalpLGBM.mq5",
-      "repository": "syahdannoor/Scalp-LightBGM",
-      "path": "ScalpLGBM.mq5",
-      "result": "FETCH_FAILED",
-      "error": "Source size limit",
-      "received_unix": 1798595846.2918494
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/Include/Broker/AccountProfile.mqh",
+      "repository": "hassancoding/xau-superbot",
+      "path": "Include/Broker/AccountProfile.mqh",
+      "sha256": "2ca3ea8cb7b27fed95f2e164fac4972bda9e7329591bff1a78bd86b322eeda63",
+      "bytes": 19957,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623184.1155035
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/Include/Analytics/TradeLogger.mqh",
+      "repository": "hassancoding/xau-superbot",
+      "path": "Include/Analytics/TradeLogger.mqh",
+      "sha256": "c3fd0e2683c46211212628e52a79476932ae34510736e572d4f0d2c08278c3fc",
+      "bytes": 6878,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623183.7951567
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/Include/Analytics/StrategyPerformance.mqh",
+      "repository": "hassancoding/xau-superbot",
+      "path": "Include/Analytics/StrategyPerformance.mqh",
+      "sha256": "d22d6c53c2a268e6114efadc854ba5dfa83c043f3d6e6ac6f794eecb89fee67a",
+      "bytes": 6255,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623183.4763284
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/Include/Analytics/ModelMonitor.mqh",
+      "repository": "hassancoding/xau-superbot",
+      "path": "Include/Analytics/ModelMonitor.mqh",
+      "sha256": "70a4e83fb7c3979e2db4f3ab22cbee96604e22b2753de9307f35364ee6b01329",
+      "bytes": 11523,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623183.331743
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/Include/AI/ONNXModel.mqh",
+      "repository": "hassancoding/xau-superbot",
+      "path": "Include/AI/ONNXModel.mqh",
+      "sha256": "15b6da4d3166ccac6addc05f0d4867d2a50b395994d818d099ef6f51a15ec7eb",
+      "bytes": 5118,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623183.175787
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/Include/AI/FeatureEngine.mqh",
+      "repository": "hassancoding/xau-superbot",
+      "path": "Include/AI/FeatureEngine.mqh",
+      "sha256": "259b02b063a387b588fd02c4f8d9d7a92008894fa1cd8c508a6b25e843e3c48f",
+      "bytes": 5187,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623182.8311825
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/266e7bbaa78b5ad323d6c3f7f8bb94d5e0b060f1/ForexScalperEA.mq5",
+      "repository": "kibetval/forex-scalper-bot",
+      "path": "ForexScalperEA.mq5",
+      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+      "bytes": 10639,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623179.3434534
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/XAU_SUPERBOT.mq5",
+      "repository": "hassancoding/xau-superbot",
+      "path": "XAU_SUPERBOT.mq5",
+      "sha256": "6adee585976903648e44f14ff470e1f4c97fe63fd16e5636d79026fa9c7faef5",
+      "bytes": 75615,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623179.1581018
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hassancoding/xau-superbot/c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78/Scripts/XAUA_ExportHistory.mq5",
+      "repository": "hassancoding/xau-superbot",
+      "path": "Scripts/XAUA_ExportHistory.mq5",
+      "sha256": "38d50615c4a848be364c419018cd232fd621043b171dfef6bcb3c45e592e897e",
+      "bytes": 3958,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798623178.8247073
     }
   ],
   "external_code_executed": false,
-  "current_repository": "syahdannoor/Scalp-LightBGM",
-  "observed_unix": 1798595846.294605,
+  "current_repository": "hassancoding/xau-superbot",
+  "observed_unix": 1798623184.1195161,
   "seen_sources": [
     [
       "ConvergeStorekeeper/xztmkc",
@@ -1332,6 +1405,46 @@
       "groundmasterwhisper/ionidd",
       "c8297a0bae7ebb4c7519acac85fd147a152210ef",
       "mt5/BotVolumn2_ForcePeak_EMA.mq5"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "Include/AI/FeatureEngine.mqh"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "Include/AI/ONNXModel.mqh"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "Include/Analytics/ModelMonitor.mqh"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "Include/Analytics/StrategyPerformance.mqh"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "Include/Analytics/TradeLogger.mqh"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "Include/Broker/AccountProfile.mqh"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "Scripts/XAUA_ExportHistory.mq5"
+    ],
+    [
+      "hassancoding/xau-superbot",
+      "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "XAU_SUPERBOT.mq5"
     ],
     [
       "helmibaharin/scalping-bot",
@@ -3191,6 +3304,11 @@
     [
       "kibetval/forex-scalper-bot",
       "20a8f00a75a7dd9ceca6067f589e19cca078e9d6",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
+      "266e7bbaa78b5ad323d6c3f7f8bb94d5e0b060f1",
       "ForexScalperEA.mq5"
     ],
     [
