@@ -1,13 +1,22 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
   "visited": 0,
-  "failed": 0,
+  "failed": 1,
   "current_url": null,
   "queue_remaining": 0,
-  "recent": [],
+  "recent": [
+    {
+      "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/d40c7d00b74e72943dfbe173db6accb93bd8bf9b/ScalpLGBM.mq5",
+      "repository": "syahdannoor/Scalp-LightBGM",
+      "path": "ScalpLGBM.mq5",
+      "result": "FETCH_FAILED",
+      "error": "Source size limit",
+      "received_unix": 1798595846.2918494
+    }
+  ],
   "external_code_executed": false,
-  "current_repository": "yulz008/GOLD_ORB",
-  "observed_unix": 1798579199.245573,
+  "current_repository": "syahdannoor/Scalp-LightBGM",
+  "observed_unix": 1798595846.294605,
   "seen_sources": [
     [
       "ConvergeStorekeeper/xztmkc",
@@ -4407,6 +4416,11 @@
     [
       "syahdannoor/Scalp-LightBGM",
       "af4312600e9b6064ac154ec82e2719d5b0441431",
+      "ScalpLGBM.mq5"
+    ],
+    [
+      "syahdannoor/Scalp-LightBGM",
+      "d40c7d00b74e72943dfbe173db6accb93bd8bf9b",
       "ScalpLGBM.mq5"
     ],
     [
