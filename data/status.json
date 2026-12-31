@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798730866.342747,
+  "observed_unix": 1798754237.256621,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -215,13 +215,13 @@
     {
       "repository": "syahdannoor/Scalp-LightBGM",
       "url": "https://github.com/syahdannoor/Scalp-LightBGM",
-      "updated_at": "2026-12-31T00:13:58Z",
+      "updated_at": "2026-12-31T17:16:34Z",
       "stars": 1,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [],
-      "commit": "5f3504bbf5503401101d487940a3e22d79e5def9",
+      "commit": "5167e2d589e630c9b59420726cbcfca8802664c6",
       "tree_truncated": false
     },
     {
@@ -328,22 +328,31 @@
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
     "visited": 0,
-    "failed": 0,
+    "failed": 1,
     "current_url": null,
     "queue_remaining": 0,
-    "recent": [],
+    "recent": [
+      {
+        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5167e2d589e630c9b59420726cbcfca8802664c6/ScalpLGBM.mq5",
+        "repository": "syahdannoor/Scalp-LightBGM",
+        "path": "ScalpLGBM.mq5",
+        "result": "FETCH_FAILED",
+        "error": "Source size limit",
+        "received_unix": 1798754239.186574
+      }
+    ],
     "external_code_executed": false,
-    "current_repository": "yulz008/GOLD_ORB",
-    "observed_unix": 1798730868.6029708,
-    "frontier_total_seen": 1178
+    "current_repository": "syahdannoor/Scalp-LightBGM",
+    "observed_unix": 1798754239.1884148,
+    "frontier_total_seen": 1179
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-619423d0c0f2",
+    "mission_run_id": "mission-62a57aeec59c",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-8d7be61ead93",
+    "fleet_run_id": "fleet-f0d7ee355ac5",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -355,8 +364,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 0,
-    "open_findings": 1574,
+    "new_findings": 5,
+    "open_findings": 1579,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0

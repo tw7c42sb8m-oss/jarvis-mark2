@@ -39,7 +39,7 @@
     ],
     "commit": "d3eb29c382acf715727d5cd6a0414151e821fc2d",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "EarnForex/PositionSizer": {
     "repository": "EarnForex/PositionSizer",
@@ -67,7 +67,7 @@
     ],
     "commit": "b59fd2546cef72b5413a0a0c64905903321566a8",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "yulz008/GOLD_ORB": {
     "repository": "yulz008/GOLD_ORB",
@@ -95,20 +95,20 @@
     ],
     "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "syahdannoor/Scalp-LightBGM": {
     "repository": "syahdannoor/Scalp-LightBGM",
     "url": "https://github.com/syahdannoor/Scalp-LightBGM",
-    "updated_at": "2026-12-31T00:13:58Z",
+    "updated_at": "2026-12-31T17:16:34Z",
     "stars": 1,
     "license": null,
     "performance": null,
     "status": "SOURCE_SCREEN_ONLY",
     "files": [],
-    "commit": "5f3504bbf5503401101d487940a3e22d79e5def9",
+    "commit": "5167e2d589e630c9b59420726cbcfca8802664c6",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "EA31337/EA31337": {
     "repository": "EA31337/EA31337",
@@ -136,7 +136,7 @@
     ],
     "commit": "9b9bd38c4e49dd6916f4fe3936e50e97fca7a692",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "sibvic/mq5-templates": {
     "repository": "sibvic/mq5-templates",
@@ -178,7 +178,7 @@
     ],
     "commit": "57a74a356f1c7ff7d0e188501374a6c81060dfba",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5": {
     "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
@@ -206,7 +206,7 @@
     ],
     "commit": "71d13464832616d2242d78a8da235e164bdd2978",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "parmkumar93/10K-XAUUSD-High-Frequency-Scalper": {
     "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
@@ -248,7 +248,7 @@
     ],
     "commit": "daa7e339f72bc9a93665ee614979a4ee641d1059",
     "tree_truncated": false,
-    "last_reviewed_unix": 1798730866.342747
+    "last_reviewed_unix": 1798754237.256621
   },
   "kibetval/forex-scalper-bot": {
     "repository": "kibetval/forex-scalper-bot",
