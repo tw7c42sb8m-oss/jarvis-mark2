@@ -1,8 +1,8 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798674371.581127,
-  "status": "RESEARCH_COMPLETE",
+  "observed_unix": 1798699810.6233382,
+  "status": "RESEARCH_PARTIAL",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
   "broker_orders_sent": 0,
@@ -104,71 +104,45 @@
       "tree_truncated": false
     },
     {
-      "repository": "hassancoding/xau-superbot",
-      "url": "https://github.com/hassancoding/xau-superbot",
-      "updated_at": "2026-12-30T07:21:40Z",
+      "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
+      "url": "https://github.com/parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
+      "updated_at": "2026-12-31T04:38:26Z",
       "stars": 0,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "Scripts/XAUA_ExportHistory.mq5",
-          "sha256": "38d50615c4a848be364c419018cd232fd621043b171dfef6bcb3c45e592e897e",
-          "checks": {
-            "mentions_stop_loss": false,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        },
-        {
-          "path": "XAU_SUPERBOT.mq5",
-          "sha256": "6adee585976903648e44f14ff470e1f4c97fe63fd16e5636d79026fa9c7faef5",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": false,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": false
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "1 mint scalper 6.mq5",
+          "sha256": "69ceeca5e5b77df6f6e3f8cdd680d2e6cf0133bd747ebfd4e73055f480068eb7"
         }
       ],
-      "commit": "c159f5b1359b30d43a25dbfa2cc1a83f30ee0a78",
+      "commit": "71d13464832616d2242d78a8da235e164bdd2978",
       "tree_truncated": false
     },
     {
-      "repository": "kibetval/forex-scalper-bot",
-      "url": "https://github.com/kibetval/forex-scalper-bot",
-      "updated_at": "2026-12-30T03:26:51Z",
-      "stars": 1,
+      "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
+      "url": "https://github.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
+      "updated_at": "2026-12-31T04:32:53Z",
+      "stars": 0,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [
         {
-          "path": "ForexScalperEA.mq5",
-          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
+          "path": "10K 3.mq5",
+          "sha256": "dee4f0e0b17a373d5dec3287b33fc115dd5243c6bacc01e11ba0d919042a90fe"
+        },
+        {
+          "path": "10k 1.mq5",
+          "sha256": "41c60f480a6bafbf425f255c5ee553f33465de4b8f6818dc1c9f8f4145cf0459"
+        },
+        {
+          "path": "10k 2.mq5",
+          "sha256": "92c7b44fe023411aed4fc53d433241dc610ee8645828c2148a1b80ad81f20d21"
         }
       ],
-      "commit": "266e7bbaa78b5ad323d6c3f7f8bb94d5e0b060f1",
+      "commit": "daa7e339f72bc9a93665ee614979a4ee641d1059",
       "tree_truncated": false
     },
     {
@@ -215,13 +189,13 @@
     {
       "repository": "syahdannoor/Scalp-LightBGM",
       "url": "https://github.com/syahdannoor/Scalp-LightBGM",
-      "updated_at": "2026-12-30T23:43:58Z",
+      "updated_at": "2026-12-31T00:13:58Z",
       "stars": 1,
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
       "files": [],
-      "commit": "4515eb841b6f59e22444552f4fbe58397c82a052",
+      "commit": "5f3504bbf5503401101d487940a3e22d79e5def9",
       "tree_truncated": false
     },
     {
@@ -232,24 +206,10 @@
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "GOLD_ORB/GOLD_ORB.mq5",
-          "sha256": "259258ce70cf11fd97fb6d25d51c0f02fa00a24aeab5eeca5f159c1403d0b11f",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
+      "files": [],
       "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
-      "tree_truncated": false
+      "tree_truncated": false,
+      "error": "HTTP Error 403: rate limit exceeded"
     }
   ],
   "generated_candidates": [
@@ -311,7 +271,13 @@
       ]
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "stage": "source_screen",
+      "repository": "yulz008/GOLD_ORB",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ],
   "best_ea": null,
   "winner_status": "NO_VERIFIED_WINNER",
   "next_tasks": [
@@ -327,32 +293,68 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 0,
+    "visited": 4,
     "failed": 1,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/4515eb841b6f59e22444552f4fbe58397c82a052/ScalpLGBM.mq5",
+        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5f3504bbf5503401101d487940a3e22d79e5def9/ScalpLGBM.mq5",
         "repository": "syahdannoor/Scalp-LightBGM",
         "path": "ScalpLGBM.mq5",
         "result": "FETCH_FAILED",
         "error": "Source size limit",
-        "received_unix": 1798674373.2155616
+        "received_unix": 1798699815.5796254
+      },
+      {
+        "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10k%202.mq5",
+        "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
+        "path": "10k 2.mq5",
+        "sha256": "92c7b44fe023411aed4fc53d433241dc610ee8645828c2148a1b80ad81f20d21",
+        "bytes": 15762,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798699815.206912
+      },
+      {
+        "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10k%201.mq5",
+        "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
+        "path": "10k 1.mq5",
+        "sha256": "41c60f480a6bafbf425f255c5ee553f33465de4b8f6818dc1c9f8f4145cf0459",
+        "bytes": 14398,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798699811.034885
+      },
+      {
+        "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10K%203.mq5",
+        "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
+        "path": "10K 3.mq5",
+        "sha256": "dee4f0e0b17a373d5dec3287b33fc115dd5243c6bacc01e11ba0d919042a90fe",
+        "bytes": 31038,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798699810.9046502
+      },
+      {
+        "url": "https://raw.githubusercontent.com/parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5/71d13464832616d2242d78a8da235e164bdd2978/1%20mint%20scalper%206.mq5",
+        "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
+        "path": "1 mint scalper 6.mq5",
+        "sha256": "69ceeca5e5b77df6f6e3f8cdd680d2e6cf0133bd747ebfd4e73055f480068eb7",
+        "bytes": 45512,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798699810.77676
       }
     ],
     "external_code_executed": false,
     "current_repository": "syahdannoor/Scalp-LightBGM",
-    "observed_unix": 1798674373.217605,
-    "frontier_total_seen": 1173
+    "observed_unix": 1798699815.5820336,
+    "frontier_total_seen": 1178
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-20e300414e5c",
+    "mission_run_id": "mission-6517303a4736",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-2d0d0e2d71a7",
+    "fleet_run_id": "fleet-7aa7958b7e44",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -364,8 +366,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 5,
-    "open_findings": 1561,
+    "new_findings": 13,
+    "open_findings": 1574,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0
