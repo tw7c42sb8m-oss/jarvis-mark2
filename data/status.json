@@ -1,8 +1,8 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798699810.6233382,
-  "status": "RESEARCH_PARTIAL",
+  "observed_unix": 1798730866.342747,
+  "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
   "broker_orders_sent": 0,
@@ -114,7 +114,17 @@
       "files": [
         {
           "path": "1 mint scalper 6.mq5",
-          "sha256": "69ceeca5e5b77df6f6e3f8cdd680d2e6cf0133bd747ebfd4e73055f480068eb7"
+          "sha256": "69ceeca5e5b77df6f6e3f8cdd680d2e6cf0133bd747ebfd4e73055f480068eb7",
+          "checks": {
+            "mentions_stop_loss": false,
+            "mentions_take_profit": false,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": false
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "71d13464832616d2242d78a8da235e164bdd2978",
@@ -131,15 +141,31 @@
       "files": [
         {
           "path": "10K 3.mq5",
-          "sha256": "dee4f0e0b17a373d5dec3287b33fc115dd5243c6bacc01e11ba0d919042a90fe"
+          "sha256": "dee4f0e0b17a373d5dec3287b33fc115dd5243c6bacc01e11ba0d919042a90fe",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         },
         {
           "path": "10k 1.mq5",
-          "sha256": "41c60f480a6bafbf425f255c5ee553f33465de4b8f6818dc1c9f8f4145cf0459"
-        },
-        {
-          "path": "10k 2.mq5",
-          "sha256": "92c7b44fe023411aed4fc53d433241dc610ee8645828c2148a1b80ad81f20d21"
+          "sha256": "41c60f480a6bafbf425f255c5ee553f33465de4b8f6818dc1c9f8f4145cf0459",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
         }
       ],
       "commit": "daa7e339f72bc9a93665ee614979a4ee641d1059",
@@ -206,10 +232,24 @@
       "license": null,
       "performance": null,
       "status": "SOURCE_SCREEN_ONLY",
-      "files": [],
+      "files": [
+        {
+          "path": "GOLD_ORB/GOLD_ORB.mq5",
+          "sha256": "259258ce70cf11fd97fb6d25d51c0f02fa00a24aeab5eeca5f159c1403d0b11f",
+          "checks": {
+            "mentions_stop_loss": true,
+            "mentions_take_profit": true,
+            "uses_dll_import": false,
+            "uses_web_request": false,
+            "mentions_martingale_or_grid": false,
+            "mentions_order_execution": true
+          },
+          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
+          "profitability": "UNPROVEN"
+        }
+      ],
       "commit": "8af0d735288c0e9378e35d06c46f23b21d9a5424",
-      "tree_truncated": false,
-      "error": "HTTP Error 403: rate limit exceeded"
+      "tree_truncated": false
     }
   ],
   "generated_candidates": [
@@ -271,13 +311,7 @@
       ]
     }
   ],
-  "errors": [
-    {
-      "stage": "source_screen",
-      "repository": "yulz008/GOLD_ORB",
-      "error": "HTTP Error 403: rate limit exceeded"
-    }
-  ],
+  "errors": [],
   "best_ea": null,
   "winner_status": "NO_VERIFIED_WINNER",
   "next_tasks": [
@@ -293,68 +327,23 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 4,
-    "failed": 1,
+    "visited": 0,
+    "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
-    "recent": [
-      {
-        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5f3504bbf5503401101d487940a3e22d79e5def9/ScalpLGBM.mq5",
-        "repository": "syahdannoor/Scalp-LightBGM",
-        "path": "ScalpLGBM.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1798699815.5796254
-      },
-      {
-        "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10k%202.mq5",
-        "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-        "path": "10k 2.mq5",
-        "sha256": "92c7b44fe023411aed4fc53d433241dc610ee8645828c2148a1b80ad81f20d21",
-        "bytes": 15762,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798699815.206912
-      },
-      {
-        "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10k%201.mq5",
-        "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-        "path": "10k 1.mq5",
-        "sha256": "41c60f480a6bafbf425f255c5ee553f33465de4b8f6818dc1c9f8f4145cf0459",
-        "bytes": 14398,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798699811.034885
-      },
-      {
-        "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10K%203.mq5",
-        "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-        "path": "10K 3.mq5",
-        "sha256": "dee4f0e0b17a373d5dec3287b33fc115dd5243c6bacc01e11ba0d919042a90fe",
-        "bytes": 31038,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798699810.9046502
-      },
-      {
-        "url": "https://raw.githubusercontent.com/parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5/71d13464832616d2242d78a8da235e164bdd2978/1%20mint%20scalper%206.mq5",
-        "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
-        "path": "1 mint scalper 6.mq5",
-        "sha256": "69ceeca5e5b77df6f6e3f8cdd680d2e6cf0133bd747ebfd4e73055f480068eb7",
-        "bytes": 45512,
-        "result": "SOURCE_SAVED",
-        "received_unix": 1798699810.77676
-      }
-    ],
+    "recent": [],
     "external_code_executed": false,
-    "current_repository": "syahdannoor/Scalp-LightBGM",
-    "observed_unix": 1798699815.5820336,
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1798730868.6029708,
     "frontier_total_seen": 1178
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-6517303a4736",
+    "mission_run_id": "mission-619423d0c0f2",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-7aa7958b7e44",
+    "fleet_run_id": "fleet-8d7be61ead93",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -366,7 +355,7 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 13,
+    "new_findings": 0,
     "open_findings": 1574,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",

@@ -1,58 +1,13 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 4,
-  "failed": 1,
+  "visited": 0,
+  "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
-  "recent": [
-    {
-      "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5f3504bbf5503401101d487940a3e22d79e5def9/ScalpLGBM.mq5",
-      "repository": "syahdannoor/Scalp-LightBGM",
-      "path": "ScalpLGBM.mq5",
-      "result": "FETCH_FAILED",
-      "error": "Source size limit",
-      "received_unix": 1798699815.5796254
-    },
-    {
-      "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10k%202.mq5",
-      "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-      "path": "10k 2.mq5",
-      "sha256": "92c7b44fe023411aed4fc53d433241dc610ee8645828c2148a1b80ad81f20d21",
-      "bytes": 15762,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1798699815.206912
-    },
-    {
-      "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10k%201.mq5",
-      "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-      "path": "10k 1.mq5",
-      "sha256": "41c60f480a6bafbf425f255c5ee553f33465de4b8f6818dc1c9f8f4145cf0459",
-      "bytes": 14398,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1798699811.034885
-    },
-    {
-      "url": "https://raw.githubusercontent.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper/daa7e339f72bc9a93665ee614979a4ee641d1059/10K%203.mq5",
-      "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-      "path": "10K 3.mq5",
-      "sha256": "dee4f0e0b17a373d5dec3287b33fc115dd5243c6bacc01e11ba0d919042a90fe",
-      "bytes": 31038,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1798699810.9046502
-    },
-    {
-      "url": "https://raw.githubusercontent.com/parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5/71d13464832616d2242d78a8da235e164bdd2978/1%20mint%20scalper%206.mq5",
-      "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
-      "path": "1 mint scalper 6.mq5",
-      "sha256": "69ceeca5e5b77df6f6e3f8cdd680d2e6cf0133bd747ebfd4e73055f480068eb7",
-      "bytes": 45512,
-      "result": "SOURCE_SAVED",
-      "received_unix": 1798699810.77676
-    }
-  ],
+  "recent": [],
   "external_code_executed": false,
-  "current_repository": "syahdannoor/Scalp-LightBGM",
-  "observed_unix": 1798699815.5820336,
+  "current_repository": "yulz008/GOLD_ORB",
+  "observed_unix": 1798730868.6029708,
   "seen_sources": [
     [
       "ConvergeStorekeeper/xztmkc",
