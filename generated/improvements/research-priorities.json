@@ -18,14 +18,14 @@
     "next_action": "REVIEW_SOURCE_AND_NATIVE_VALIDATION"
   },
   {
-    "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
+    "repository": "kibetval/forex-scalper-bot",
     "source_files": 1,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },
   {
-    "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-    "source_files": 2,
+    "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
+    "source_files": 1,
     "license": null,
     "next_action": "REVIEW_LICENSE"
   },

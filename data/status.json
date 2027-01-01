@@ -1,7 +1,7 @@
 {
   "agent": "JARVIS MARK 2",
   "role": "EA RESEARCH AND DEVELOPMENT",
-  "observed_unix": 1798754237.256621,
+  "observed_unix": 1798771937.0386276,
   "status": "RESEARCH_COMPLETE",
   "runtime": "GITHUB_ACTIONS",
   "cloud_deployed": true,
@@ -104,6 +104,23 @@
       "tree_truncated": false
     },
     {
+      "repository": "kibetval/forex-scalper-bot",
+      "url": "https://github.com/kibetval/forex-scalper-bot",
+      "updated_at": "2026-12-31T22:37:05Z",
+      "stars": 1,
+      "license": null,
+      "performance": null,
+      "status": "SOURCE_SCREEN_ONLY",
+      "files": [
+        {
+          "path": "ForexScalperEA.mq5",
+          "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa"
+        }
+      ],
+      "commit": "c763b5e56f487e747ff9ccc8aca0f9ca58c6faf3",
+      "tree_truncated": false
+    },
+    {
       "repository": "parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
       "url": "https://github.com/parmkumar93/1-Minute-Multi-Symbol-EMA-Scalper-MT5",
       "updated_at": "2026-12-31T04:38:26Z",
@@ -128,47 +145,6 @@
         }
       ],
       "commit": "71d13464832616d2242d78a8da235e164bdd2978",
-      "tree_truncated": false
-    },
-    {
-      "repository": "parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-      "url": "https://github.com/parmkumar93/10K-XAUUSD-High-Frequency-Scalper",
-      "updated_at": "2026-12-31T04:32:53Z",
-      "stars": 0,
-      "license": null,
-      "performance": null,
-      "status": "SOURCE_SCREEN_ONLY",
-      "files": [
-        {
-          "path": "10K 3.mq5",
-          "sha256": "dee4f0e0b17a373d5dec3287b33fc115dd5243c6bacc01e11ba0d919042a90fe",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        },
-        {
-          "path": "10k 1.mq5",
-          "sha256": "41c60f480a6bafbf425f255c5ee553f33465de4b8f6818dc1c9f8f4145cf0459",
-          "checks": {
-            "mentions_stop_loss": true,
-            "mentions_take_profit": true,
-            "uses_dll_import": false,
-            "uses_web_request": false,
-            "mentions_martingale_or_grid": false,
-            "mentions_order_execution": true
-          },
-          "assessment": "MANUAL_CODE_REVIEW_REQUIRED",
-          "profitability": "UNPROVEN"
-        }
-      ],
-      "commit": "daa7e339f72bc9a93665ee614979a4ee641d1059",
       "tree_truncated": false
     },
     {
@@ -327,32 +303,33 @@
   ],
   "crawler": {
     "status": "WATCHING_FOR_SOURCE_UPDATES",
-    "visited": 0,
-    "failed": 1,
+    "visited": 1,
+    "failed": 0,
     "current_url": null,
     "queue_remaining": 0,
     "recent": [
       {
-        "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5167e2d589e630c9b59420726cbcfca8802664c6/ScalpLGBM.mq5",
-        "repository": "syahdannoor/Scalp-LightBGM",
-        "path": "ScalpLGBM.mq5",
-        "result": "FETCH_FAILED",
-        "error": "Source size limit",
-        "received_unix": 1798754239.186574
+        "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/c763b5e56f487e747ff9ccc8aca0f9ca58c6faf3/ForexScalperEA.mq5",
+        "repository": "kibetval/forex-scalper-bot",
+        "path": "ForexScalperEA.mq5",
+        "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+        "bytes": 10639,
+        "result": "SOURCE_SAVED",
+        "received_unix": 1798771937.1856027
       }
     ],
     "external_code_executed": false,
-    "current_repository": "syahdannoor/Scalp-LightBGM",
-    "observed_unix": 1798754239.1884148,
-    "frontier_total_seen": 1179
+    "current_repository": "yulz008/GOLD_ORB",
+    "observed_unix": 1798771938.9906712,
+    "frontier_total_seen": 1180
   },
   "spider": {
     "improvement_status": "WAITING_FOR_NEW_EVIDENCE",
     "improvements_accepted": 6,
-    "mission_run_id": "mission-62a57aeec59c",
+    "mission_run_id": "mission-720214844cc0",
     "mission_status": "COMPLETED",
     "identity": "JARVIS MARK 2 / SPIDER",
-    "fleet_run_id": "fleet-f0d7ee355ac5",
+    "fleet_run_id": "fleet-d442035fa0bc",
     "fleet_status": "COMPLETED",
     "counts": {
       "queued": 0,
@@ -364,8 +341,8 @@
       "workers": 24,
       "launched": 24
     },
-    "new_findings": 5,
-    "open_findings": 1579,
+    "new_findings": 4,
+    "open_findings": 1583,
     "model_children": false,
     "worker_type": "DETERMINISTIC_TOOL_WORKER",
     "external_ai_apis": 0

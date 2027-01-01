@@ -1,22 +1,23 @@
 {
   "status": "WATCHING_FOR_SOURCE_UPDATES",
-  "visited": 0,
-  "failed": 1,
+  "visited": 1,
+  "failed": 0,
   "current_url": null,
   "queue_remaining": 0,
   "recent": [
     {
-      "url": "https://raw.githubusercontent.com/syahdannoor/Scalp-LightBGM/5167e2d589e630c9b59420726cbcfca8802664c6/ScalpLGBM.mq5",
-      "repository": "syahdannoor/Scalp-LightBGM",
-      "path": "ScalpLGBM.mq5",
-      "result": "FETCH_FAILED",
-      "error": "Source size limit",
-      "received_unix": 1798754239.186574
+      "url": "https://raw.githubusercontent.com/kibetval/forex-scalper-bot/c763b5e56f487e747ff9ccc8aca0f9ca58c6faf3/ForexScalperEA.mq5",
+      "repository": "kibetval/forex-scalper-bot",
+      "path": "ForexScalperEA.mq5",
+      "sha256": "3e28a264feac3205f7c6e2c6685af9fe37ef9e5845a82305a7d5af11e62e29fa",
+      "bytes": 10639,
+      "result": "SOURCE_SAVED",
+      "received_unix": 1798771937.1856027
     }
   ],
   "external_code_executed": false,
-  "current_repository": "syahdannoor/Scalp-LightBGM",
-  "observed_unix": 1798754239.1884148,
+  "current_repository": "yulz008/GOLD_ORB",
+  "observed_unix": 1798771938.9906712,
   "seen_sources": [
     [
       "ConvergeStorekeeper/xztmkc",
@@ -3376,6 +3377,11 @@
     [
       "kibetval/forex-scalper-bot",
       "c03c274c6bfb7c36feff1f067bbe8c90861dbb96",
+      "ForexScalperEA.mq5"
+    ],
+    [
+      "kibetval/forex-scalper-bot",
+      "c763b5e56f487e747ff9ccc8aca0f9ca58c6faf3",
       "ForexScalperEA.mq5"
     ],
     [
