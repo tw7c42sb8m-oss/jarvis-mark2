@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "run_id": "mission-f8313c59df65",
-  "input_fingerprint": "3d6ab02151b1b4aa3678f2174c44b9f778634ded413a791794874b060008669e",
+  "run_id": "mission-6b633045356b",
+  "input_fingerprint": "f26d3ba8ca31bef863ece9669162fcfaf28018046dbe4c045d36b8030f2f9018",
   "status": "COMPLETED",
-  "started_unix": 1798876275.3567936,
-  "completed_unix": 1798876275.5627623,
-  "supervisor_pid": 2171,
+  "started_unix": 1798903777.8380978,
+  "completed_unix": 1798903778.0805418,
+  "supervisor_pid": 2348,
   "objective_status": "NOT_ACHIEVED",
   "verdict": "WAITING_FOR_NATIVE_VALIDATION_AND_DEMO_EVIDENCE",
   "verified_winner": null,
@@ -59,7 +59,7 @@
         }
       ],
       "files_verified": 4,
-      "repository_count": 8,
+      "repository_count": 3,
       "notice": "License metadata recognition is not a distribution-obligation review."
     },
     "EA_ENGINEERING": {
@@ -505,16 +505,16 @@
   },
   "nodes": [
     {
-      "id": "mission-f8313c59df65/evidence_triage",
+      "id": "mission-6b633045356b/evidence_triage",
       "name": "Evidence Triage",
       "task": "EVIDENCE_TRIAGE",
       "role": "TRIAGE",
       "ui_node": "TRIAGE",
       "kind": "DETERMINISTIC_MISSION_WORKER",
       "status": "COMPLETED",
-      "pid": 2264,
-      "started_unix": 1798876275.3575056,
-      "completed_unix": 1798876275.4069767,
+      "pid": 2385,
+      "started_unix": 1798903777.8389018,
+      "completed_unix": 1798903777.898029,
       "result": {
         "agent": "EVIDENCE_TRIAGE",
         "model_provider": null,
@@ -561,21 +561,21 @@
           }
         ],
         "files_verified": 4,
-        "repository_count": 8,
+        "repository_count": 3,
         "notice": "License metadata recognition is not a distribution-obligation review."
       }
     },
     {
-      "id": "mission-f8313c59df65/ea_engineering",
+      "id": "mission-6b633045356b/ea_engineering",
       "name": "Ea Engineering",
       "task": "EA_ENGINEERING",
       "role": "ENGINEER",
       "ui_node": "ENGINEER",
       "kind": "DETERMINISTIC_MISSION_WORKER",
       "status": "COMPLETED",
-      "pid": 2265,
-      "started_unix": 1798876275.4081678,
-      "completed_unix": 1798876275.4615066,
+      "pid": 2386,
+      "started_unix": 1798903777.8999443,
+      "completed_unix": 1798903777.9611678,
       "result": {
         "agent": "EA_ENGINEERING",
         "model_provider": null,
@@ -665,16 +665,16 @@
       }
     },
     {
-      "id": "mission-f8313c59df65/validation_review",
+      "id": "mission-6b633045356b/validation_review",
       "name": "Validation Review",
       "task": "VALIDATION_REVIEW",
       "role": "VALIDATOR",
       "ui_node": "VALIDATOR",
       "kind": "DETERMINISTIC_MISSION_WORKER",
       "status": "COMPLETED",
-      "pid": 2266,
-      "started_unix": 1798876275.4628298,
-      "completed_unix": 1798876275.511327,
+      "pid": 2387,
+      "started_unix": 1798903777.9629962,
+      "completed_unix": 1798903778.0195594,
       "result": {
         "agent": "VALIDATION_REVIEW",
         "model_provider": null,
@@ -828,16 +828,16 @@
       }
     },
     {
-      "id": "mission-f8313c59df65/mission_planner",
+      "id": "mission-6b633045356b/mission_planner",
       "name": "Mission Planner",
       "task": "MISSION_PLANNER",
       "role": "DIRECTOR",
       "ui_node": "DIRECTOR",
       "kind": "DETERMINISTIC_MISSION_WORKER",
       "status": "COMPLETED",
-      "pid": 2267,
-      "started_unix": 1798876275.512772,
-      "completed_unix": 1798876275.5617611,
+      "pid": 2388,
+      "started_unix": 1798903778.0214918,
+      "completed_unix": 1798903778.078827,
       "result": {
         "agent": "MISSION_PLANNER",
         "model_provider": null,
